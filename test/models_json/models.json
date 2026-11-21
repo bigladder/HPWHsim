@@ -121,5 +121,12 @@
   "Rheem_RMHPHDA068VD_SP": 1207,
   "Rheem_RMHPHDA068VD_MP": 1208,
   "Rheem_RMHPHDA120VD_SP": 1209,
-  "Rheem_RMHPHDA120VD_MP": 1210
+  "Rheem_RMHPHDA120VD_MP": 1210,
+  "Lochinvar_AHP060_SP": 1211,
+  "Lochinvar_AHP140_SP": 1212,
+  "Lochinvar_AHP200_SP": 1213,
+  "Lochinvar_AHP280_SP": 1214,
+  "Lochinvar_AHP350_SP": 1215,
+  "Lochinvar_AHP060_MP": 1216,
+  "Lochinvar_AHP140_MP": 1217
 }

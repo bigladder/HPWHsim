@@ -1,0 +1,277 @@
+{
+    "central_system": {
+        "control_type": "FIXED_OUTLET_TEMPERATURE",
+        "external_inlet_height": 0.989583,
+        "external_outlet_height": 0.0,
+        "heat_source_configurations": [
+            {
+                "heat_distribution": {
+                    "normalized_height": [
+                        0.08333333333333333,
+                        1.0
+                    ],
+                    "weight": [
+                        1.0,
+                        0.0
+                    ]
+                },
+                "heat_source": {
+                    "description": {
+                        "product_information": {
+                            "manufacturer": "Lochinvar",
+                            "model_number": "AHP200"
+                        }
+                    },
+                    "metadata": {
+                        "author": "California Energy Commission",
+                        "description": "Representation of embedded HPWH element",
+                        "schema_author": "Big Ladder Software, LLC",
+                        "schema_name": "RSAIRTOWATERHEATPUMP",
+                        "schema_url": "https://github.com/bigladder/hpwh-data-model/blob/main/schema/RSAIRTOWATERHEATPUMP.schema.yaml",
+                        "schema_version": "0.1.0",
+                        "source": "Provided by Lochinvar",
+                        "time_of_creation": "2025-09-26T18:39Z"
+                    },
+                    "performance": {
+                        "compressor_lockout_temperature_hysteresis": 0.0,
+                        "maximum_refrigerant_temperature": 344.26,
+                        "performance_map": {
+                            "grid_variables": {
+                                "evaporator_environment_dry_bulb_temperature": [
+                                    269.26111,
+                                    286.8537,
+                                    304.4463,
+                                    322.03889
+                                ],
+                                "condenser_entering_temperature": [
+                                    277.59444,
+                                    296.11296,
+                                    314.63148,
+                                    333.15
+                                ],
+                                "condenser_leaving_temperature": [
+                                    324.81667,
+                                    331.29815,
+                                    337.77963,
+                                    344.26111
+                                ]
+                            },
+                            "lookup_variables": {
+                                "input_power": [
+                                    12547.70057,
+                                    13342.87063,
+                                    14516.29593,
+                                    16062.3321,
+                                    13640.42001,
+                                    14474.45978,
+                                    15806.24316,
+                                    17528.11138,
+                                    15088.73337,
+                                    16225.64761,
+                                    17666.18322,
+                                    19363.05205,
+                                    16796.98508,
+                                    18140.8591,
+                                    19683.9985,
+                                    21406.60446,
+                                    13075.20631,
+                                    14120.62959,
+                                    15303.10454,
+                                    16610.99359,
+                                    14088.26063,
+                                    15102.15325,
+                                    16434.09965,
+                                    18007.33602,
+                                    15388.55327,
+                                    16615.38234,
+                                    18010.61938,
+                                    19556.41568,
+                                    16990.02624,
+                                    18370.34766,
+                                    19794.44569,
+                                    21067.21989,
+                                    13273.93291,
+                                    14805.64373,
+                                    16046.95109,
+                                    17239.03509,
+                                    14304.60549,
+                                    15716.7918,
+                                    17116.97092,
+                                    18486.36817,
+                                    15591.21169,
+                                    17035.81974,
+                                    18546.17089,
+                                    20070.78925,
+                                    17145.83708,
+                                    18660.4283,
+                                    20266.95121,
+                                    21993.48473,
+                                    12530.0,
+                                    14455.41501,
+                                    15731.84155,
+                                    16560.0,
+                                    14007.23449,
+                                    15695.5783,
+                                    17116.34105,
+                                    18311.47181,
+                                    15524.35579,
+                                    17120.74361,
+                                    18686.39838,
+                                    20145.62622,
+                                    17147.56526,
+                                    18758.30385,
+                                    20418.96874,
+                                    22000.0
+                                ],
+                                "heating_capacity": [
+                                    30191.49388,
+                                    32368.96605,
+                                    31951.63197,
+                                    30063.41241,
+                                    30012.83248,
+                                    31431.31927,
+                                    31293.22944,
+                                    30002.19896,
+                                    29766.92074,
+                                    30765.77582,
+                                    30767.03387,
+                                    29999.16504,
+                                    29049.83861,
+                                    29949.46673,
+                                    30061.56893,
+                                    29633.8113,
+                                    45068.09551,
+                                    47313.57292,
+                                    46863.02817,
+                                    43802.96399,
+                                    45010.46534,
+                                    46324.63518,
+                                    46203.12466,
+                                    44720.71117,
+                                    43869.36202,
+                                    45238.42183,
+                                    45385.45618,
+                                    44387.03894,
+                                    42344.01239,
+                                    43685.97312,
+                                    43975.93083,
+                                    42650.89824,
+                                    64086.21154,
+                                    64523.1557,
+                                    64075.16206,
+                                    62744.54233,
+                                    60397.82731,
+                                    62425.90215,
+                                    62376.99011,
+                                    60571.16434,
+                                    57266.74521,
+                                    59402.41094,
+                                    60089.01384,
+                                    59222.10242,
+                                    54808.33919,
+                                    56734.69705,
+                                    57989.97352,
+                                    58774.28335,
+                                    69000.0,
+                                    74957.20611,
+                                    74929.06105,
+                                    70800.0,
+                                    69275.69851,
+                                    73260.35698,
+                                    73548.47171,
+                                    70871.59504,
+                                    67526.8534,
+                                    70125.37199,
+                                    70774.85545,
+                                    69455.18825,
+                                    65337.43009,
+                                    67313.18024,
+                                    68106.83779,
+                                    67260.0
+                                ]
+                            }
+                        },
+                        "use_defrost_map": true
+                    }
+                },
+                "heat_source_type": "AIRTOWATERHEATPUMP",
+                "id": "compressor",
+                "shut_off_logic": [
+                    {
+                        "comparison_type": "GREATER_THAN",
+                        "heating_logic": {
+                            "differential_temperature": 8.3,
+                            "temperature_weight_distribution": {
+                                "normalized_height": [
+                                    0.08333333333333333,
+                                    1.0
+                                ],
+                                "weight": [
+                                    1.0,
+                                    0.0
+                                ]
+                            }
+                        },
+                        "heating_logic_type": "TEMPERATURE_BASED"
+                    }
+                ],
+                "turn_on_logic": [
+                    {
+                        "comparison_type": "LESS_THAN",
+                        "heating_logic": {
+                            "differential_temperature": 8.3,
+                            "temperature_weight_distribution": {
+                                "normalized_height": [
+                                    0.25,
+                                    0.3333333333333333,
+                                    1.0
+                                ],
+                                "weight": [
+                                    0.0,
+                                    1.0,
+                                    0.0
+                                ]
+                            }
+                        },
+                        "heating_logic_type": "TEMPERATURE_BASED"
+                    }
+                ]
+            }
+        ],
+        "primary_heat_source_id": "compressor",
+        "tank": {
+            "metadata": {
+                "author": "California Energy Commission",
+                "description": "Representation of embedded HPWH element",
+                "schema_author": "Big Ladder Software, LLC",
+                "schema_name": "RSTANK",
+                "schema_url": "https://github.com/bigladder/hpwh-data-model/blob/main/schema/RSTANK.schema.yaml",
+                "schema_version": "0.1.0",
+                "source": "",
+                "time_of_creation": "2026-01-28T15:53Z"
+            },
+            "performance": {
+                "bottom_fraction_of_tank_mixing_on_draw": 0.0,
+                "fittings_ua": 0.0,
+                "ua": 6.426538638300477,
+                "volume": 1.892705
+            }
+        }
+    },
+    "depresses_temperature": false,
+    "fixed_volume": false,
+    "interpolate_cop": false,
+    "metadata": {
+        "author": "California Energy Commission",
+        "description": "Representation of embedded HPWH element",
+        "schema_author": "Big Ladder Software, LLC",
+        "schema_name": "HPWHSimInput",
+        "schema_url": "https://github.com/bigladder/hpwh-data-model/blob/main/schema/HPWHSimInput.schema.yaml",
+        "schema_version": "0.1.0",
+        "source": "Generated by HPWHsim",
+        "time_of_creation": "2026-01-28T15:53Z"
+    },
+    "number_of_nodes": 24,
+    "standard_setpoint": 330.372,
+    "system_type": "CENTRAL"
+}
