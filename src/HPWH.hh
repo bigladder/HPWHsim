@@ -1179,6 +1179,7 @@ class HPWH : public Courier::Sender
         double usedFossilFuelEnergy_kJ = 0.; // Q_f
         double usedElectricalEnergy_kJ = 0.; // Q_e
         double usedEnergy_kJ = 0.;           // Q
+        double usedResistanceEnergy_kJ = 0.; // energy input to resistance elements
         double deliveredEnergy_kJ = 0.;
         double consumedHeatingEnergy_kJ = 0.;              // Q_d
         double standardWaterHeatingEnergy_kJ = 0.;         // Q_HW,T
@@ -1250,6 +1251,62 @@ class HPWH : public Courier::Sender
 
     /// collection of standard draw patterns
     static std::unordered_map<FirstHourRating::Designation, DrawPattern> drawPatterns;
+
+    /// total volume drawn by a standard draw pattern
+    static double getDrawPatternVolume_L(FirstHourRating::Designation designation);
+
+    /// daily-average ambient temperature bin used in the Cool Climate Efficiency calculation
+    struct CCE_TemperatureBin
+    {
+        double T_C;      // bin-center temperature
+        double fraction; // fraction of days per year in the bin
+    };
+
+    /// temperature bins for the Cool Climate Efficiency calculation
+    static const std::vector<CCE_TemperatureBin> cceTemperatureBins;
+
+    /// Cool Climate Efficiency and the quantities used to derive it
+    struct CCE_Summary
+    {
+        /// efficiency assigned to a single temperature bin
+        struct BinResult
+        {
+            double T_C;
+            double fraction;
+            double efficiency;     // E_j
+            bool isResistanceOnly; // bin lies below the compressor cutoff
+        };
+
+        TestSummary e50Summary;
+        TestSummary e67Summary;
+        FirstHourRating::Designation designation = FirstHourRating::Designation::Medium;
+
+        double E50 = 0.;
+        double E67 = 0.;
+        double standbyLossCoefficient_kJperhC = 0.; // UA from the E67 test
+        double dailyVolume_L = 0.;
+        double compressorCutoffT_C = 0.; // C_cutoff, rounded to a bin center when within the bins
+        bool e50UsedResistance = false;
+        bool e67UsedResistance = false;
+
+        std::vector<BinResult> binResults = {};
+        double CCE = 0.;
+
+        nlohmann::json report();
+    };
+
+    /// combine measured efficiencies into a Cool Climate Efficiency
+    static CCE_Summary calcCCE(double E50,
+                               double E67,
+                               double standbyLossCoefficient_kJperhC,
+                               double compressorCutoffT_C,
+                               double dailyVolume_L,
+                               bool e50UsedResistance);
+
+    /// run the E50 and E67 tests and derive the Cool Climate Efficiency
+    CCE_Summary measureCCE(FirstHourRating::Designation designation);
+
+    CCE_Summary measureCCE() { return measureCCE(findFirstHourRating().designation); }
 
     struct Fitter;
 
