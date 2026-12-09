@@ -41,6 +41,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #include <fstream>
 #include <iostream>
 #include <algorithm>
+#include <cmath>
 #include <regex>
 #include <queue>
 #include <memory>
@@ -142,6 +143,18 @@ std::unordered_map<HPWH::FirstHourRating::Designation, HPWH::DrawPattern> HPWH::
       {HM_TO_MIN(16, 30), 2.0, 1.7},
       {HM_TO_MIN(16, 45), 2.0, 1.7},
       {HM_TO_MIN(17, 00), 14.0, 3.}}}};
+
+// see NEEA Advanced Water Heating Specification v7.0, Appendix B.1.2, Table 3
+const std::vector<HPWH::CCE_TemperatureBin> HPWH::cceTemperatureBins = {{F_TO_C(77.), 0.021},
+                                                                        {F_TO_C(72.), 0.121},
+                                                                        {F_TO_C(67.), 0.124},
+                                                                        {F_TO_C(62.), 0.131},
+                                                                        {F_TO_C(57.), 0.132},
+                                                                        {F_TO_C(52.), 0.141},
+                                                                        {F_TO_C(47.), 0.121},
+                                                                        {F_TO_C(42.), 0.096},
+                                                                        {F_TO_C(37.), 0.071},
+                                                                        {F_TO_C(32.), 0.040}};
 
 void HPWH::setMinutesPerStep(const double minutesPerStep_in)
 {
@@ -4111,7 +4124,12 @@ HPWH::TestSummary HPWH::run24hrTest(TestConfiguration testConfiguration,
         double stepUsedElectricalEnergy_kJ = 0.;
         for (int iHS = 0; iHS < getNumHeatSources(); ++iHS)
         {
-            stepUsedElectricalEnergy_kJ += getNthHeatSourceEnergyInput(iHS, HPWH::UNITS_KJ);
+            double heatSourceEnergyInput_kJ = getNthHeatSourceEnergyInput(iHS, HPWH::UNITS_KJ);
+            stepUsedElectricalEnergy_kJ += heatSourceEnergyInput_kJ;
+            if (heatSources[iHS]->isAResistance())
+            {
+                testSummary.usedResistanceEnergy_kJ += heatSourceEnergyInput_kJ;
+            }
         }
         double stepUsedEnergy_kJ = stepUsedFossilFuelEnergy_kJ + stepUsedElectricalEnergy_kJ;
 
@@ -4377,6 +4395,7 @@ nlohmann::json HPWH::TestSummary::report()
     j_results["usedFossilFuelEnergy_kJ"] = usedFossilFuelEnergy_kJ; // Q_f
     j_results["usedElectricalEnergy_kJ"] = usedElectricalEnergy_kJ; // Q_e
     j_results["usedEnergy_kJ"] = usedEnergy_kJ;                     // Q
+    j_results["usedResistanceEnergy_kJ"] = usedResistanceEnergy_kJ;
     j_results["deliveredEnergy_kJ"] = deliveredEnergy_kJ;
     j_results["consumedHeatingEnergy_kJ"] = consumedHeatingEnergy_kJ;           // Q_d
     j_results["standardWaterHeatingEnergy_kJ"] = standardWaterHeatingEnergy_kJ; // Q_HW,T
@@ -4390,6 +4409,177 @@ nlohmann::json HPWH::TestSummary::report()
 
     j_results["annual_energy_consumption_kJ"] = annualConsumedEnergy_kJ;
 
+    return j_results;
+}
+
+//-----------------------------------------------------------------------------
+///	@brief	Total volume drawn by the standard draw pattern for a designation
+//-----------------------------------------------------------------------------
+double HPWH::getDrawPatternVolume_L(FirstHourRating::Designation designation)
+{
+    double volume_L = 0.;
+    for (const auto& draw : drawPatterns[designation])
+    {
+        volume_L += GAL_TO_L(draw.volume_gal);
+    }
+    return volume_L;
+}
+
+//-----------------------------------------------------------------------------
+///	@brief	Cool Climate Efficiency from measured E50 and E67 efficiencies
+/// @note	see NEEA Advanced Water Heating Specification v7.0, Appendix B.1.2 (Eqs. 1-10)
+///         A compressor cutoff within the bin range is rounded to the nearest bin center
+///         (Appendix B.2), with ties rounded to the warmer bin. Bins colder than the cutoff
+///         are assigned the resistance-only efficiency E_R,j.
+/// @param[in] E50                              efficiency at the E50 test condition
+/// @param[in] E67                              efficiency at the UEF test condition
+/// @param[in] standbyLossCoefficient_kJperhC   tank UA from the E67 test
+/// @param[in] compressorCutoffT_C              lowest ambient temperature for compressor operation
+/// @param[in] dailyVolume_L                    daily volume of the draw pattern used in the tests
+/// @param[in] e50UsedResistance                resistance elements operated in the E50 test
+//-----------------------------------------------------------------------------
+HPWH::CCE_Summary HPWH::calcCCE(double E50,
+                                double E67,
+                                double standbyLossCoefficient_kJperhC,
+                                double compressorCutoffT_C,
+                                double dailyVolume_L,
+                                bool e50UsedResistance)
+{
+    CCE_Summary cceSummary;
+    cceSummary.E50 = E50;
+    cceSummary.E67 = E67;
+    cceSummary.standbyLossCoefficient_kJperhC = standbyLossCoefficient_kJperhC;
+    cceSummary.dailyVolume_L = dailyVolume_L;
+    cceSummary.e50UsedResistance = e50UsedResistance;
+
+    const double e50T_C = F_TO_C(50.);
+    const double e67T_C = F_TO_C(67.5);
+
+    // round the cutoff to the nearest bin center (Appendix B.2)
+    const double halfBinWidth_dC = dF_TO_dC(2.5);
+    const double coldestBinT_C = cceTemperatureBins.back().T_C;
+    const double warmestBinT_C = cceTemperatureBins.front().T_C;
+    double cutoffT_C = compressorCutoffT_C;
+    if ((cutoffT_C >= coldestBinT_C - halfBinWidth_dC) &&
+        (cutoffT_C <= warmestBinT_C + halfBinWidth_dC))
+    {
+        double nearestBinT_C = warmestBinT_C;
+        for (const auto& bin : cceTemperatureBins)
+        {
+            if (std::abs(bin.T_C - cutoffT_C) < std::abs(nearestBinT_C - cutoffT_C))
+            {
+                nearestBinT_C = bin.T_C;
+            }
+        }
+        cutoffT_C = nearestBinT_C;
+    }
+    cceSummary.compressorCutoffT_C = cutoffT_C;
+
+    // resistance-only efficiency, E_R,j (Eqs. 8-10)
+    constexpr double hr_per_day = 24.;
+    const double elementEfficiency = 0.98;
+    const double tankT_C = F_TO_C(125.);
+    const double waterHeatingEnergy_kJ = dailyVolume_L * DENSITYWATER_kgperL * CPWATER_kJperkgC *
+                                         dF_TO_dC(75.) / elementEfficiency; // Q_wtr
+    auto resistanceEfficiency = [&](double T_C)
+    {
+        double standbyEnergy_kJ =
+            standbyLossCoefficient_kJperhC * (tankT_C - T_C) * hr_per_day; // Q_stby,j
+        return waterHeatingEnergy_kJ / (waterHeatingEnergy_kJ + standbyEnergy_kJ);
+    };
+
+    // slope between the measured efficiencies, m_CCE (Eq. 3)
+    const double slopeCCE_perC = (E67 - E50) / (e67T_C - e50T_C);
+
+    cceSummary.CCE = 0.;
+    for (const auto& bin : cceTemperatureBins)
+    {
+        CCE_Summary::BinResult binResult = {bin.T_C, bin.fraction, 0., false};
+        if (bin.T_C < cutoffT_C)
+        {
+            binResult.efficiency = resistanceEfficiency(bin.T_C);
+            binResult.isResistanceOnly = true;
+        }
+        else if (!e50UsedResistance || ((bin.T_C >= e50T_C) && (bin.T_C <= e67T_C)))
+        {
+            binResult.efficiency = (bin.T_C - e50T_C) * slopeCCE_perC + E50; // Eqs. 2, 6
+        }
+        else if (bin.T_C > e67T_C)
+        {
+            binResult.efficiency = E67; // Eq. 7
+        }
+        else
+        {
+            // slope from E_R at the cutoff to E50, m_compT50 (Eqs. 4, 5)
+            double slopeCompT50_perC =
+                (E50 - resistanceEfficiency(cutoffT_C)) / (e50T_C - cutoffT_C);
+            binResult.efficiency = (bin.T_C - e50T_C) * slopeCompT50_perC + E50;
+        }
+        cceSummary.CCE += binResult.efficiency * binResult.fraction; // Eq. 1
+        cceSummary.binResults.push_back(binResult);
+    }
+    return cceSummary;
+}
+
+//-----------------------------------------------------------------------------
+///	@brief	Runs the E50 and E67 24-hr tests and derives the Cool Climate Efficiency
+/// @note	see NEEA Advanced Water Heating Specification v7.0, Appendix B.1.2
+///         The compressor cutoff is the compressor's minimum operating temperature.
+/// @param[in] designation      draw-pattern designation for both tests
+//-----------------------------------------------------------------------------
+HPWH::CCE_Summary HPWH::measureCCE(FirstHourRating::Designation designation)
+{
+    if (!hasACompressor())
+    {
+        send_error("Cool Climate Efficiency requires a compressor.");
+    }
+
+    auto e50Summary = run24hrTest(testConfiguration_E50, designation);
+    auto e67Summary = run24hrTest(testConfiguration_UEF, designation);
+
+    auto cceSummary = calcCCE(e50Summary.EF,
+                              e67Summary.EF,
+                              e67Summary.standbyLossCoefficient_kJperhC,
+                              getMinOperatingTemp(UNITS_C),
+                              getDrawPatternVolume_L(designation),
+                              e50Summary.usedResistanceEnergy_kJ > 0.);
+
+    cceSummary.designation = designation;
+    cceSummary.e67UsedResistance = e67Summary.usedResistanceEnergy_kJ > 0.;
+    cceSummary.e50Summary = std::move(e50Summary);
+    cceSummary.e67Summary = std::move(e67Summary);
+    return cceSummary;
+}
+
+//-----------------------------------------------------------------------------
+///	@brief	Cool Climate Efficiency summary as json
+//-----------------------------------------------------------------------------
+nlohmann::json HPWH::CCE_Summary::report()
+{
+    nlohmann::json j_results = {};
+
+    j_results["designation"] = FirstHourRating::DesignationMap[designation];
+    j_results["E50"] = E50;
+    j_results["E67"] = E67;
+    j_results["standbyLossCoefficient_kJperhC"] = standbyLossCoefficient_kJperhC;
+    j_results["dailyVolume_L"] = dailyVolume_L;
+    j_results["compressorCutoffT_C"] = compressorCutoffT_C;
+    j_results["e50UsedResistance"] = e50UsedResistance;
+    j_results["e67UsedResistance"] = e67UsedResistance;
+
+    nlohmann::json j_bins = nlohmann::json::array();
+    for (const auto& binResult : binResults)
+    {
+        j_bins.push_back({{"T_C", binResult.T_C},
+                          {"fraction", binResult.fraction},
+                          {"efficiency", binResult.efficiency},
+                          {"isResistanceOnly", binResult.isResistanceOnly}});
+    }
+    j_results["bins"] = j_bins;
+    j_results["CCE"] = CCE;
+
+    j_results["E50_test"] = e50Summary.report();
+    j_results["E67_test"] = e67Summary.report();
     return j_results;
 }
 

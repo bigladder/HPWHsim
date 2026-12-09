@@ -152,15 +152,29 @@ void measure(HPWH& hpwh,
               testConfig.end(),
               testConfig.begin(),
               ::toupper); // make uppercase
-    HPWH::TestConfiguration testConfiguration = HPWH::testConfiguration_UEF;
-    if (testConfig == "E50")
-        testConfiguration = HPWH::testConfiguration_E50;
-    else if (testConfig == "E95")
-        testConfiguration = HPWH::testConfiguration_E95;
 
-    auto testSummary = hpwh.run24hrTest(testConfiguration, designation);
+    // test-data sets to save, keyed by file label
+    std::vector<std::pair<std::string, HPWH::TestSummary>> labeledSummaries = {};
+    if (testConfig == "CCE")
+    {
+        auto cceSummary = hpwh.measureCCE(designation);
+        j_results["cce"] = cceSummary.report();
+        labeledSummaries.push_back({"E50", std::move(cceSummary.e50Summary)});
+        labeledSummaries.push_back({"UEF", std::move(cceSummary.e67Summary)});
+    }
+    else
+    {
+        HPWH::TestConfiguration testConfiguration = HPWH::testConfiguration_UEF;
+        if (testConfig == "E50")
+            testConfiguration = HPWH::testConfiguration_E50;
+        else if (testConfig == "E95")
+            testConfiguration = HPWH::testConfiguration_E95;
 
-    j_results["24_hr_test"] = testSummary.report();
+        auto testSummary = hpwh.run24hrTest(testConfiguration, designation);
+        j_results["24_hr_test"] = testSummary.report();
+        labeledSummaries.push_back({"EF", std::move(testSummary)});
+    }
+
     if ((outputDir != "") && (resultsFilename != ""))
     {
         resultsFilename = std::filesystem::path(resultsFilename).stem().string();
@@ -178,19 +192,22 @@ void measure(HPWH& hpwh,
 
     if (saveTestData)
     {
-        std::ofstream outputFile;
-        std::string filepath = "test24hrEF_" + hpwh.name + ".csv";
-        if (outputDir != "")
-            filepath = outputDir + "/" + filepath;
-        outputFile.open(filepath.c_str(), std::ifstream::out);
-        if (!outputFile.is_open())
+        for (auto& [label, testSummary] : labeledSummaries)
         {
-            std::cout << "Could not open output file " << filepath << "\n";
-            exit(1);
+            std::ofstream outputFile;
+            std::string filepath = "test24hr" + label + "_" + hpwh.name + ".csv";
+            if (outputDir != "")
+                filepath = outputDir + "/" + filepath;
+            outputFile.open(filepath.c_str(), std::ifstream::out);
+            if (!outputFile.is_open())
+            {
+                std::cout << "Could not open output file " << filepath << "\n";
+                exit(1);
+            }
+            hpwh.writeCSVHeading(&outputFile);
+            for (auto& testData : testSummary.testDataSet)
+                hpwh.writeCSVRow(&outputFile, testData);
         }
-        hpwh.writeCSVHeading(&outputFile);
-        for (auto& testData : testSummary.testDataSet)
-            hpwh.writeCSVRow(&outputFile, testData);
     }
 }
 } // namespace hpwh_cli
