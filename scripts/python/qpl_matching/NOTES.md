@@ -7,7 +7,7 @@ This file records why the matching rules are what they are, what they produced, 
 | File | Contents |
 |---|---|
 | `test/models_json/hpwh_qpl_matches.md` (and `.pdf`) | Methodology, errors found in the preset source, points to check, presets without units, and the table of units on the current lists with footnotes for possibly discontinued models |
-| `scripts/python/metrics/metrics_config.yaml` | The 24 presets assigned units from the NEEA basic models file, with each unit's tier, evidence and possibly discontinued status in comments |
+| `scripts/python/metrics/metrics_config.yaml` | The 24 presets assigned units from the NEEA basic models file, and all 509 rows of that file as units, each with its assigned preset (or none), evidence tier and market status; `measure_metrics.py` writes these to `report.csv` with each preset's results |
 | `scripts/python/qpl_matching/*.py` | The pipeline: `build_inventory.py`, `match_qpl.py`, `write_matches_md.py`, `make_metrics_yaml.py`, `md_to_html.py` |
 | `scripts/python/qpl_matching/data/` | Inputs: extracted list text, the ENERGY STAR snapshot of December 16, 2026, commercial cross-references, and the possibly discontinued research |
 | `out/` (written by `match_qpl.py`) | `matches.csv`, `ambiguous.csv`, `lineage_undetermined.csv`, `presets_without_units.csv`, `source_issues.csv`, `identical_data.csv` |

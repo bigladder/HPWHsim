@@ -21,7 +21,7 @@ Run from this directory, writing intermediate files to `out/`:
 python build_inventory.py ../../.. try-nyle-mp ../../../build/test/metrics_all/summary.csv out/preset_inventory.csv
 python match_qpl.py out/preset_inventory.csv data/qpl_residential.csv C:/Projects/SOW-003_HPWH_rating_study/dt_NEEA_basic_models.csv data/qpl_commercial_records.csv data/energystar_water_heaters_2026-12-16.csv data/crossref_commercial.csv out
 python write_matches_md.py out text/header.md text/possibly_discontinued_step.md data/recheck ../../../test/models_json/hpwh_qpl_matches.md
-python make_metrics_yaml.py out out/preset_inventory.csv data/recheck ../metrics/metrics_config.yaml
+python make_metrics_yaml.py out out/preset_inventory.csv C:/Projects/SOW-003_HPWH_rating_study/dt_NEEA_basic_models.csv data/recheck ../metrics/metrics_config.yaml
 python md_to_html.py ../../../test/models_json/hpwh_qpl_matches.md out/matches.html
 ```
 
