@@ -1,6 +1,10 @@
-# uv run measure_metrics.py metrics_config.json
+# /// script
+# dependencies = ["pyyaml"]
+# ///
 #
-# Calls `hpwh measure' for each model and test in a JSON configuration file.
+# uv run measure_metrics.py metrics_config.yaml
+#
+# Calls `hpwh measure' for each model and test in a YAML configuration file.
 # Results are written to <output_dir>/<model>/<test>, and the ratings are collected in <output_dir>/summary.csv.
 #
 # Configuration entries (relative paths are resolved from the location of the configuration file):
@@ -16,6 +20,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import yaml
+
 TESTS = ["UEF", "E50", "E95", "CCE"]
 DRAW_PROFILES = ["auto", "Very Small", "Low", "Medium", "High"]
 TIMEOUT_S = 600
@@ -30,7 +36,7 @@ def check_choice(value, choices, description):
 def load_config(config_filepath):
     """Read and validate a configuration file, filling in defaults and resolving paths."""
     config_dir = config_filepath.resolve().parent
-    config = json.loads(config_filepath.read_text(encoding="utf-8"))
+    config = yaml.safe_load(config_filepath.read_text(encoding="utf-8"))
 
     for key in ["build_dir", "output_dir", "models"]:
         if key not in config:
