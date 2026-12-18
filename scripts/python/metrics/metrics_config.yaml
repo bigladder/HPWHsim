@@ -1,0 +1,928 @@
+# Configuration for measure_metrics.py.
+#
+# Relative paths are resolved from the location of this file.
+#   build_dir     CMake build directory containing the hpwh executable
+#   output_dir    directory for results, created if needed
+#   tests         (optional) any of UEF, E50, E95, CCE; all by default
+#   draw_profile  (optional) "Very Small", "Low", "Medium", "High", or auto (default) for the first-hour rating
+#   models        list of JSON model files; each file stem names the results
+#   units         (optional) one mapping per piece of equipment; "model" names the file stem it is tested with,
+#                 or is null, and every field is copied to report.csv with that model's results
+#
+# The units are the rows of Projects/SOW-003_HPWH_rating_study/dt_NEEA_basic_models.csv, in order, and the
+# models are the HPWHsim presets assigned to them by the rules in test/models_json/hpwh_qpl_matches.md.
+# Unit fields:
+#   row                 row number in the CSV, counting the first data row as 1
+#   brand, model_number, storage_volume_gal, neea_tier, neea_cce, qualified_date   from the CSV
+#   model               the assigned preset, or null
+#   evidence_tier       the tier of the evidence for the assignment (below), or null
+#   market_status       current, possibly discontinued, or unknown from research in December 2026,
+#                       or not checked
+# Each unit (brand, model number, volume) is assigned to at most one preset. Evidence classes of presets:
+#   described       the source gives a description and model number (and often a certified reference number)
+#   model-numbered  the source or preset name gives a real model number
+#   placeholder     the recorded model number is not a real one; units come from the product line by date
+# Tiers of each unit's evidence:
+#   1  fits a described preset's recorded model number
+#   2  another listing of a tier 1 or 3 unit, shown by identical ENERGY STAR ratings and dimensions or by
+#      manufacturer documents
+#   3  fits a model-numbered preset's model number
+#   4  the generation of the preset's product line on the market by the preset date plus 12 months, or a listing
+#      with ENERGY STAR ratings and dimensions identical to such a unit
+# A possibly discontinued unit has some sign, found in December 2026, that it is no longer sold, and needs
+# checking by hand. The comments above each assigned unit give its evidence and, where it applies, the
+# discontinuation evidence, how it was seen, and its source.
+
+build_dir: ../../../build
+output_dir: ../../../build/test/metrics
+tests: [UEF, E50, E95, CCE]
+draw_profile: auto
+
+models:
+  # AOSmithHPTS50 (described; preset date 2023-01-01; 7 units)
+  #   ProLine XE® Voltex® AL 50-Gallon Smart Hybrid Electric Heat Pump Water Heater
+  - ../../../test/models_json/AOSmithHPTS50.json
+  # AOSmithHPTS66 (described; preset date 2023-01-01; 7 units)
+  #   ProLine XE® Voltex® AL 66-Gallon Smart Hybrid Electric Heat Pump Water Heater
+  - ../../../test/models_json/AOSmithHPTS66.json
+  # AOSmithHPTS80 (described; preset date 2023-01-01; 7 units)
+  #   ProLine XE® Voltex® AL 80-Gallon Smart Hybrid Electric Heat Pump Water Heater
+  - ../../../test/models_json/AOSmithHPTS80.json
+  # AOSmithHPTU50 (described; preset date 2016-02-26; 8 units; equipment data identical to RheemHBDR4550)
+  #   50 Gallon HPTU-50N Voltex Residential Hybrid Electric Heat Pump Water Heater - Tall (1PH, 4.5kW,
+  #   208/240V)
+  - ../../../test/models_json/AOSmithHPTU50.json
+  # AOSmithHPTU66 (described; preset date 2016-02-26; 7 units)
+  #   66 Gallon HPTU-60N Voltex Residential Hybrid Electric Heat Pump Water Heater - Tall (1PH, 4.5kW,
+  #   208/240V)
+  - ../../../test/models_json/AOSmithHPTU66.json
+  # AOSmithHPTU80 (described; preset date 2016-02-26; 7 units; equipment data identical to RheemHBDR4580)
+  #   80 Gallon HPTU-80N Voltex Residential Hybrid Electric Heat Pump Water Heater - Tall (1PH, 4.5kW,
+  #   208/240V)
+  - ../../../test/models_json/AOSmithHPTU80.json
+  # AOSmithHPTU80_DR (model-numbered; preset date 2017-03-14; 1 unit)
+  - ../../../test/models_json/AOSmithHPTU80_DR.json
+  # Rheem2020Build40 (placeholder; preset date 2020-06-08; 5 units)
+  - ../../../test/models_json/Rheem2020Build40.json
+  # Rheem2020Build50 (placeholder; preset date 2020-06-08; 6 units)
+  - ../../../test/models_json/Rheem2020Build50.json
+  # Rheem2020Build65 (placeholder; preset date 2020-06-08; 6 units)
+  - ../../../test/models_json/Rheem2020Build65.json
+  # Rheem2020Build80 (placeholder; preset date 2020-06-08; 6 units)
+  - ../../../test/models_json/Rheem2020Build80.json
+  # Rheem2020Prem40 (placeholder; preset date 2020-06-08; 11 units)
+  - ../../../test/models_json/Rheem2020Prem40.json
+  # Rheem2020Prem50 (placeholder; preset date 2020-06-08; 5 units)
+  - ../../../test/models_json/Rheem2020Prem50.json
+  # Rheem2020Prem65 (placeholder; preset date 2020-06-08; 5 units)
+  - ../../../test/models_json/Rheem2020Prem65.json
+  # Rheem2020Prem80 (placeholder; preset date 2020-06-08; 6 units)
+  - ../../../test/models_json/Rheem2020Prem80.json
+  # RheemPlugInDedicated50 (placeholder; preset date 2022-09-22; 5 units)
+  - ../../../test/models_json/RheemPlugInDedicated50.json
+  # LG_APHWC50 (described; preset date 2024-10-30; 3 units)
+  #   58 Gallon High-Efficiency Electric Inverter Heat Pump Water Heater (3.8/5 kW, 208/240V)
+  - ../../../test/models_json/LG_APHWC50.json
+  # LG_APHWC80 (described; preset date 2024-12-09; 3 units)
+  #   80 Gallon High-Efficiency Electric Inverter Heat Pump Water Heater (3.8/5 kW, 208/240V)
+  - ../../../test/models_json/LG_APHWC80.json
+  # BradfordWhiteAeroThermRE2H50 (described; preset date 2024-10-21; 2 units)
+  #   ENERGY STAR Certified Aerotherm 50 Gallon Residential Heat Pump Water Heater
+  - ../../../test/models_json/BradfordWhiteAeroThermRE2H50.json
+  # BradfordWhiteAeroThermRE2H65 (described; preset date 2024-10-21; 2 units)
+  #   ENERGY STAR Certified Aerotherm 65 Gallon Residential Heat Pump Water Heater
+  - ../../../test/models_json/BradfordWhiteAeroThermRE2H65.json
+  # BradfordWhiteAeroThermRE2H80 (described; preset date 2024-10-21; 2 units)
+  #   ENERGY STAR Certified Aerotherm 80 Gallon Residential Heat Pump Water Heater
+  - ../../../test/models_json/BradfordWhiteAeroThermRE2H80.json
+  # BradfordWhiteAeroThermRE2HP50 (model-numbered; preset date 2025-07-31; 2 units)
+  - ../../../test/models_json/BradfordWhiteAeroThermRE2HP50.json
+  # BradfordWhiteAeroThermRE2HP65 (model-numbered; preset date 2025-07-31; 2 units)
+  - ../../../test/models_json/BradfordWhiteAeroThermRE2HP65.json
+  # BradfordWhiteAeroThermRE2HP80 (model-numbered; preset date 2025-07-31; 2 units)
+  - ../../../test/models_json/BradfordWhiteAeroThermRE2HP80.json
+
+units:
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-50N ***
+  # Possibly discontinued: Model is not listed on the A. O. Smith at Lowe's hybrid heat pump category page
+  # (which lists only HPA10, HPS10, HPSN10 and HPV10 models); the brand-site page for HP10-50H45DV still exists
+  # but advertises a "$300 federal tax credit in 2021"; possible successors are HPS10-50H45DV and HPA10-50H45DV.
+  # (page opened and read) <https://aosmithatlowes.com/products/water-heaters/electric-water-
+  # heaters/hp10-50h45dv/>
+  - {row: 1, brand: "A. O. Smith", model_number: "HP1050H45DV ***", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2017-03-14", model: "AOSmithHPTU50", evidence_tier: 2, market_status: "possibly discontinued"}
+  - {row: 2, brand: "A. O. Smith", model_number: "HP1050H45DVCTA-130", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-80N ***
+  # Possibly discontinued: Model is not listed on the A. O. Smith at Lowe's hybrid heat pump category page
+  # (which lists only HPA10, HPS10, HPSN10 and HPV10 models); the brand-site page for HP10-80H45DV still exists
+  # but advertises a "$300 federal tax credit in 2021"; possible successors are HPS10-80H45DV and HPA10-80H45DV.
+  # (page opened and read) <https://aosmithatlowes.com/products/water-heaters/electric-water-
+  # heaters/hp10-80h45dv/>
+  - {row: 3, brand: "A. O. Smith", model_number: "HP1080H45DV ***", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2017-03-14", model: "AOSmithHPTU80", evidence_tier: 2, market_status: "possibly discontinued"}
+  - {row: 4, brand: "A. O. Smith", model_number: "HP1080H45DVCTA-130", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 5, brand: "A. O. Smith", model_number: "HPA10-40H45DV 2**", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 6, brand: "A. O. Smith", model_number: "HPA10-50H45DV 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 7, brand: "A. O. Smith", model_number: "HPA10-66H45DV 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 8, brand: "A. O. Smith", model_number: "HPA10-80H45DV 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-50 2**
+  - {row: 9, brand: "A. O. Smith", model_number: "HPS10-50H45DV 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS50", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-66 2**
+  - {row: 10, brand: "A. O. Smith", model_number: "HPS10-66H45DV 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-09-06", model: "AOSmithHPTS66", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-80 2**
+  - {row: 11, brand: "A. O. Smith", model_number: "HPS10-80H45DV 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS80", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-50 2**
+  - {row: 12, brand: "A. O. Smith", model_number: "HPSN10-50H45DV 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.4, qualified_date: "2025-04-28", model: "AOSmithHPTS50", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-66 2**
+  # Possibly discontinued: A. O. Smith at Lowe's page for HPSN10-66H45DV returns "Page Not Found" and the model
+  # is absent from the hybrid heat pump category page, which lists HPSN10-50H45DV and HPSN10-80H45DV only. (page
+  # opened and read) <https://aosmithatlowes.com/products/water-heaters/electric-water-heaters/hpsn10-66h45dv/>
+  - {row: 13, brand: "A. O. Smith", model_number: "HPSN10-66H45DV 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-04-28", model: "AOSmithHPTS66", evidence_tier: 2, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-80 2**
+  - {row: 14, brand: "A. O. Smith", model_number: "HPSN10-80H45DV 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2025-04-28", model: "AOSmithHPTS80", evidence_tier: 2, market_status: "current"}
+  - {row: 15, brand: "A. O. Smith", model_number: "HPTA-40 2**", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 16, brand: "A. O. Smith", model_number: "HPTA-50 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 17, brand: "A. O. Smith", model_number: "HPTA-66 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 18, brand: "A. O. Smith", model_number: "HPTA-80 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  # recorded HPTS-50 2..
+  - {row: 19, brand: "A. O. Smith", model_number: "HPTS-50 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS50", evidence_tier: 1, market_status: "current"}
+  # recorded HPTS-66 2..
+  - {row: 20, brand: "A. O. Smith", model_number: "HPTS-66 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-09-06", model: "AOSmithHPTS66", evidence_tier: 1, market_status: "current"}
+  # recorded HPTS-80 2..
+  - {row: 21, brand: "A. O. Smith", model_number: "HPTS-80 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS80", evidence_tier: 1, market_status: "current"}
+  # recorded model pattern HPTU-50 with suffix N, DR or CTA, series 1..
+  - {row: 22, brand: "A. O. Smith", model_number: "HPTU-50CTA 130", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: "AOSmithHPTU50", evidence_tier: 1, market_status: "current"}
+  # recorded model pattern HPTU-50 with suffix N, DR or CTA, series 1..
+  # Possibly discontinued: No DR model appears among the 42 current and discontinued products on the
+  # hotwater.com hybrid heat pump category page, and the SKU page products/HPTU-50DR-SG130.html returns 404.
+  # (page opened and read) <https://www.hotwater.com/residential/water-heaters/hybrid-electric-heat-pump/>
+  - {row: 23, brand: "A. O. Smith", model_number: "HPTU-50DR 130", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-14", model: "AOSmithHPTU50", evidence_tier: 1, market_status: "possibly discontinued"}
+  # recorded model pattern HPTU-50 with suffix N, DR or CTA, series 1..
+  - {row: 24, brand: "A. O. Smith", model_number: "HPTU-50N ***", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU50", evidence_tier: 1, market_status: "current"}
+  # recorded model pattern HPTU-66 with suffix N, DR or CTA, series 1..
+  - {row: 25, brand: "A. O. Smith", model_number: "HPTU-66CTA 130", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2021-01-18", model: "AOSmithHPTU66", evidence_tier: 1, market_status: "current"}
+  # recorded model pattern HPTU-66 with suffix N, DR or CTA, series 1..
+  # Possibly discontinued: No DR model appears among the 42 current and discontinued products on the
+  # hotwater.com hybrid heat pump category page, and the SKU page products/HPTU-66DR-SG130.html returns 404.
+  # (page opened and read) <https://www.hotwater.com/residential/water-heaters/hybrid-electric-heat-pump/>
+  - {row: 26, brand: "A. O. Smith", model_number: "HPTU-66DR 130", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2020-10-14", model: "AOSmithHPTU66", evidence_tier: 1, market_status: "possibly discontinued"}
+  # recorded model pattern HPTU-66 with suffix N, DR or CTA, series 1..
+  - {row: 27, brand: "A. O. Smith", model_number: "HPTU-66N ***", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2016-06-24", model: "AOSmithHPTU66", evidence_tier: 1, market_status: "current"}
+  # recorded model pattern HPTU-80 with suffix N or CTA, series 1..
+  - {row: 28, brand: "A. O. Smith", model_number: "HPTU-80CTA 130", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: "AOSmithHPTU80", evidence_tier: 1, market_status: "current"}
+  # recorded HPTU-80DR 1..
+  # Possibly discontinued: No DR model appears among the 42 current and discontinued products on the
+  # hotwater.com hybrid heat pump category page, and the SKU page products/HPTU-80DR-SG130.html returns 404.
+  # (page opened and read) <https://www.hotwater.com/residential/water-heaters/hybrid-electric-heat-pump/>
+  - {row: 29, brand: "A. O. Smith", model_number: "HPTU-80DR 130", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-14", model: "AOSmithHPTU80_DR", evidence_tier: 3, market_status: "possibly discontinued"}
+  # recorded model pattern HPTU-80 with suffix N or CTA, series 1..
+  - {row: 30, brand: "A. O. Smith", model_number: "HPTU-80N ***", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU80", evidence_tier: 1, market_status: "current"}
+  - {row: 31, brand: "Alsetria", model_number: "HPWH-50G", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 32, brand: "Alsetria", model_number: "HPWH-65G", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 33, brand: "Alsetria", model_number: "HPWH-80G", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 34, brand: "American", model_number: "HPA10240H045DV 2**", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 35, brand: "American", model_number: "HPA10250H045DV 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 36, brand: "American", model_number: "HPA10266H045DV 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 37, brand: "American", model_number: "HPA10280H045DV 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 38, brand: "American", model_number: "HPHE10250H045DVCTA-130", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 39, brand: "American", model_number: "HPHE10250H045DVDR 130", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-14", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-50N ***
+  - {row: 40, brand: "American", model_number: "HPHE10250H045DVN ***", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU50", evidence_tier: 2, market_status: "current"}
+  - {row: 41, brand: "American", model_number: "HPHE10266H045DVCTA-130", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 42, brand: "American", model_number: "HPHE10266H045DVDR 130", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2020-10-14", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-66N ***
+  - {row: 43, brand: "American", model_number: "HPHE10266H045DVN ***", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2016-06-24", model: "AOSmithHPTU66", evidence_tier: 2, market_status: "current"}
+  - {row: 44, brand: "American", model_number: "HPHE10280H045DVCTA-130", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 45, brand: "American", model_number: "HPHE10280H045DVDR 130", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-14", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-80N ***
+  - {row: 46, brand: "American", model_number: "HPHE10280H045DVN ***", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU80", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-50 2**
+  - {row: 47, brand: "American", model_number: "HPS10250H045DV 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS50", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-66 2**
+  - {row: 48, brand: "American", model_number: "HPS10266H045DV 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-09-06", model: "AOSmithHPTS66", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-80 2**
+  - {row: 49, brand: "American", model_number: "HPS10280H045DV 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS80", evidence_tier: 2, market_status: "current"}
+  - {row: 50, brand: "American Standard", model_number: "ASHPWH-40", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-09-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 51, brand: "American Standard", model_number: "ASHPWH-40-B", storage_volume_gal: 40, neea_tier: 3, neea_cce: 2.9, qualified_date: "2024-04-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 52, brand: "American Standard", model_number: "ASHPWH-40-JA13", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-09-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 53, brand: "American Standard", model_number: "ASHPWH-40-T", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-03-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 54, brand: "American Standard", model_number: "ASHPWH-50", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-01-01", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 55, brand: "American Standard", model_number: "ASHPWH-50-B", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2024-04-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 56, brand: "American Standard", model_number: "ASHPWH-50-JA13", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-01-01", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 57, brand: "American Standard", model_number: "ASHPWH-50-T", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-07-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 58, brand: "American Standard", model_number: "ASHPWH-65", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3, qualified_date: "2023-09-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 59, brand: "American Standard", model_number: "ASHPWH-65-B", storage_volume_gal: 65, neea_tier: 3, neea_cce: 2.9, qualified_date: "2024-04-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 60, brand: "American Standard", model_number: "ASHPWH-65-JA13", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3, qualified_date: "2023-09-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 61, brand: "American Standard", model_number: "ASHPWH-65-T", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3, qualified_date: "2025-07-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 62, brand: "American Standard", model_number: "ASHPWH-80", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-01-01", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 63, brand: "American Standard", model_number: "ASHPWH-80-B", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2024-04-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 64, brand: "American Standard", model_number: "ASHPWH-80-JA13", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-01-01", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 65, brand: "American Standard", model_number: "ASHPWH-80-T", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-07-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 66, brand: "Ariston", model_number: "ARIHPWH-40", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-04-10", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 67, brand: "Ariston", model_number: "ARIHPWH-40-B", storage_volume_gal: 40, neea_tier: 3, neea_cce: 2.9, qualified_date: "2025-04-10", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 68, brand: "Ariston", model_number: "ARIHPWH-40-T", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-03-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 69, brand: "Ariston", model_number: "ARIHPWH-50", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-04-10", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 70, brand: "Ariston", model_number: "ARIHPWH-50-B", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2025-04-10", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 71, brand: "Ariston", model_number: "ARIHPWH-50-T", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-07-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 72, brand: "Ariston", model_number: "ARIHPWH-65", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3, qualified_date: "2025-04-10", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 73, brand: "Ariston", model_number: "ARIHPWH-65-B", storage_volume_gal: 65, neea_tier: 3, neea_cce: 2.9, qualified_date: "2025-04-10", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 74, brand: "Ariston", model_number: "ARIHPWH-65-T", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3, qualified_date: "2025-07-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 75, brand: "Ariston", model_number: "ARIHPWH-80", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-04-10", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 76, brand: "Ariston", model_number: "ARIHPWH-80-B", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2025-04-10", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 77, brand: "Ariston", model_number: "ARIHPWH-80-T", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-07-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 78, brand: "Bosch", model_number: "TR7000T-50CA", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-06-25", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 79, brand: "Bosch", model_number: "TR7000T-50US", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-06-25", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 80, brand: "Bosch", model_number: "TR7000T-65CA", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 81, brand: "Bosch", model_number: "TR7000T-65US", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 82, brand: "Bosch", model_number: "TR7000T-80CA", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.6, qualified_date: "2024-06-25", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 83, brand: "Bosch", model_number: "TR7000T-80US", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.6, qualified_date: "2024-06-25", model: null, evidence_tier: null, market_status: "not checked"}
+  # recorded RE2H50S.-..... (warranty digits corrected)
+  # Possibly discontinued: Manufacturer pro page for the AeroTherm Series with Bradford White Connect lists this
+  # item only in a dated 'Inventory List' of remaining stock ('after open orders 10.13.26'), alongside the newer
+  # AeroTherm Series G2 (RE2HP5010/RE2HP6510/RE2HP8010); no discontinued label is shown, but the finite stock
+  # list suggests a run-out with G2 as successor. (page opened and read)
+  # <https://forthepro.bradfordwhite.com/our-products/usa-residential-heat-pump/aerotherm-series-heat-pump-with-
+  # bradford-white-connect>
+  - {row: 84, brand: "Bradford White", model_number: "RE2H50S10-1NCTT", storage_volume_gal: 50, neea_tier: 2, neea_cce: 3, qualified_date: "2023-01-13", model: "BradfordWhiteAeroThermRE2H50", evidence_tier: 1, market_status: "possibly discontinued"}
+  - {row: 85, brand: "Bradford White", model_number: "RE2H50S10-1NCTT-CON", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3, qualified_date: "2023-01-13", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # recorded RE2H50S.-..... (warranty digits corrected)
+  # Possibly discontinued: Manufacturer pro page lists RE2H50S6-1NCTT only in a dated 'Inventory List' of
+  # remaining stock ('after open orders 10.13.26') next to the newer AeroTherm Series G2, and the Total Home
+  # Supply product page for RE2H50S6-1NCTT now returns 404. (page opened and read)
+  # <https://forthepro.bradfordwhite.com/our-products/usa-residential-heat-pump/aerotherm-series-heat-pump-with-
+  # bradford-white-connect>
+  - {row: 86, brand: "Bradford White", model_number: "RE2H50S6-*****", storage_volume_gal: 50, neea_tier: 1, neea_cce: 3, qualified_date: "2023-01-13", model: "BradfordWhiteAeroThermRE2H50", evidence_tier: 1, market_status: "possibly discontinued"}
+  # recorded RE2H65T.-..... (warranty digits corrected)
+  # Possibly discontinued: Manufacturer pro page for the AeroTherm Series with Bradford White Connect lists this
+  # item only in a dated 'Inventory List' of remaining stock ('after open orders 10.13.26'), alongside the newer
+  # AeroTherm Series G2 (RE2HP5010/RE2HP6510/RE2HP8010); no discontinued label is shown, but the finite stock
+  # list suggests a run-out with G2 as successor. (page opened and read)
+  # <https://forthepro.bradfordwhite.com/our-products/usa-residential-heat-pump/aerotherm-series-heat-pump-with-
+  # bradford-white-connect>
+  - {row: 87, brand: "Bradford White", model_number: "RE2H65T10-1NCTT", storage_volume_gal: 65, neea_tier: 2, neea_cce: 3.2, qualified_date: "2023-01-13", model: "BradfordWhiteAeroThermRE2H65", evidence_tier: 1, market_status: "possibly discontinued"}
+  - {row: 88, brand: "Bradford White", model_number: "RE2H65T10-1NCTT-CON", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-01-13", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # recorded RE2H65T.-..... (warranty digits corrected)
+  # Possibly discontinued: Not listed on the manufacturer AeroTherm Connect page; search snippet says the
+  # Ferguson listing for RE2H65T6-1NCTT shows 'This product has been replaced by' notice. (seen only as a
+  # search-result summary) <https://www.ferguson.com/product/bradford-white-aerotherm-series-65-gal.-4.5kw-heat-
+  # pump-electric-water-heater-bre2h65t61nctt/9957846.html>
+  - {row: 89, brand: "Bradford White", model_number: "RE2H65T6-*****", storage_volume_gal: 65, neea_tier: 1, neea_cce: 3.2, qualified_date: "2023-01-13", model: "BradfordWhiteAeroThermRE2H65", evidence_tier: 1, market_status: "possibly discontinued"}
+  # recorded RE2H80T.-..... (warranty digits corrected)
+  # Possibly discontinued: Not listed on the manufacturer AeroTherm Connect page (neither Model Numbers nor
+  # Inventory List); search snippet says the Ferguson listing is marked Discontinued and Total Home Supply names
+  # RE2HP8010-1NCTT as the replacement. (seen only as a search-result summary)
+  # <https://www.ferguson.com/product/bradford-white-aerotherm-series-80-gal.tall-4.5-kw-hybrid-electric-heat-
+  # pump-water-heater-bre2h80t101nctt/9957848.html>
+  - {row: 90, brand: "Bradford White", model_number: "RE2H80T10-1NCTT", storage_volume_gal: 80, neea_tier: 2, neea_cce: 3.2, qualified_date: "2023-01-13", model: "BradfordWhiteAeroThermRE2H80", evidence_tier: 1, market_status: "possibly discontinued"}
+  - {row: 91, brand: "Bradford White", model_number: "RE2H80T10-1NCTT-CON", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-01-13", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # recorded RE2H80T.-..... (warranty digits corrected)
+  # Possibly discontinued: Not listed on the manufacturer AeroTherm Connect page; search snippet says the
+  # Ferguson listing for RE2H80T6-1NCTT is marked as replaced by another part (successor not named). (seen only
+  # as a search-result summary) <https://ferguson.com/product/bradford-white-aerotherm-series-80-gal.-4.5kw-
+  # heat-pump-electric-water-heater-bre2h80t61nctt/9957850.html>
+  - {row: 92, brand: "Bradford White", model_number: "RE2H80T6-*****", storage_volume_gal: 80, neea_tier: 1, neea_cce: 3.2, qualified_date: "2023-01-13", model: "BradfordWhiteAeroThermRE2H80", evidence_tier: 1, market_status: "possibly discontinued"}
+  # recorded RE2HP50..-1NCTT
+  - {row: 93, brand: "Bradford White", model_number: "RE2HP5010-1NCTT", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.4, qualified_date: "2025-07-07", model: "BradfordWhiteAeroThermRE2HP50", evidence_tier: 3, market_status: "current"}
+  # recorded RE2HP50..-1NCTT
+  - {row: 94, brand: "Bradford White", model_number: "RE2HP506-1NCTT", storage_volume_gal: 50, neea_tier: 1, neea_cce: 3.4, qualified_date: "2025-07-07", model: "BradfordWhiteAeroThermRE2HP50", evidence_tier: 3, market_status: "current"}
+  # recorded RE2HP65..-1NCTT
+  - {row: 95, brand: "Bradford White", model_number: "RE2HP6510-1NCTT", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.6, qualified_date: "2025-07-07", model: "BradfordWhiteAeroThermRE2HP65", evidence_tier: 3, market_status: "current"}
+  # recorded RE2HP65..-1NCTT
+  - {row: 96, brand: "Bradford White", model_number: "RE2HP656-1NCTT", storage_volume_gal: 65, neea_tier: 1, neea_cce: 3.6, qualified_date: "2025-07-07", model: "BradfordWhiteAeroThermRE2HP65", evidence_tier: 3, market_status: "current"}
+  # recorded RE2HP80..-1NCTT
+  - {row: 97, brand: "Bradford White", model_number: "RE2HP8010-1NCTT", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2025-07-07", model: "BradfordWhiteAeroThermRE2HP80", evidence_tier: 3, market_status: "current"}
+  # recorded RE2HP80..-1NCTT
+  - {row: 98, brand: "Bradford White", model_number: "RE2HP806-1NCTT", storage_volume_gal: 80, neea_tier: 1, neea_cce: 3.4, qualified_date: "2025-07-07", model: "BradfordWhiteAeroThermRE2HP80", evidence_tier: 3, market_status: "current"}
+  - {row: 99, brand: "Cala", model_number: "RDH6524M1-DR", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-08-06", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 100, brand: "Custom Comfort", model_number: "CCOHPWH50A", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-12-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 101, brand: "Custom Comfort", model_number: "CCOHPWH65A", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-12-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 102, brand: "Custom Comfort", model_number: "CCOHPWH80A", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-12-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 103, brand: "ECO-AIR", model_number: "HPWH-50G", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 104, brand: "ECO-AIR", model_number: "HPWH-65G", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 105, brand: "ECO-AIR", model_number: "HPWH-80G", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 106, brand: "Eco-Logical", model_number: "ECO-50HPM1A", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-01-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 107, brand: "Eco-Logical", model_number: "ECO-65HPM1A", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-02-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 108, brand: "Eco-Logical", model_number: "ECO-80HPM1A", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-01-07", model: null, evidence_tier: null, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H40 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  - {row: 109, brand: "Friedrich", model_number: "PRO H40 T2 FD310UM", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-10-31", model: "Rheem2020Build40", evidence_tier: 4, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H50 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  - {row: 110, brand: "Friedrich", model_number: "PRO H50 T2 FD310UM", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-10-31", model: "Rheem2020Build50", evidence_tier: 4, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H65 T2 RH310BM; draw pattern:
+  # listed High, preset Medium (simulated)
+  - {row: 111, brand: "Friedrich", model_number: "PRO H65 T2 FD310UM", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-10-31", model: "Rheem2020Build65", evidence_tier: 4, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H80 T2 RH310BM
+  - {row: 112, brand: "Friedrich", model_number: "PRO H80 T2 FD310UM", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-10-31", model: "Rheem2020Build80", evidence_tier: 4, market_status: "not checked"}
+  - {row: 113, brand: "Friedrich", model_number: "PROH40 T2 FD350BM", storage_volume_gal: 40, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 114, brand: "Friedrich", model_number: "PROH40 T2 FD350UM", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 115, brand: "Friedrich", model_number: "PROH40 T2 FD400-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 116, brand: "Friedrich", model_number: "PROH40 T2 FD400-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 117, brand: "Friedrich", model_number: "PROH50 T2 FD350BM", storage_volume_gal: 50, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 118, brand: "Friedrich", model_number: "PROH50 T2 FD350UM", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 119, brand: "Friedrich", model_number: "PROH50 T2 FD400-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 120, brand: "Friedrich", model_number: "PROH50 T2 FD400-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 121, brand: "Friedrich", model_number: "PROH50 T2 FD400-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 122, brand: "Friedrich", model_number: "PROH65 T2 FD350BM", storage_volume_gal: 65, neea_tier: 2, neea_cce: 3.3, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 123, brand: "Friedrich", model_number: "PROH65 T2 FD350UM", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 124, brand: "Friedrich", model_number: "PROH65 T2 FD400-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 125, brand: "Friedrich", model_number: "PROH65 T2 FD400-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 126, brand: "Friedrich", model_number: "PROH65 T2 FD400-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 127, brand: "Friedrich", model_number: "PROH80 T2 FD350BM", storage_volume_gal: 80, neea_tier: 2, neea_cce: 3.2, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 128, brand: "Friedrich", model_number: "PROH80 T2 FD350UM", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 129, brand: "Friedrich", model_number: "PROH80 T2 FD400-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 130, brand: "Friedrich", model_number: "PROH80 T2 FD400-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 131, brand: "Friedrich", model_number: "PROH80 T2 FD400-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 132, brand: "Friedrich", model_number: "PROPH40 T2 FD400-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 133, brand: "GE", model_number: "PH40S10BPY01", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.7, qualified_date: "2025-07-01", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 134, brand: "GE", model_number: "PH50S10BNY01", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.8, qualified_date: "2025-07-01", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 135, brand: "GE", model_number: "PH50S10BPY01", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.6, qualified_date: "2025-07-01", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 136, brand: "GE", model_number: "PH65S10BNY01", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.6, qualified_date: "2025-08-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 137, brand: "GE", model_number: "PH65S10BPY01", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.6, qualified_date: "2025-08-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 138, brand: "GE", model_number: "PH80S10BNY01", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.8, qualified_date: "2025-08-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 139, brand: "GE", model_number: "PH80S10BPY01", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.7, qualified_date: "2025-08-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 140, brand: "GE", model_number: "PK50S10FNY01", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.6, qualified_date: "2025-07-01", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 141, brand: "GE", model_number: "PK65S10FNY01", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-08-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 142, brand: "GE", model_number: "PK80S10FNY01", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.8, qualified_date: "2025-08-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 143, brand: "Gridless", model_number: "AYHW50G", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 144, brand: "Gridless", model_number: "AYHW80G", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 145, brand: "Lennox", model_number: "WHHP040T45MD240S****", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-03-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 146, brand: "Lennox", model_number: "WHHP050T45MD240S****", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2026-03-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 147, brand: "Lennox", model_number: "WHHP065T45MD240S****", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3, qualified_date: "2026-03-04", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 148, brand: "Lennox", model_number: "WHHP080T45MD240S****", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-03-04", model: null, evidence_tier: null, market_status: "not checked"}
+  # recorded APHWC501.
+  - {row: 149, brand: "LG", model_number: "APHWC501D", storage_volume_gal: 58, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-05-21", model: "LG_APHWC50", evidence_tier: 1, market_status: "unknown"}
+  # recorded APHWC501.
+  - {row: 150, brand: "LG", model_number: "APHWC501L", storage_volume_gal: 58, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-05-21", model: "LG_APHWC50", evidence_tier: 1, market_status: "current"}
+  # recorded APHWC501.
+  - {row: 151, brand: "LG", model_number: "APHWC501M", storage_volume_gal: 58, neea_tier: 2, neea_cce: 3.3, qualified_date: "2024-05-15", model: "LG_APHWC50", evidence_tier: 1, market_status: "current"}
+  - {row: 152, brand: "LG", model_number: "APHWC502D", storage_volume_gal: 58, neea_tier: 4, neea_cce: 3.5, qualified_date: "2026-04-22", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 153, brand: "LG", model_number: "APHWC502L", storage_volume_gal: 58, neea_tier: 4, neea_cce: 3.5, qualified_date: "2026-04-22", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 154, brand: "LG", model_number: "APHWC502M", storage_volume_gal: 58, neea_tier: 2, neea_cce: 3.5, qualified_date: "2026-04-22", model: null, evidence_tier: null, market_status: "not checked"}
+  # recorded APHWC801.
+  - {row: 155, brand: "LG", model_number: "APHWC801D", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-05-21", model: "LG_APHWC80", evidence_tier: 1, market_status: "unknown"}
+  # recorded APHWC801.
+  - {row: 156, brand: "LG", model_number: "APHWC801L", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-05-21", model: "LG_APHWC80", evidence_tier: 1, market_status: "current"}
+  # recorded APHWC801.
+  - {row: 157, brand: "LG", model_number: "APHWC801M", storage_volume_gal: 80, neea_tier: 2, neea_cce: 3.3, qualified_date: "2024-05-15", model: "LG_APHWC80", evidence_tier: 1, market_status: "current"}
+  - {row: 158, brand: "LG", model_number: "APHWC802D", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.5, qualified_date: "2026-04-22", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 159, brand: "LG", model_number: "APHWC802L", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.5, qualified_date: "2026-04-22", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 160, brand: "LG", model_number: "APHWC802M", storage_volume_gal: 80, neea_tier: 2, neea_cce: 3.5, qualified_date: "2026-04-22", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 161, brand: "LG", model_number: "R5TT20F-SA0", storage_volume_gal: 58, neea_tier: 2, neea_cce: 3, qualified_date: "2023-06-23", model: null, evidence_tier: null, market_status: "not checked"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-50N ***
+  - {row: 162, brand: "Lochinvar", model_number: "HPA052KD ***", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU50", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-66N ***
+  - {row: 163, brand: "Lochinvar", model_number: "HPA068KD ***", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2016-06-24", model: "AOSmithHPTU66", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-80N ***
+  - {row: 164, brand: "Lochinvar", model_number: "HPA082KD ***", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU80", evidence_tier: 2, market_status: "current"}
+  - {row: 165, brand: "Lochinvar", model_number: "HPPA040KD 2**", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 166, brand: "Lochinvar", model_number: "HPPA050KD 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 167, brand: "Lochinvar", model_number: "HPPA065KD 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 168, brand: "Lochinvar", model_number: "HPPA080KD 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-50 2**
+  - {row: 169, brand: "Lochinvar", model_number: "HPSA050KD 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS50", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-66 2**
+  - {row: 170, brand: "Lochinvar", model_number: "HPSA065KD 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-09-06", model: "AOSmithHPTS66", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-80 2**
+  - {row: 171, brand: "Lochinvar", model_number: "HPSA080KD 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS80", evidence_tier: 2, market_status: "current"}
+  - {row: 172, brand: "Midea", model_number: "CAN3-RSJ-15/190RDVN3-L4", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-07-16", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 173, brand: "Midea", model_number: "CAN3-RSJ-15/250RDVN3-L3", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 174, brand: "Midea", model_number: "CAN3-RSJ-15/250RDVN3-L4", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 175, brand: "Midea", model_number: "CAN3-RSJ-15/300RDVN3-L4", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 176, brand: "Midea", model_number: "MAHW-50VN3A", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-06-17", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 177, brand: "Midea", model_number: "MAHW-50VN3B", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 178, brand: "Midea", model_number: "MAHW-65VN3A", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 179, brand: "Midea", model_number: "MAHW-65VN3B", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 180, brand: "Midea", model_number: "MAHW-80VN3A", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-06-17", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 181, brand: "Midea", model_number: "MAHW-80VN3B", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 182, brand: "Midea", model_number: "MAWH50D2AKH", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 183, brand: "Midea", model_number: "MAWH80D2AKH", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 184, brand: "Midea", model_number: "MCHW-50VN3A", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 185, brand: "Midea", model_number: "MCHW-50VN3B", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 186, brand: "Midea", model_number: "MCHW-65VN3A", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 187, brand: "Midea", model_number: "MCHW-65VN3B", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 188, brand: "Midea", model_number: "MCHW-80VN3A", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 189, brand: "Midea", model_number: "MCHW-80VN3B", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 190, brand: "Midea", model_number: "US3-RSJ-15/190RDVN3-L3", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-06-17", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 191, brand: "Midea", model_number: "US3-RSJ-15/190RDVN3-L4", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-07-16", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 192, brand: "Midea", model_number: "US3-RSJ-15/250RDVN3-L3", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 193, brand: "Midea", model_number: "US3-RSJ-15/250RDVN3-L4", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 194, brand: "Midea", model_number: "US3-RSJ-15/300RDVN3-L3", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-06-17", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 195, brand: "Navien", model_number: "NWP500S050AUMB", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-08-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 196, brand: "Navien", model_number: "NWP500S065AUMB", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-08-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 197, brand: "Navien", model_number: "NWP500S080AUMB", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-08-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 198, brand: "Novair", model_number: "TCL-50GL-R134A", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 199, brand: "Novair", model_number: "TCL-65GL-R134A", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 200, brand: "Novair", model_number: "TCL-80GL-R134A", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 201, brand: "Perfect Aire", model_number: "1PAWH50G", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 202, brand: "Reliance", model_number: "10-40-DHPTA 2**", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 203, brand: "Reliance", model_number: "10-50-DHPHTCTA 130", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-50N ***
+  # Possibly discontinued: Not listed among the 17 current and discontinued products on the
+  # reliancewaterheaters.com hybrid heat pump category page and the SKU page products/10-50-DHPHTNE-SG130.html
+  # returns 404; site search for DHPHTNE returns only the 10-66-DHPHTNE 120 page marked "Series Discontinued".
+  # (page opened and read) <https://www.reliancewaterheaters.com/water-heaters/residential-water-heaters/hybrid-
+  # electric-heat-pump/>
+  - {row: 204, brand: "Reliance", model_number: "10-50-DHPHTNE ***", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU50", evidence_tier: 2, market_status: "possibly discontinued"}
+  - {row: 205, brand: "Reliance", model_number: "10-50-DHPTA 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-50 2**
+  - {row: 206, brand: "Reliance", model_number: "10-50-DHPTS 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS50", evidence_tier: 2, market_status: "current"}
+  - {row: 207, brand: "Reliance", model_number: "10-66-DHPHTCTA 130", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-66N ***
+  # Possibly discontinued: Manufacturer support page is titled "Series Discontinued: 10-66-DHPHTNE" (series
+  # 120); no current DHPHTNE product appears on reliancewaterheaters.com. (page opened and read)
+  # <https://www.reliancewaterheaters.com/support/heat-pump-hybrid-electric-heat-
+  # pump/10-66-dhphtne-120/100304837.html>
+  - {row: 208, brand: "Reliance", model_number: "10-66-DHPHTNE ***", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2016-06-24", model: "AOSmithHPTU66", evidence_tier: 2, market_status: "possibly discontinued"}
+  - {row: 209, brand: "Reliance", model_number: "10-66-DHPTA 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-66 2**
+  - {row: 210, brand: "Reliance", model_number: "10-66-DHPTS 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.6, qualified_date: "2022-06-16", model: "AOSmithHPTS66", evidence_tier: 2, market_status: "current"}
+  - {row: 211, brand: "Reliance", model_number: "10-80-DHPHTCTA 130", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-80N ***
+  # Possibly discontinued: Not listed among the 17 current and discontinued products on the
+  # reliancewaterheaters.com hybrid heat pump category page and the SKU page products/10-80-DHPHTNE-SG130.html
+  # returns 404; site search for DHPHTNE returns only the 10-66-DHPHTNE 120 page marked "Series Discontinued".
+  # (page opened and read) <https://www.reliancewaterheaters.com/water-heaters/residential-water-heaters/hybrid-
+  # electric-heat-pump/>
+  - {row: 212, brand: "Reliance", model_number: "10-80-DHPHTNE ***", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU80", evidence_tier: 2, market_status: "possibly discontinued"}
+  - {row: 213, brand: "Reliance", model_number: "10-80-DHPTA 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-80 2**
+  - {row: 214, brand: "Reliance", model_number: "10-80-DHPTS 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS80", evidence_tier: 2, market_status: "unknown"}
+  - {row: 215, brand: "Rheem", model_number: "CPRO H40 T2 RH310BM", storage_volume_gal: 40, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 216, brand: "Rheem", model_number: "CPRO H50 T2 RH310BM", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H65 T2 RH310BM; draw pattern:
+  # listed High, preset Medium (simulated)
+  # Possibly discontinued: No Rheem or retailer page found for this Canadian SKU and it is not on rheem.ca;
+  # same-size US sibling PRO H65 T2 RH310BM evidence: Rheem's HP-310BM builder spec sheet (form HP-310BM Rev. 6,
+  # 01/25) now lists only PROUH40/50/65/80 T2 RH350BM models and no RH310BM models; not found at Pace Supply or
+  # on rheem.com. (inferred from a sibling model) <https://media.rheem.com/blobazrheem/wp-
+  # content/uploads/sites/36/2025/02/HP-310BM-Hybrid-Builder-Spec-Sheet-revised.pdf>
+  - {row: 217, brand: "Rheem", model_number: "CPRO H65 T2 RH310BM", storage_volume_gal: 65, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-23", model: "Rheem2020Build65", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 218, brand: "Rheem", model_number: "CPRO H80 T2 RH310BM", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 219, brand: "Rheem", model_number: "CPROPH40 T2 RH350BM", storage_volume_gal: 40, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 220, brand: "Rheem", model_number: "CPROPH40 T2 RH375-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 221, brand: "Rheem", model_number: "CPROPH40 T2 RH375-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 222, brand: "Rheem", model_number: "CPROPH40 T2 RH375-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 223, brand: "Rheem", model_number: "CPROPH40 T2 RH400-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "current"}
+  - {row: 224, brand: "Rheem", model_number: "CPROPH40 T2 RH400-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 225, brand: "Rheem", model_number: "CPROPH40 T2 RH400-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 226, brand: "Rheem", model_number: "CPROPH50 T2 RH350BM", storage_volume_gal: 50, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 227, brand: "Rheem", model_number: "CPROPH50 T2 RH375-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 228, brand: "Rheem", model_number: "CPROPH50 T2 RH375-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 229, brand: "Rheem", model_number: "CPROPH50 T2 RH375-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 230, brand: "Rheem", model_number: "CPROPH50 T2 RH400-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 231, brand: "Rheem", model_number: "CPROPH50 T2 RH400-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 232, brand: "Rheem", model_number: "CPROPH50 T2 RH400-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 233, brand: "Rheem", model_number: "CPROPH65 T2 RH350BM", storage_volume_gal: 65, neea_tier: 2, neea_cce: 3.3, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH65 T2 RH375-15
+  # Possibly discontinued: Not listed on rheem.ca heat pump water heater pages, which list the CPROPH RH400
+  # versions; same-size US sibling PROPH65 T2 RH375-15 is marked discontinued at Pace Supply with replacement
+  # PROPH65 T2 RH400-15. (inferred from a sibling model) <https://www.pacesupply.com/Product/RHEN65HP515A>
+  - {row: 234, brand: "Rheem", model_number: "CPROPH65 T2 RH375-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: "Rheem2020Prem65", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 235, brand: "Rheem", model_number: "CPROPH65 T2 RH375-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 236, brand: "Rheem", model_number: "CPROPH65 T2 RH375-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 237, brand: "Rheem", model_number: "CPROPH65 T2 RH400-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 238, brand: "Rheem", model_number: "CPROPH65 T2 RH400-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 239, brand: "Rheem", model_number: "CPROPH65 T2 RH400-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 240, brand: "Rheem", model_number: "CPROPH80 T2 RH350BM", storage_volume_gal: 80, neea_tier: 2, neea_cce: 3.2, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH80 T2 RH375-15
+  # Possibly discontinued: Not listed on rheem.ca heat pump water heater pages, which list the CPROPH RH400
+  # versions; same-size US sibling PROPH80 T2 RH375-15 is marked discontinued at Pace Supply with replacement
+  # PROPH80 T2 RH400-15. (inferred from a sibling model) <https://www.pacesupply.com/Product/RHEN80HP515A>
+  - {row: 241, brand: "Rheem", model_number: "CPROPH80 T2 RH375-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: "Rheem2020Prem80", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 242, brand: "Rheem", model_number: "CPROPH80 T2 RH375-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 243, brand: "Rheem", model_number: "CPROPH80 T2 RH375-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 244, brand: "Rheem", model_number: "CPROPH80 T2 RH400-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 245, brand: "Rheem", model_number: "CPROPH80 T2 RH400-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 246, brand: "Rheem", model_number: "CPROPH80 T2 RH400-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 247, brand: "Rheem", model_number: "CXE40T10H22U1", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 248, brand: "Rheem", model_number: "CXE40T10H22UO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 249, brand: "Rheem", model_number: "CXE40T10H45U1", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 250, brand: "Rheem", model_number: "CXE40T10H45UO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 251, brand: "Rheem", model_number: "CXE40T10HS45U1", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 252, brand: "Rheem", model_number: "CXE40T10HS45UO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 253, brand: "Rheem", model_number: "CXE50T10H22U1", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 254, brand: "Rheem", model_number: "CXE50T10H22UO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 255, brand: "Rheem", model_number: "CXE50T10H45U1", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 256, brand: "Rheem", model_number: "CXE50T10H45UO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 257, brand: "Rheem", model_number: "CXE50T10HS45U1", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 258, brand: "Rheem", model_number: "CXE50T10HS45UO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 259, brand: "Rheem", model_number: "CXE65T10H22U1", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 260, brand: "Rheem", model_number: "CXE65T10H22UO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 261, brand: "Rheem", model_number: "CXE65T10H45U1", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 262, brand: "Rheem", model_number: "CXE65T10H45UO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 263, brand: "Rheem", model_number: "CXE65T10HS45U1", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 264, brand: "Rheem", model_number: "CXE65T10HS45UO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 265, brand: "Rheem", model_number: "CXE80T10H22U1", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 266, brand: "Rheem", model_number: "CXE80T10H22UO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 267, brand: "Rheem", model_number: "CXE80T10H45U1", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 268, brand: "Rheem", model_number: "CXE80T10H45UO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 269, brand: "Rheem", model_number: "CXE80T10HS45U1", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 270, brand: "Rheem", model_number: "CXE80T10HS45UO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "unknown"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H40 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  # Possibly discontinued: No Rheem or retailer page found for this Canadian SKU and it is not on rheem.ca;
+  # same-size US sibling PRO H40 T2 RH310BM evidence: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL
+  # SALES FINAL* NO RETURNS' and names PROUH40 T2 RH350BM as its replacement. (inferred from a sibling model)
+  # <https://www.pacesupply.com/Product/RHEN40HPBM5>
+  - {row: 271, brand: "Rheem", model_number: "ECE H40 T2 RH310BM", storage_volume_gal: 40, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-23", model: "Rheem2020Build40", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H50 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  # Possibly discontinued: No Rheem or retailer page found for this Canadian SKU and it is not on rheem.ca;
+  # same-size US sibling PRO H50 T2 RH310BM evidence: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL
+  # SALES FINAL* NO RETURNS' and names PROUH50 T2 RH350BM as its replacement. (inferred from a sibling model)
+  # <https://www.pacesupply.com/Product/RHEN50HPBM5>
+  - {row: 272, brand: "Rheem", model_number: "ECE H50 T2 RH310BM", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-23", model: "Rheem2020Build50", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 273, brand: "Rheem", model_number: "ECE H65 T2 RH310BM", storage_volume_gal: 65, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H80 T2 RH310BM
+  # Possibly discontinued: No Rheem or retailer page found for this Canadian SKU and it is not on rheem.ca;
+  # same-size US sibling PRO H80 T2 RH310BM evidence: Rheem's HP-310BM builder spec sheet (form HP-310BM Rev. 6,
+  # 01/25) now lists only PROUH40/50/65/80 T2 RH350BM models and no RH310BM models; not found at Pace Supply or
+  # on rheem.com. (inferred from a sibling model) <https://media.rheem.com/blobazrheem/wp-
+  # content/uploads/sites/36/2025/02/HP-310BM-Hybrid-Builder-Spec-Sheet-revised.pdf>
+  - {row: 274, brand: "Rheem", model_number: "ECE H80 T2 RH310BM", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-23", model: "Rheem2020Build80", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 275, brand: "Rheem", model_number: "ECEPH40 T2 RH350BM", storage_volume_gal: 40, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 276, brand: "Rheem", model_number: "ECEPH40 T2 RH375-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 277, brand: "Rheem", model_number: "ECEPH40 T2 RH375-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 278, brand: "Rheem", model_number: "ECEPH40 T2 RH375-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 279, brand: "Rheem", model_number: "ECEPH40 T2 RH400-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "unknown"}
+  - {row: 280, brand: "Rheem", model_number: "ECEPH40 T2 RH400-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 281, brand: "Rheem", model_number: "ECEPH40 T2 RH400-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 282, brand: "Rheem", model_number: "ECEPH50 T2 RH350BM", storage_volume_gal: 50, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 283, brand: "Rheem", model_number: "ECEPH50 T2 RH375-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 284, brand: "Rheem", model_number: "ECEPH50 T2 RH375-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 285, brand: "Rheem", model_number: "ECEPH50 T2 RH375-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 286, brand: "Rheem", model_number: "ECEPH50 T2 RH400-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 287, brand: "Rheem", model_number: "ECEPH50 T2 RH400-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 288, brand: "Rheem", model_number: "ECEPH50 T2 RH400-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 289, brand: "Rheem", model_number: "ECEPH65 T2 RH350BM", storage_volume_gal: 65, neea_tier: 2, neea_cce: 3.3, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 290, brand: "Rheem", model_number: "ECEPH65 T2 RH375-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 291, brand: "Rheem", model_number: "ECEPH65 T2 RH375-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 292, brand: "Rheem", model_number: "ECEPH65 T2 RH375-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 293, brand: "Rheem", model_number: "ECEPH65 T2 RH400-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 294, brand: "Rheem", model_number: "ECEPH65 T2 RH400-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 295, brand: "Rheem", model_number: "ECEPH65 T2 RH400-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 296, brand: "Rheem", model_number: "ECEPH80 T2 RH350BM", storage_volume_gal: 80, neea_tier: 2, neea_cce: 3.2, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 297, brand: "Rheem", model_number: "ECEPH80 T2 RH375-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 298, brand: "Rheem", model_number: "ECEPH80 T2 RH375-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 299, brand: "Rheem", model_number: "ECEPH80 T2 RH375-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2020-10-23", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 300, brand: "Rheem", model_number: "ECEPH80 T2 RH400-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 301, brand: "Rheem", model_number: "ECEPH80 T2 RH400-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 302, brand: "Rheem", model_number: "ECEPH80 T2 RH400-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "unknown"}
+  # lineage: Rheem builder line: Professional Classic RH310BM / RH350BM; generation PRO H RH310BM (first date
+  # 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months; draw pattern: listed
+  # Medium, preset Low (simulated)
+  # Possibly discontinued: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL SALES FINAL* NO RETURNS' and
+  # names PROUH40 T2 RH350BM as its replacement. (page opened and read)
+  # <https://www.pacesupply.com/Product/RHEN40HPBM5>
+  - {row: 303, brand: "Rheem", model_number: "PRO H40 T2 RH310BM", storage_volume_gal: 40, neea_tier: 3, neea_cce: 2.9, qualified_date: "2023-05-17", model: "Rheem2020Build40", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H40 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  - {row: 304, brand: "Rheem", model_number: "PRO H40 T2 RH310UM", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-10-31", model: "Rheem2020Build40", evidence_tier: 4, market_status: "not checked"}
+  # lineage: Rheem builder line: Professional Classic RH310BM / RH350BM; generation PRO H RH310BM (first date
+  # 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months; draw pattern: listed
+  # Medium, preset Low (simulated)
+  # Possibly discontinued: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL SALES FINAL* NO RETURNS' and
+  # names PROUH50 T2 RH350BM as its replacement. (page opened and read)
+  # <https://www.pacesupply.com/Product/RHEN50HPBM5>
+  - {row: 305, brand: "Rheem", model_number: "PRO H50 T2 RH310BM", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2023-05-17", model: "Rheem2020Build50", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H50 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  - {row: 306, brand: "Rheem", model_number: "PRO H50 T2 RH310UM", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-10-31", model: "Rheem2020Build50", evidence_tier: 4, market_status: "not checked"}
+  # lineage: Rheem builder line: Professional Classic RH310BM / RH350BM; generation PRO H RH310BM (first date
+  # 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months; draw pattern: listed
+  # High, preset Medium (simulated)
+  # Possibly discontinued: Rheem's HP-310BM builder spec sheet (form HP-310BM Rev. 6, 01/25) now lists only
+  # PROUH40/50/65/80 T2 RH350BM models and no RH310BM models; not found at Pace Supply or on rheem.com. (page
+  # opened and read) <https://media.rheem.com/blobazrheem/wp-content/uploads/sites/36/2025/02/HP-310BM-Hybrid-
+  # Builder-Spec-Sheet-revised.pdf>
+  - {row: 307, brand: "Rheem", model_number: "PRO H65 T2 RH310BM", storage_volume_gal: 65, neea_tier: 3, neea_cce: 2.9, qualified_date: "2023-05-17", model: "Rheem2020Build65", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H65 T2 RH310BM; draw pattern:
+  # listed High, preset Medium (simulated)
+  - {row: 308, brand: "Rheem", model_number: "PRO H65 T2 RH310UM", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-10-31", model: "Rheem2020Build65", evidence_tier: 4, market_status: "not checked"}
+  # lineage: Rheem builder line: Professional Classic RH310BM / RH350BM; generation PRO H RH310BM (first date
+  # 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months
+  # Possibly discontinued: Rheem's HP-310BM builder spec sheet (form HP-310BM Rev. 6, 01/25) now lists only
+  # PROUH40/50/65/80 T2 RH350BM models and no RH310BM models; not found at Pace Supply or on rheem.com. (page
+  # opened and read) <https://media.rheem.com/blobazrheem/wp-content/uploads/sites/36/2025/02/HP-310BM-Hybrid-
+  # Builder-Spec-Sheet-revised.pdf>
+  - {row: 309, brand: "Rheem", model_number: "PRO H80 T2 RH310BM", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2023-05-17", model: "Rheem2020Build80", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H80 T2 RH310BM
+  - {row: 310, brand: "Rheem", model_number: "PRO H80 T2 RH310UM", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-10-31", model: "Rheem2020Build80", evidence_tier: 4, market_status: "not checked"}
+  # lineage: Rheem premium lines: Performance Platinum XE..H45 and Professional Prestige PROPH; generation PROPH
+  # RH375 (first date 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months
+  # Possibly discontinued: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL SALES FINAL* NO RETURNS' and
+  # names PROPH40 T2 RH400-15 as its replacement; Rheem's own page for this SKU is still live. (page opened and
+  # read) <https://www.pacesupply.com/Product/RHEN40HP515A>
+  - {row: 311, brand: "Rheem", model_number: "PROPH40 T2 RH375-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 312, brand: "Rheem", model_number: "PROPH40 T2 RH375-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 313, brand: "Rheem", model_number: "PROPH40 T2 RH375-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 314, brand: "Rheem", model_number: "PROPH40 T2 RH400-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "current"}
+  - {row: 315, brand: "Rheem", model_number: "PROPH40 T2 RH400-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 316, brand: "Rheem", model_number: "PROPH40 T2 RH400-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage: Rheem 120 V dedicated-circuit plug-in lines without a mixing valve; generation PROPH T0 RH120
+  # (first date 2022-07-15) is the newest on the market by the preset date 2022-09-22 plus 12 months; draw
+  # pattern: listed Medium, preset Low (simulated)
+  # Possibly discontinued: Pace Supply listing names PROPH50 T0 RH120-M as the replacement product (no
+  # discontinued text); Rheem's own page for this SKU is still live. (page opened and read)
+  # <https://www.pacesupply.com/Product/RHEN50HP120>
+  - {row: 317, brand: "Rheem", model_number: "PROPH50 T0 RH120", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.7, qualified_date: "2022-07-18", model: "RheemPlugInDedicated50", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage: Rheem premium lines: Performance Platinum XE..H45 and Professional Prestige PROPH; generation PROPH
+  # RH375 (first date 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months; draw
+  # pattern: listed Medium, preset Low (simulated)
+  # Possibly discontinued: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL SALES FINAL* NO RETURNS' and
+  # names PROPH50 T2 RH400-15 as its replacement; Rheem's own page for this SKU is still live. (page opened and
+  # read) <https://www.pacesupply.com/Product/RHEN50HP515A>
+  - {row: 318, brand: "Rheem", model_number: "PROPH50 T2 RH375-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem50", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 319, brand: "Rheem", model_number: "PROPH50 T2 RH375-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage: Rheem premium lines: Performance Platinum XE..H45 and Professional Prestige PROPH; generation PROPH
+  # RH375 (first date 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months
+  # Possibly discontinued: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL SALES FINAL* NO RETURNS' and
+  # names PROPH50 T2 RH400-SO as its replacement; Rheem's own page for this SKU is still live. (page opened and
+  # read) <https://www.pacesupply.com/Product/RHEN50HP5LG>
+  - {row: 320, brand: "Rheem", model_number: "PROPH50 T2 RH375-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem50", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 321, brand: "Rheem", model_number: "PROPH50 T2 RH400-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 322, brand: "Rheem", model_number: "PROPH50 T2 RH400-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 323, brand: "Rheem", model_number: "PROPH50 T2 RH400-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage: Rheem premium lines: Performance Platinum XE..H45 and Professional Prestige PROPH; generation PROPH
+  # RH375 (first date 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months
+  # Possibly discontinued: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL SALES FINAL* NO RETURNS' and
+  # names PROPH65 T2 RH400-15 as its replacement; Rheem's own page for this SKU is still live. (page opened and
+  # read) <https://www.pacesupply.com/Product/RHEN65HP515A>
+  - {row: 324, brand: "Rheem", model_number: "PROPH65 T2 RH375-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem65", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 325, brand: "Rheem", model_number: "PROPH65 T2 RH375-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 326, brand: "Rheem", model_number: "PROPH65 T2 RH375-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 327, brand: "Rheem", model_number: "PROPH65 T2 RH400-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 328, brand: "Rheem", model_number: "PROPH65 T2 RH400-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 329, brand: "Rheem", model_number: "PROPH65 T2 RH400-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage: Rheem premium lines: Performance Platinum XE..H45 and Professional Prestige PROPH; generation PROPH
+  # RH375 (first date 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months
+  # Possibly discontinued: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL SALES FINAL* NO RETURNS' and
+  # names PROPH80 T2 RH400-15 as its replacement; Rheem's own page for this SKU is still live. (page opened and
+  # read) <https://www.pacesupply.com/Product/RHEN80HP515A>
+  - {row: 330, brand: "Rheem", model_number: "PROPH80 T2 RH375-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem80", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 331, brand: "Rheem", model_number: "PROPH80 T2 RH375-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage: Rheem premium lines: Performance Platinum XE..H45 and Professional Prestige PROPH; generation PROPH
+  # RH375 (first date 2020-04-30) is the newest on the market by the preset date 2020-06-08 plus 12 months
+  # Possibly discontinued: Pace Supply listing is marked 'DISCONTINUED ITEM *ALL SALES FINAL* NO RETURNS' and
+  # names PROPH80 T2 RH400-SO as its replacement; the Rheem product page for this SKU returns 404. (page opened
+  # and read) <https://www.pacesupply.com/Product/RHEN80HP5LG>
+  - {row: 332, brand: "Rheem", model_number: "PROPH80 T2 RH375-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem80", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 333, brand: "Rheem", model_number: "PROPH80 T2 RH400-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 334, brand: "Rheem", model_number: "PROPH80 T2 RH400-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 335, brand: "Rheem", model_number: "PROPH80 T2 RH400-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 336, brand: "Rheem", model_number: "PROUH40 T2 RH350BM", storage_volume_gal: 40, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 337, brand: "Rheem", model_number: "PROUH40 T2 RH350UM", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 338, brand: "Rheem", model_number: "PROUH50 T2 RH350BM", storage_volume_gal: 50, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 339, brand: "Rheem", model_number: "PROUH50 T2 RH350UM", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 340, brand: "Rheem", model_number: "PROUH65 T2 RH350BM", storage_volume_gal: 65, neea_tier: 2, neea_cce: 3.3, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 341, brand: "Rheem", model_number: "PROUH65 T2 RH350UM", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 342, brand: "Rheem", model_number: "PROUH80 T2 RH350BM", storage_volume_gal: 80, neea_tier: 2, neea_cce: 3.2, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 343, brand: "Rheem", model_number: "PROUH80 T2 RH350UM", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 344, brand: "Rheem", model_number: "XE40T10H22U0", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 345, brand: "Rheem", model_number: "XE40T10H22U1", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "not checked"}
+  - {row: 346, brand: "Rheem", model_number: "XE40T10H45U0", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 347, brand: "Rheem", model_number: "XE40T10H45U1", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 348, brand: "Rheem", model_number: "XE40T10HS45U0", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 349, brand: "Rheem", model_number: "XE40T10HS45U1", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage: Rheem 120 V dedicated-circuit plug-in lines without a mixing valve; generation XE..T10H15U0 /
+  # HD00U0 (first date 2022-07-15) is the newest on the market by the preset date 2022-09-22 plus 12 months;
+  # draw pattern: listed Medium, preset Low (simulated)
+  - {row: 350, brand: "Rheem", model_number: "XE50T10H15U0", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.7, qualified_date: "2022-07-18", model: "RheemPlugInDedicated50", evidence_tier: 4, market_status: "unknown"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH50 T2 RH375-15; draw pattern:
+  # listed Medium, preset Low (simulated)
+  - {row: 351, brand: "Rheem", model_number: "XE50T10H22U0", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem50", evidence_tier: 4, market_status: "current"}
+  - {row: 352, brand: "Rheem", model_number: "XE50T10H22U1", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 353, brand: "Rheem", model_number: "XE50T10H45U0", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 354, brand: "Rheem", model_number: "XE50T10H45U1", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage: Rheem 120 V dedicated-circuit plug-in lines without a mixing valve; generation XE..T10H15U0 /
+  # HD00U0 (first date 2022-07-15) is the newest on the market by the preset date 2022-09-22 plus 12 months;
+  # draw pattern: listed Medium, preset Low (simulated)
+  - {row: 355, brand: "Rheem", model_number: "XE50T10HD00U0", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.7, qualified_date: "2025-05-29", model: "RheemPlugInDedicated50", evidence_tier: 4, market_status: "current"}
+  - {row: 356, brand: "Rheem", model_number: "XE50T10HS45U0", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 357, brand: "Rheem", model_number: "XE50T10HS45U1", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH65 T2 RH375-15
+  - {row: 358, brand: "Rheem", model_number: "XE65T10H22U0", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem65", evidence_tier: 4, market_status: "current"}
+  - {row: 359, brand: "Rheem", model_number: "XE65T10H22U1", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 360, brand: "Rheem", model_number: "XE65T10H45U0", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 361, brand: "Rheem", model_number: "XE65T10H45U1", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 362, brand: "Rheem", model_number: "XE65T10HS45U0", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 363, brand: "Rheem", model_number: "XE65T10HS45U1", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH80 T2 RH375-15
+  - {row: 364, brand: "Rheem", model_number: "XE80T10H22U0", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem80", evidence_tier: 4, market_status: "current"}
+  - {row: 365, brand: "Rheem", model_number: "XE80T10H22U1", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 366, brand: "Rheem", model_number: "XE80T10H45U0", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 367, brand: "Rheem", model_number: "XE80T10H45U1", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 368, brand: "Rheem", model_number: "XE80T10HS45U0", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 369, brand: "Rheem", model_number: "XE80T10HS45U1", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 370, brand: "Richmond", model_number: "10CE40-HP5U15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-02-27", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "unknown"}
+  - {row: 371, brand: "Richmond", model_number: "10CE40-HP5U30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 372, brand: "Richmond", model_number: "10CE40-HP5US30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 373, brand: "Richmond", model_number: "10CE50-HP5U15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 374, brand: "Richmond", model_number: "10CE50-HP5U30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 375, brand: "Richmond", model_number: "10CE50-HP5US30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 376, brand: "Richmond", model_number: "10CE65-HP5U15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 377, brand: "Richmond", model_number: "10CE65-HP5U30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 378, brand: "Richmond", model_number: "10CE65-HP5US30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 379, brand: "Richmond", model_number: "10CE80-HP5U15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 380, brand: "Richmond", model_number: "10CE80-HP5U30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 381, brand: "Richmond", model_number: "10CE80-HP5US30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 382, brand: "Richmond", model_number: "10E40-HP515", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 383, brand: "Richmond", model_number: "10E40-HP530", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 384, brand: "Richmond", model_number: "10E40-HP5S30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 385, brand: "Richmond", model_number: "10E40-HP5U15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "current"}
+  - {row: 386, brand: "Richmond", model_number: "10E40-HP5U30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 387, brand: "Richmond", model_number: "10E40-HP5US30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH50 T0 RH120, Rheem XE50T10H15U0,
+  # Rheem XE50T10HD00U0; draw pattern: listed Medium, preset Low (simulated)
+  - {row: 388, brand: "Richmond", model_number: "10E50-HP120", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.7, qualified_date: "2022-07-18", model: "RheemPlugInDedicated50", evidence_tier: 4, market_status: "current"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH50 T2 RH375-15; draw pattern:
+  # listed Medium, preset Low (simulated)
+  # Possibly discontinued: Model is absent from all current Richmond hybrid documents (Nov 2025 spec sheets, Feb
+  # and Mar 2026 brochures), which list the newer 10E50-HP5U15 in its place. (page opened and read)
+  # <https://www.richmondwaterheaters.com/heatpumpwaterheaters/>
+  - {row: 389, brand: "Richmond", model_number: "10E50-HP515", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem50", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 390, brand: "Richmond", model_number: "10E50-HP530", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 391, brand: "Richmond", model_number: "10E50-HP5S30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 392, brand: "Richmond", model_number: "10E50-HP5U15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 393, brand: "Richmond", model_number: "10E50-HP5U30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 394, brand: "Richmond", model_number: "10E50-HP5US30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH65 T2 RH375-15
+  # Possibly discontinued: Model is absent from all current Richmond hybrid documents (Nov 2025 spec sheets, Feb
+  # and Mar 2026 brochures), which list the newer 10E65-HP5U15 in its place. (page opened and read)
+  # <https://www.richmondwaterheaters.com/heatpumpwaterheaters/>
+  - {row: 395, brand: "Richmond", model_number: "10E65-HP515", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem65", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 396, brand: "Richmond", model_number: "10E65-HP530", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 397, brand: "Richmond", model_number: "10E65-HP5S30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 398, brand: "Richmond", model_number: "10E65-HP5U15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 399, brand: "Richmond", model_number: "10E65-HP5U30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 400, brand: "Richmond", model_number: "10E65-HP5US30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH80 T2 RH375-15
+  # Possibly discontinued: Model is absent from all current Richmond hybrid documents (Nov 2025 spec sheets, Feb
+  # and Mar 2026 brochures), which list the newer 10E80-HP5U15 in its place. (page opened and read)
+  # <https://www.richmondwaterheaters.com/heatpumpwaterheaters/>
+  - {row: 401, brand: "Richmond", model_number: "10E80-HP515", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem80", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 402, brand: "Richmond", model_number: "10E80-HP530", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 403, brand: "Richmond", model_number: "10E80-HP5S30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 404, brand: "Richmond", model_number: "10E80-HP5U15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 405, brand: "Richmond", model_number: "10E80-HP5U30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 406, brand: "Richmond", model_number: "10E80-HP5US30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 407, brand: "Rinnai", model_number: "REHP50", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 408, brand: "Rinnai", model_number: "REHP50BM", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 409, brand: "Rinnai", model_number: "REHP50C", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 410, brand: "Rinnai", model_number: "REHP50CW", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-07-16", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 411, brand: "Rinnai", model_number: "REHP50W", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-07-16", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 412, brand: "Rinnai", model_number: "REHP65", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 413, brand: "Rinnai", model_number: "REHP65BM", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 414, brand: "Rinnai", model_number: "REHP65C", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 415, brand: "Rinnai", model_number: "REHP65CW", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 416, brand: "Rinnai", model_number: "REHP65CW*", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 417, brand: "Rinnai", model_number: "REHP65W", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 418, brand: "Rinnai", model_number: "REHP65W*", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 419, brand: "Rinnai", model_number: "REHP80", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.6, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 420, brand: "Rinnai", model_number: "REHP80BM", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.6, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 421, brand: "Rinnai", model_number: "REHP80C", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.6, qualified_date: "2024-11-15", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 422, brand: "Rinnai", model_number: "REHP80CW", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 423, brand: "Rinnai", model_number: "REHP80W", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2026-08-05", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 424, brand: "Ruud", model_number: "CPROPH40 T2 CD375-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-01-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 425, brand: "Ruud", model_number: "CPROPH40 T2 CD375-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-01-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 426, brand: "Ruud", model_number: "CPROPH50 T2 CD375-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-01-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 427, brand: "Ruud", model_number: "CPROPH50 T2 CD375-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-01-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 428, brand: "Ruud", model_number: "CPROPH65 T2 CD375-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-01-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 429, brand: "Ruud", model_number: "CPROPH65 T2 CD375-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-01-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 430, brand: "Ruud", model_number: "CPROPH80 T2 CD375-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-01-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 431, brand: "Ruud", model_number: "CPROPH80 T2 CD375-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-01-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 432, brand: "Ruud", model_number: "PRO H40 T2 RU310BM", storage_volume_gal: 40, neea_tier: 3, neea_cce: 2.9, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H40 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  - {row: 433, brand: "Ruud", model_number: "PRO H40 T2 RU310UM", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-10-31", model: "Rheem2020Build40", evidence_tier: 4, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H50 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  # Possibly discontinued: Pace Supply listing description reads "DISCONTINUED ITEM *ALL SALES FINAL* NO
+  # RETURNS" (availability flag DI) and links replacement PROUH50 T2 RU350BM. (page opened and read)
+  # <https://www.pacesupply.com/Product/RUD50HPBM5>
+  - {row: 434, brand: "Ruud", model_number: "PRO H50 T2 RU310BM", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2023-05-17", model: "Rheem2020Build50", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H50 T2 RH310BM; draw pattern:
+  # listed Medium, preset Low (simulated)
+  - {row: 435, brand: "Ruud", model_number: "PRO H50 T2 RU310UM", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-10-31", model: "Rheem2020Build50", evidence_tier: 4, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H65 T2 RH310BM; draw pattern:
+  # listed High, preset Medium (simulated)
+  # Possibly discontinued: Pace Supply listing description reads "DISCONTINUED ITEM *ALL SALES FINAL* NO
+  # RETURNS" (availability flag DI) and links replacement PROUH65 T2 RU350BM. (page opened and read)
+  # <https://www.pacesupply.com/Product/RUD65HPBM5>
+  - {row: 436, brand: "Ruud", model_number: "PRO H65 T2 RU310BM", storage_volume_gal: 65, neea_tier: 3, neea_cce: 2.9, qualified_date: "2023-05-17", model: "Rheem2020Build65", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H65 T2 RH310BM; draw pattern:
+  # listed High, preset Medium (simulated)
+  - {row: 437, brand: "Ruud", model_number: "PRO H65 T2 RU310UM", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-10-31", model: "Rheem2020Build65", evidence_tier: 4, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H80 T2 RH310BM
+  # Possibly discontinued: Pace Supply listing description reads "DISCONTINUED ITEM *ALL SALES FINAL* NO
+  # RETURNS" (availability flag DI) and links replacement PROUH80 T2 RU350BM. (page opened and read)
+  # <https://www.pacesupply.com/Product/RUD80HPBM5>
+  - {row: 438, brand: "Ruud", model_number: "PRO H80 T2 RU310BM", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2023-05-17", model: "Rheem2020Build80", evidence_tier: 4, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PRO H80 T2 RH310BM
+  - {row: 439, brand: "Ruud", model_number: "PRO H80 T2 RU310UM", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-10-31", model: "Rheem2020Build80", evidence_tier: 4, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 440, brand: "Ruud", model_number: "PROUH40 T2 CD400-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-02-27", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "unknown"}
+  - {row: 441, brand: "Ruud", model_number: "PROUH40 T2 CD400-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 442, brand: "Ruud", model_number: "PROUH40 T2 CD400-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 443, brand: "Ruud", model_number: "PROUH40 T2 RU350BM", storage_volume_gal: 40, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 444, brand: "Ruud", model_number: "PROUH40 T2 RU350UM", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  # Possibly discontinued: Pace Supply listing description reads "DISCONTINUED ITEM *ALL SALES FINAL* NO
+  # RETURNS" (availability flag DI) and links replacement PROUH40 T2 RU400-15. (page opened and read)
+  # <https://www.pacesupply.com/Product/RUD40HP515A>
+  - {row: 445, brand: "Ruud", model_number: "PROUH40 T2 RU375-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 446, brand: "Ruud", model_number: "PROUH40 T2 RU375-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 447, brand: "Ruud", model_number: "PROUH40 T2 RU375-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH40 T2 RH375-15
+  - {row: 448, brand: "Ruud", model_number: "PROUH40 T2 RU400-15", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: "Rheem2020Prem40", evidence_tier: 4, market_status: "current"}
+  - {row: 449, brand: "Ruud", model_number: "PROUH40 T2 RU400-30", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 450, brand: "Ruud", model_number: "PROUH40 T2 RU400-SO", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH50 T0 RH120, Rheem XE50T10H15U0,
+  # Rheem XE50T10HD00U0; draw pattern: listed Medium, preset Low (simulated)
+  # Possibly discontinued: Pace Supply listing (not flagged discontinued) links PROUH50 T0 RU120-M as a
+  # replacement, although the Ruud ProTerra plug-in plumber brochure Rev 6 (2026) still lists this model. (page
+  # opened and read) <https://www.pacesupply.com/Product/RUD50HP120>
+  - {row: 451, brand: "Ruud", model_number: "PROUH50 T0 RU120", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.7, qualified_date: "2022-07-18", model: "RheemPlugInDedicated50", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 452, brand: "Ruud", model_number: "PROUH50 T2 CD400-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 453, brand: "Ruud", model_number: "PROUH50 T2 CD400-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 454, brand: "Ruud", model_number: "PROUH50 T2 CD400-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 455, brand: "Ruud", model_number: "PROUH50 T2 RU350BM", storage_volume_gal: 50, neea_tier: 2, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 456, brand: "Ruud", model_number: "PROUH50 T2 RU350UM", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH50 T2 RH375-15; draw pattern:
+  # listed Medium, preset Low (simulated)
+  # Possibly discontinued: Pace Supply listing description reads "DISCONTINUED ITEM *ALL SALES FINAL* NO
+  # RETURNS" (availability flag DI) and links replacement PROUH50 T2 RU400-15. (page opened and read)
+  # <https://www.pacesupply.com/Product/RUD50HP515A>
+  - {row: 457, brand: "Ruud", model_number: "PROUH50 T2 RU375-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem50", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 458, brand: "Ruud", model_number: "PROUH50 T2 RU375-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 459, brand: "Ruud", model_number: "PROUH50 T2 RU375-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 460, brand: "Ruud", model_number: "PROUH50 T2 RU400-15", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 461, brand: "Ruud", model_number: "PROUH50 T2 RU400-30", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 462, brand: "Ruud", model_number: "PROUH50 T2 RU400-SO", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 463, brand: "Ruud", model_number: "PROUH65 T2 CD400-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 464, brand: "Ruud", model_number: "PROUH65 T2 CD400-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 465, brand: "Ruud", model_number: "PROUH65 T2 CD400-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 466, brand: "Ruud", model_number: "PROUH65 T2 RU350BM", storage_volume_gal: 65, neea_tier: 2, neea_cce: 3.3, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 467, brand: "Ruud", model_number: "PROUH65 T2 RU350UM", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH65 T2 RH375-15
+  # Possibly discontinued: Pace Supply listing description reads "DISCONTINUED ITEM *ALL SALES FINAL* NO
+  # RETURNS" (availability flag DI) and links replacement PROUH65 T2 RU400-15. (page opened and read)
+  # <https://www.pacesupply.com/Product/RUD65HP515A>
+  - {row: 468, brand: "Ruud", model_number: "PROUH65 T2 RU375-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem65", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 469, brand: "Ruud", model_number: "PROUH65 T2 RU375-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 470, brand: "Ruud", model_number: "PROUH65 T2 RU375-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 471, brand: "Ruud", model_number: "PROUH65 T2 RU400-15", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 472, brand: "Ruud", model_number: "PROUH65 T2 RU400-30", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 473, brand: "Ruud", model_number: "PROUH65 T2 RU400-SO", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 474, brand: "Ruud", model_number: "PROUH80 T2 CD400-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 475, brand: "Ruud", model_number: "PROUH80 T2 CD400-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 476, brand: "Ruud", model_number: "PROUH80 T2 CD400-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2026-02-27", model: null, evidence_tier: null, market_status: "unknown"}
+  - {row: 477, brand: "Ruud", model_number: "PROUH80 T2 RU350BM", storage_volume_gal: 80, neea_tier: 2, neea_cce: 3.2, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 478, brand: "Ruud", model_number: "PROUH80 T2 RU350UM", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2025-05-07", model: null, evidence_tier: null, market_status: "not checked"}
+  # lineage, through identical ENERGY STAR ratings and dimensions to Rheem PROPH80 T2 RH375-15
+  # Possibly discontinued: Pace Supply listing description reads "DISCONTINUED ITEM *ALL SALES FINAL* NO
+  # RETURNS" (availability flag DI) and links replacement PROUH80 T2 RU400-15. (page opened and read)
+  # <https://www.pacesupply.com/Product/RUD80HP515A>
+  - {row: 479, brand: "Ruud", model_number: "PROUH80 T2 RU375-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: "Rheem2020Prem80", evidence_tier: 4, market_status: "possibly discontinued"}
+  - {row: 480, brand: "Ruud", model_number: "PROUH80 T2 RU375-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 481, brand: "Ruud", model_number: "PROUH80 T2 RU375-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-05-17", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  - {row: 482, brand: "Ruud", model_number: "PROUH80 T2 RU400-15", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 483, brand: "Ruud", model_number: "PROUH80 T2 RU400-30", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 484, brand: "Ruud", model_number: "PROUH80 T2 RU400-SO", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-07-12", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 485, brand: "Senville", model_number: "SENWH-HP50", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 486, brand: "Senville", model_number: "SENWH-HP50US", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 487, brand: "Senville", model_number: "SENWH-HP65", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 488, brand: "Senville", model_number: "SENWH-HP65US", storage_volume_gal: 65, neea_tier: 4, neea_cce: 3.5, qualified_date: "2025-12-18", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 489, brand: "State", model_number: "HPAX-40-DHPT 2**", storage_volume_gal: 40, neea_tier: 4, neea_cce: 3.1, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 490, brand: "State", model_number: "HPAX-50-DHPT 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 491, brand: "State", model_number: "HPAX-66-DHPT 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.3, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 492, brand: "State", model_number: "HPAX-80-DHPT 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.2, qualified_date: "2024-03-08", model: null, evidence_tier: null, market_status: "not checked"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-50 2**
+  - {row: 493, brand: "State", model_number: "HPSX-50 DHPT 2**", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS50", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-66 2**
+  - {row: 494, brand: "State", model_number: "HPSX-66-DHPT 2**", storage_volume_gal: 66, neea_tier: 4, neea_cce: 3.2, qualified_date: "2023-09-06", model: "AOSmithHPTS66", evidence_tier: 2, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTS-80 2**
+  - {row: 495, brand: "State", model_number: "HPSX-80-DHPT 2**", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.4, qualified_date: "2022-06-16", model: "AOSmithHPTS80", evidence_tier: 2, market_status: "current"}
+  - {row: 496, brand: "State", model_number: "HPX-50-DHPTCTA 130", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "current"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-50N ***
+  - {row: 497, brand: "State", model_number: "HPX-50-DHPTNE ***", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU50", evidence_tier: 2, market_status: "current"}
+  - {row: 498, brand: "State", model_number: "HPX-66-DHPTCTA 130", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 499, brand: "State", model_number: "HPX-66-DHPTDR 130", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2020-10-14", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-66N ***
+  - {row: 500, brand: "State", model_number: "HPX-66-DHPTNE ***", storage_volume_gal: 66, neea_tier: 3, neea_cce: 3.1, qualified_date: "2016-06-24", model: "AOSmithHPTU66", evidence_tier: 2, market_status: "current"}
+  - {row: 501, brand: "State", model_number: "HPX-80-DHPTCTA 130", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2021-01-18", model: null, evidence_tier: null, market_status: "current"}
+  - {row: 502, brand: "State", model_number: "HPX-80-DHPTDR 130", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2020-10-14", model: null, evidence_tier: null, market_status: "possibly discontinued"}
+  # identical ENERGY STAR ratings and dimensions to A. O. Smith HPTU-80N ***
+  - {row: 503, brand: "State", model_number: "HPX-80-DHPTNE ***", storage_volume_gal: 80, neea_tier: 3, neea_cce: 2.9, qualified_date: "2016-06-24", model: "AOSmithHPTU80", evidence_tier: 2, market_status: "current"}
+  - {row: 504, brand: "stream33", model_number: "S33-HPWH50", storage_volume_gal: 50, neea_tier: 4, neea_cce: 3.1, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 505, brand: "stream33", model_number: "S33-HPWH80", storage_volume_gal: 80, neea_tier: 4, neea_cce: 3.3, qualified_date: "2025-03-11", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 506, brand: "Vaughn Thermal Corp.", model_number: "ME120HPT-CN", storage_volume_gal: 120, neea_tier: 3, neea_cce: 3.1, qualified_date: "2024-04-16", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 507, brand: "Vaughn Thermal Corp.", model_number: "ME50HPT-CN", storage_volume_gal: 50, neea_tier: 3, neea_cce: 2.8, qualified_date: "2024-04-16", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 508, brand: "Vaughn Thermal Corp.", model_number: "ME65HPT-CN", storage_volume_gal: 65, neea_tier: 3, neea_cce: 3.1, qualified_date: "2024-04-16", model: null, evidence_tier: null, market_status: "not checked"}
+  - {row: 509, brand: "Vaughn Thermal Corp.", model_number: "ME80HPT-CN", storage_volume_gal: 80, neea_tier: 3, neea_cce: 3.1, qualified_date: "2024-04-16", model: null, evidence_tier: null, market_status: "not checked"}

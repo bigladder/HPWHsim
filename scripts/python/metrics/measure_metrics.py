@@ -1,7 +1,13 @@
-# uv run measure_metrics.py metrics_config.json
+# /// script
+# dependencies = ["pyyaml"]
+# ///
 #
-# Calls `hpwh measure' for each model and test in a JSON configuration file.
+# uv run measure_metrics.py metrics_config.yaml
+#
+# Calls `hpwh measure' for each model and test in a YAML configuration file.
 # Results are written to <output_dir>/<model>/<test>, and the ratings are collected in <output_dir>/summary.csv.
+# Ratings are rounded to 4 decimal places. When units are configured, <output_dir>/report.csv repeats each
+# unit's fields with the ratings of its model.
 #
 # Configuration entries (relative paths are resolved from the location of the configuration file):
 #   build_dir     CMake build directory containing the hpwh executable
@@ -9,6 +15,8 @@
 #   tests         (optional) any of "UEF", "E50", "E95", "CCE"; all by default
 #   draw_profile  (optional) "Very Small", "Low", "Medium", "High", or "auto" (default) to use the first-hour rating
 #   models        list of JSON model files; each file stem names the results
+#   units         (optional) list of mappings, one per piece of equipment; "model" names the file stem of the
+#                 model it is tested with, or is null, and every other field is copied to report.csv
 
 import csv
 import json
@@ -16,9 +24,12 @@ import subprocess
 import sys
 from pathlib import Path
 
+import yaml
+
 TESTS = ["UEF", "E50", "E95", "CCE"]
 DRAW_PROFILES = ["auto", "Very Small", "Low", "Medium", "High"]
 TIMEOUT_S = 600
+DECIMAL_PLACES = 4
 
 
 def check_choice(value, choices, description):
@@ -30,7 +41,7 @@ def check_choice(value, choices, description):
 def load_config(config_filepath):
     """Read and validate a configuration file, filling in defaults and resolving paths."""
     config_dir = config_filepath.resolve().parent
-    config = json.loads(config_filepath.read_text(encoding="utf-8"))
+    config = yaml.safe_load(config_filepath.read_text(encoding="utf-8"))
 
     for key in ["build_dir", "output_dir", "models"]:
         if key not in config:
@@ -50,6 +61,11 @@ def load_config(config_filepath):
     names = [model.stem for model in config["models"]]
     if len(set(names)) != len(names):
         raise ValueError("Model file names must be unique.")
+
+    config.setdefault("units", [])
+    for unit in config["units"]:
+        if unit.get("model") not in [None, *names]:
+            raise ValueError(f"Unit model '{unit['model']}' is not a configured model file stem.")
 
     return config
 
@@ -85,8 +101,8 @@ def measure(app, model, test, draw_profile, output_dir):
 
     results = json.loads(results_filepath.read_text(encoding="utf-8"))
     if test == "CCE":
-        return results["cce"]["CCE"], results["cce"]["designation"]
-    return results["24_hr_test"]["EF"], results["24_hr_test"]["designation"]
+        return round(results["cce"]["CCE"], DECIMAL_PLACES), results["cce"]["designation"]
+    return round(results["24_hr_test"]["EF"], DECIMAL_PLACES), results["24_hr_test"]["designation"]
 
 
 def measure_metrics(config_filepath):
@@ -118,6 +134,17 @@ def measure_metrics(config_filepath):
         writer.writeheader()
         writer.writerows(rows)
     print(f"Wrote {summary_filepath}")
+
+    if config["units"]:
+        ratings = {row["model"]: row for row in rows}
+        fields = list(dict.fromkeys(key for unit in config["units"] for key in unit))
+        fields += [key for key in ["draw_profile", *config["tests"]] if key not in fields]
+        report_filepath = output_dir / "report.csv"
+        with open(report_filepath, "w", newline="", encoding="utf-8") as report_file:
+            writer = csv.DictWriter(report_file, fields, extrasaction="ignore")
+            writer.writeheader()
+            writer.writerows({**ratings.get(unit.get("model"), {}), **unit} for unit in config["units"])
+        print(f"Wrote {report_filepath}")
     return n_failed
 
 
