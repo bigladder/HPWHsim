@@ -4537,6 +4537,17 @@ HPWH::CCE_Summary HPWH::measureCCE(FirstHourRating::Designation designation)
     auto e50Summary = run24hrTest(testConfiguration_E50, designation);
     auto e67Summary = run24hrTest(testConfiguration_UEF, designation);
 
+    if (!(e50Summary.EF > 0.) || !(e67Summary.EF > 0.) ||
+        !(e67Summary.standbyLossCoefficient_kJperhC > 0.))
+    {
+        send_error(fmt::format("Cool Climate Efficiency requires positive E50 and E67 "
+                               "efficiencies and tank heat-loss coefficient; found E50 = {}, "
+                               "E67 = {}, heat-loss coefficient = {} kJ/h/C.",
+                               e50Summary.EF,
+                               e67Summary.EF,
+                               e67Summary.standbyLossCoefficient_kJperhC));
+    }
+
     auto cceSummary = calcCCE(e50Summary.EF,
                               e67Summary.EF,
                               e67Summary.standbyLossCoefficient_kJperhC,
