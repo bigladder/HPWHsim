@@ -12,6 +12,7 @@
 
 import csv
 import json
+import math
 import subprocess
 import sys
 from pathlib import Path
@@ -83,10 +84,18 @@ def measure(app, model, test, draw_profile, output_dir):
         message = (result.stdout + result.stderr).strip()
         raise RuntimeError(message or f"hpwh exited with code {result.returncode}")
 
-    results = json.loads(results_filepath.read_text(encoding="utf-8"))
-    if test == "CCE":
-        return results["cce"]["CCE"], results["cce"]["designation"]
-    return results["24_hr_test"]["EF"], results["24_hr_test"]["designation"]
+    try:
+        results = json.loads(results_filepath.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        raise RuntimeError(f"{results_filepath} is not valid JSON ({error}).") from error
+    section, key = ("cce", "CCE") if test == "CCE" else ("24_hr_test", "EF")
+    try:
+        rating, designation = results[section][key], results[section]["designation"]
+    except (KeyError, TypeError) as error:
+        raise RuntimeError(f"{results_filepath} has no '{section}' rating ({error!r}).") from error
+    if not isinstance(rating, (int, float)) or not math.isfinite(rating):
+        raise RuntimeError(f"{results_filepath} has a non-numeric '{section}' rating: {rating!r}.")
+    return rating, designation
 
 
 def measure_metrics(config_filepath):
