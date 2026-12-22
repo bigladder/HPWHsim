@@ -1,0 +1,1380 @@
+brand_name,model_number,fuel,date_available_on_market,draw_pattern,storage_volume_gallons,first_hour_rating_gallons,uniform_energy_factor_uef,electric_input_kw,tank_height_inches,tank_diameter_inches,recovery_efficiency,heat_pump_type
+1HVAC,ACIQ-50G-HP-WH,Electric,2024-05-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+1HVAC,ACIQ-80G-HP-WH,Electric,2024-05-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+ACIQ,ACIQ-50G-HP-WH,Electric,2024-05-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+ACIQ,ACIQ-80G-HP-WH,Electric,2024-05-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+DIYCOOL,ACIQ-50G-HP-WH,Electric,2024-05-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+DIYCOOL,ACIQ-80G-HP-WH,Electric,2024-05-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+PolarWave,ACIQ-50G-HP-WH,Electric,2024-05-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+PolarWave,ACIQ-80G-HP-WH,Electric,2024-05-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+STEALTH,ACIQ-50G-HP-WH,Electric,2024-05-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+STEALTH,ACIQ-80G-HP-WH,Electric,2024-05-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Acevedo,Unit 2-20,,2020-12-01T00:00:00.000,Low-Usage,,,,,,,,
+AET,B-DBS-G2-80-64,Natural Gas,2014-09-19T00:00:00.000,High-Usage,,,,,,,,
+AET,D-120-64H,,2014-09-19T00:00:00.000,High-Usage,,,,,,,,
+AET,DX-120-64,,2014-09-19T00:00:00.000,High-Usage,,,,,,,,
+AET,DX-80-40,,2014-09-19T00:00:00.000,Medium-Usage,,,,,,,,
+AET,DX-80-64,,2014-09-19T00:00:00.000,High-Usage,,,,,,,,
+AET,FF-80-42,,2014-09-19T00:00:00.000,Medium-Usage,,,,,,,,
+AET,FF-80-48,,2014-09-19T00:00:00.000,Medium-Usage,,,,,,,,
+American,GT-240-NEH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-240-PEH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-240X3-NEH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-240X3-PEH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-340-NIH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-340-PIH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-340X3-NIH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-340X3-PIH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-540-NEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-540-PEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-540P-NEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-540P-PEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-540X3-NEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+American,GT-540X3-PEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+American,HPA10240H045DV 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+American,HPA10250H045DV 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+American,HPA10266H045DV 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+American,HPA10280H045DV 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+American,HPHE10250H045DVCTA-1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+American,HPHE10250H045DVDR 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+American,HPHE10250H045DVN 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+American,HPHE10266H045DVCTA-1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+American,HPHE10266H045DVDR 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+American,HPHE10266H045DVN 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+American,HPHE10280H045DVCTA-1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+American,HPHE10280H045DVDR 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+American,HPHE10280H045DVN 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+American,HPHE6250H045DV 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.35,4.5,63,15,407.00,240 Volt Integrated HPWH
+American,HPHE6266H045DV 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.42,4.5,61,23,265.00,240 Volt Integrated HPWH
+American,HPHE6280H045DV 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,84,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+American,HPS10250H045DV 2**,Electric,2022-06-06T00:00:00.000,Medium-Usage,46,65,3.80,4.5,63,15,452.00,240 Volt Integrated HPWH
+American,HPS10266H045DV 2**,Electric,2022-06-06T00:00:00.000,High-Usage,67,82,3.70,4.5,61,23,425.00,240 Volt Integrated HPWH
+American,HPS10280H045DV 2**,Electric,2022-06-06T00:00:00.000,High-Usage,82,95,3.88,4.5,69,27,430.00,240 Volt Integrated HPWH
+American,HPV10250H009DV 2**,Electric,2023-07-10T00:00:00.000,Medium-Usage,46,52,3.00,0.9,63,15,457.00,120 Volt Integrated HPWH
+American,HPV10266H009DV 2**,Electric,2023-07-10T00:00:00.000,High-Usage,68,76,3.20,0.9,61,23,368.00,120 Volt Integrated HPWH
+American,HPV10280H009DV 2**,Electric,2023-07-10T00:00:00.000,High-Usage,82,93,3.00,0.9,92,27,373.00,120 Volt Integrated HPWH
+American,MCT-199O-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+American,MCT-199O-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+American,"MCTH-199M-(N,P) 1**","Natural Gas, Propane",2026-06-16T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+American,MHPCO-45 1**+MXST-50LBTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+American,MHPCO-45 1**+MXST-50S 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+American,MHPCO-45 1**+MXST-50STTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+American,MHPCO-45 1**+MXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+American,MHPCO-45 1**+MXST-50TTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+American,MHPCO-45 1**+MXST-66 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+American,MHPCO-45 1**+MXST-66TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+American,MHPCO-45 1**+MXST-80 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+American,MHPCO-45 1**+MXST-80TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+American,MTHR-160M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+American,MTHR-160X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+American,MTHR-180M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+American,MTHR-180X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+American,MTHR-199M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+American,MTHR-199X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+American,MTM-140M-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+American,MTM-140X3-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+American,MTM-160M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-160M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-160X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-160X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-180M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-180M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-180X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-180X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-199M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-199M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-199X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,MTM-199X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+American,PCG62-40S50L 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+American,PCG62-50S65L 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+American,PCG82-40S50L 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+American,PCG82-50S65L 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+American,PG10 34 100 2*V 2**,"Natural Gas, Propane",2017-10-25T00:00:00.000,High-Usage,33,170,0.90,,49,22,95.00,
+American,PR-34-100 * 2**,"Natural Gas, Propane",2017-10-25T00:00:00.000,High-Usage,33,170,0.90,,49,22,95.00,
+A. O. Smith,ACT-199O-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ACT-199O-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,"ACTH-199M-(N,P) 1**","Natural Gas, Propane",2026-06-16T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+A. O. Smith,ATHR-160M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+A. O. Smith,ATHR-160X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+A. O. Smith,ATHR-180M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+A. O. Smith,ATHR-180X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+A. O. Smith,ATHR-199M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+A. O. Smith,ATHR-199X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+A. O. Smith,ATI-340H 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATI-340H 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATI-340HX3-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATI-340HX3-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATM-140M-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+A. O. Smith,ATM-140X3-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+A. O. Smith,ATM-160M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-160M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-160X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-160X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-180M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-180M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-180X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-180X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-199M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-199M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-199X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATM-199X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,ATO-240H 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-240H 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-240HX3-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-240HX3-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-540H 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-540H 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-540HX3-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-540HX3-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-540P-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,ATO-540P-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,CAHP-40 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+A. O. Smith,CAHP-50 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+A. O. Smith,CAHP-66 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+A. O. Smith,CAHP-80 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+A. O. Smith,FPTU-50 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.35,4.5,63,15,407.00,240 Volt Integrated HPWH
+A. O. Smith,FPTU-66 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.42,4.5,61,23,265.00,240 Volt Integrated HPWH
+A. O. Smith,FPTU-80 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,84,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+A. O. Smith,GC6-PS4050*V 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+A. O. Smith,GC6-PS5065*V 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+A. O. Smith,GC9-PS4050NV 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+A. O. Smith,GC9-PS5065NV 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+A. O. Smith,GPCC-40L 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+A. O. Smith,GPCC-50X 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+A. O. Smith,GPCT-40L 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+A. O. Smith,GPCX-50L 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+A. O. Smith,GSP-100 2**,"Natural Gas, Propane",2017-10-25T00:00:00.000,High-Usage,33,170,0.90,,49,22,95.00,
+A. O. Smith,GT15-240-NO 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,GT15-240-PO 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,GT15-340-NI 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,GT15-340-PI 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,GT15-540-NO 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+A. O. Smith,GT15THR-160M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+A. O. Smith,GT15THR-160X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+A. O. Smith,GT15THR-180M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+A. O. Smith,GT15THR-180X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+A. O. Smith,GT15THR-199M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+A. O. Smith,GT15THR-199X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+A. O. Smith,GT15TM-140M-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+A. O. Smith,GT15TM-160M-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-160M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-160M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-160X3-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-160X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-160X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-180M-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-180M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-180M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-180X3-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-180X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-199M-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-199M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-199M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-199X3-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-199X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,GT15TM-199X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+A. O. Smith,HCCC-50T 1**,"Natural Gas, Propane",2026-06-01T00:00:00.000,High-Usage,49,98,0.86,,54.5,22,93.00,
+A. O. Smith,HP1050H45DV 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+A. O. Smith,HP1050H45DVCTA-1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+A. O. Smith,HP1080H45DV 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+A. O. Smith,HP1080H45DVCTA-1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+A. O. Smith,HPA10-40H45DV 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+A. O. Smith,HPA10-50H45DV 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+A. O. Smith,HPA10-66H45DV 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+A. O. Smith,HPA10-80H45DV 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+A. O. Smith,HPACO-45 1**+AXST-50LBTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+A. O. Smith,HPACO-45 1**+AXST-50S 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+A. O. Smith,HPACO-45 1**+AXST-50STTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+A. O. Smith,HPACO-45 1**+AXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+A. O. Smith,HPACO-45 1**+AXST-50TTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+A. O. Smith,HPACO-45 1**+AXST-66 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+A. O. Smith,HPACO-45 1**+AXST-66TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+A. O. Smith,HPACO-45 1**+AXST-80 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+A. O. Smith,HPACO-45 1**+AXST-80TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-50LBCTTP 1*,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-50SC 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-50SCTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-50TC 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-50TCTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-66C 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-66CTTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-80C 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+A. O. Smith,HPACO-45C 1**+AXST-80CTTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+A. O. Smith,HPCT-40L 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+A. O. Smith,HPCX-50L 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+A. O. Smith,HPS10-50H45DV 2**,Electric,2022-06-06T00:00:00.000,Medium-Usage,46,65,3.80,4.5,63,15,452.00,240 Volt Integrated HPWH
+A. O. Smith,HPS10-66H45DV 2**,Electric,2022-06-06T00:00:00.000,High-Usage,67,82,3.70,4.5,61,23,425.00,240 Volt Integrated HPWH
+A. O. Smith,HPS10-80H45DV 2**,Electric,2022-06-06T00:00:00.000,High-Usage,82,95,3.88,4.5,69,27,430.00,240 Volt Integrated HPWH
+A. O. Smith,HPSN10-50H45DV 2**,Electric,2022-06-06T00:00:00.000,Medium-Usage,46,65,3.80,4.5,63,15,452.00,240 Volt Integrated HPWH
+A. O. Smith,HPSN10-66H45DV 2**,Electric,2022-06-06T00:00:00.000,High-Usage,67,82,3.70,4.5,61,23,425.00,240 Volt Integrated HPWH
+A. O. Smith,HPSN10-80H45DV 2**,Electric,2022-06-06T00:00:00.000,High-Usage,82,95,3.88,4.5,69,27,430.00,240 Volt Integrated HPWH
+A. O. Smith,HPTA-40 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+A. O. Smith,HPTA-50 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+A. O. Smith,HPTA-66 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+A. O. Smith,HPTA-80 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+A. O. Smith,HPTS-50 2**,Electric,2022-06-06T00:00:00.000,Medium-Usage,46,65,3.80,4.5,63,15,452.00,240 Volt Integrated HPWH
+A. O. Smith,HPTS-66 2**,Electric,2022-06-06T00:00:00.000,High-Usage,67,82,3.70,4.5,61,23,425.00,240 Volt Integrated HPWH
+A. O. Smith,HPTS-80 2**,Electric,2022-06-06T00:00:00.000,High-Usage,82,95,3.88,4.5,69,27,430.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-50CTA 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-50DR 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-50N 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-66CTA 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-66DR 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-66N 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-80CTA 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-80DR 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+A. O. Smith,HPTU-80N 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+A. O. Smith,HPTV-50 2**,Electric,2023-07-10T00:00:00.000,Medium-Usage,46,52,3.00,0.9,63,15,457.00,120 Volt Integrated HPWH
+A. O. Smith,HPTV-66 2**,Electric,2023-07-10T00:00:00.000,High-Usage,68,76,3.20,0.9,61,23,368.00,120 Volt Integrated HPWH
+A. O. Smith,HPTV-80 2**,Electric,2023-07-10T00:00:00.000,High-Usage,82,93,3.00,0.9,92,27,373.00,120 Volt Integrated HPWH
+A. O. Smith,HPV10-50H01DV 2**,Electric,2023-07-10T00:00:00.000,Medium-Usage,46,52,3.00,0.9,63,15,457.00,120 Volt Integrated HPWH
+A. O. Smith,HPV10-66H01DV 2**,Electric,2023-07-10T00:00:00.000,High-Usage,68,76,3.20,0.9,61,23,368.00,120 Volt Integrated HPWH
+A. O. Smith,HPV10-80H01DV 2**,Electric,2023-07-10T00:00:00.000,High-Usage,82,93,3.00,0.9,92,27,373.00,120 Volt Integrated HPWH
+Envirosense,ENV-40N 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+Envirosense,ENV-40P 1**,Propane,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+Envirosense,ENV-50N 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+Envirosense,ENV-50P 1**,Propane,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+Envirosense Enercare,ENV-40N-ENER 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+Envirosense Enercare,ENV-50N-ENER 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+Envirosense Reliance Home Comfort,ENV-40N-RHC 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+Envirosense Reliance Home Comfort,ENV-50N-RHC 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+Giant,GHPCO-45 1**+GXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+Giant,GHPCO-45 1**+GXST-50TTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-50LBTTP 1*,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-50S 1*,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-50S 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-50STTP 1*,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-50STTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-50TTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-66 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-66TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-80 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+Giant,GTHPCO-45 1**+GTXST-80TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+Giant,UTM-199X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+GSW WATER HEATERS,GHPCO-45 1**+GXST-50LBTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-50S 1*,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-50S 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-50STTP 1*,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-50STTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-50TTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-66 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-66TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-80 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+GSW WATER HEATERS,GHPCO-45 1**+GXST-80TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+GSW WATER HEATERS,GSWT-340H-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+GSW WATER HEATERS,GSWT-340H-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+GSW WATER HEATERS,GTHPCO-45 1**+GTXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+GSW WATER HEATERS,GTHPCO-45 1**+GTXST-50TTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+GSW WATER HEATERS,GTHR-160M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+GSW WATER HEATERS,GTHR-160X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+GSW WATER HEATERS,GTHR-180M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+GSW WATER HEATERS,GTHR-180X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+GSW WATER HEATERS,GTHR-199M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+GSW WATER HEATERS,GTHR-199X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+GSW WATER HEATERS,GTM-140X3-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+GSW WATER HEATERS,GTM-160X3-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+GSW WATER HEATERS,GTM-160X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+GSW WATER HEATERS,GTM-180X3-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+GSW WATER HEATERS,GTM-180X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+GSW WATER HEATERS,GTM-199X3-N,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+GSW WATER HEATERS,GTM-199X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+GSW WATER HEATERS,GTM-199X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+John Wood,JTHR-160M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+John Wood,JTHR-160X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+John Wood,JTHR-180M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+John Wood,JTHR-180X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+John Wood,JTHR-199M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+John Wood,JTHR-199X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+John Wood,JWHPCO-45 1**+JWXST-50LBTTP 1*,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+John Wood,JWHPCO-45 1**+JWXST-50S 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+John Wood,JWHPCO-45 1**+JWXST-50STTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+John Wood,JWHPCO-45 1**+JWXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+John Wood,JWHPCO-45 1**+JWXST-50TTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+John Wood,JWHPCO-45 1**+JWXST-66 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+John Wood,JWHPCO-45 1**+JWXST-66TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+John Wood,JWHPCO-45 1**+JWXST-80 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+John Wood,JWHPCO-45 1**+JWXST-80TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+John Wood,JWT-340H-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+John Wood,JWT-340H-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,CHPA-40 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+Lochinvar,CHPA-50 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+Lochinvar,CHPA-66 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+Lochinvar,CHPA-80 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+Lochinvar,HPA052KD 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+Lochinvar,HPA068KD 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+Lochinvar,HPA082KD 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+Lochinvar,HPPA040KD 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+Lochinvar,HPPA050KD 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+Lochinvar,HPPA065KD 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+Lochinvar,HPPA080KD 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+Lochinvar,HPSA050KD 2**,Electric,2022-06-06T00:00:00.000,Medium-Usage,46,65,3.80,4.5,63,15,452.00,240 Volt Integrated HPWH
+Lochinvar,HPSA065KD 2**,Electric,2022-06-06T00:00:00.000,High-Usage,67,82,3.70,4.5,61,23,425.00,240 Volt Integrated HPWH
+Lochinvar,HPSA080KD 2**,Electric,2022-06-06T00:00:00.000,High-Usage,82,95,3.88,4.5,69,27,430.00,240 Volt Integrated HPWH
+Lochinvar,HPV050KD 2**,Electric,2023-07-10T00:00:00.000,Medium-Usage,46,52,3.00,0.9,63,15,457.00,120 Volt Integrated HPWH
+Lochinvar,HPV065KD 2**,Electric,2023-07-10T00:00:00.000,High-Usage,68,76,3.20,0.9,61,23,368.00,120 Volt Integrated HPWH
+Lochinvar,HPV080KD 2**,Electric,2023-07-10T00:00:00.000,High-Usage,82,93,3.00,0.9,92,27,373.00,120 Volt Integrated HPWH
+Lochinvar,LCT-199O-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LCT-199O-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,"LCTH-199M-(N,P) 1**","Natural Gas, Propane",2026-06-16T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+Lochinvar,LHPCO-45 1**+LXST-50LBTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+Lochinvar,LHPCO-45 1**+LXST-50S 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+Lochinvar,LHPCO-45 1**+LXST-50STTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+Lochinvar,LHPCO-45 1**+LXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+Lochinvar,LHPCO-45 1**+LXST-50TTTP 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+Lochinvar,LHPCO-45 1**+LXST-66 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+Lochinvar,LHPCO-45 1**+LXST-66TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+Lochinvar,LHPCO-45 1**+LXST-80 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+Lochinvar,LHPCO-45 1**+LXST-80TTP 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+Lochinvar,LHPCT-40L 1**,"Natural Gas, Propane",2025-10-21T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+Lochinvar,LHPCX-50L 1**,"Natural Gas, Propane",2025-10-21T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+Lochinvar,LTHR-160M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+Lochinvar,LTHR-160X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+Lochinvar,LTHR-180M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+Lochinvar,LTHR-180X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+Lochinvar,LTHR-199M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+Lochinvar,LTHR-199X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+Lochinvar,LTI-340H-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTI-340H-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTI-340X3-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTI-340X3-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTM-140M-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+Lochinvar,LTM-140X3-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+Lochinvar,LTM-160M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-160M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-160X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-160X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-180M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-180M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-180X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-180X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-199M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-199M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-199X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTM-199X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Lochinvar,LTO-240H-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-240H-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-240X3-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-240X3-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-540H-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-540H-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-540HX3-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-540HX3-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-540P-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Lochinvar,LTO-540P-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,10-40-DHPTA 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-50-DHPHTCTA 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-50-DHPHTNE 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-50-DHPTA 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-50-DHPTS 2**,Electric,2022-06-06T00:00:00.000,Medium-Usage,46,65,3.80,4.5,63,15,452.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-50-DHPTV 2**,Electric,2023-07-10T00:00:00.000,Medium-Usage,46,52,3.00,0.9,63,15,457.00,120 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-66-DHPHTCTA 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-66-DHPHTNE 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-66-DHPTA 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-66-DHPTS 2**,Electric,2022-06-06T00:00:00.000,High-Usage,67,82,3.70,4.5,61,23,425.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-66-DHPTV 2**,Electric,2023-07-10T00:00:00.000,High-Usage,68,76,3.20,0.9,61,23,368.00,120 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-80-DHPHTCTA 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-80-DHPHTNE 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-80-DHPTA 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-80-DHPTS 2**,Electric,2022-06-06T00:00:00.000,High-Usage,82,95,3.88,4.5,69,27,430.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,10-80-DHPTV 2**,Electric,2023-07-10T00:00:00.000,High-Usage,82,93,3.00,0.9,92,27,373.00,120 Volt Integrated HPWH
+RELIANCE WATER HEATERS,6-40-*RPCS 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+RELIANCE WATER HEATERS,6-50-DHPHT 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.35,4.5,63,15,407.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,6-50-*XPCS 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+RELIANCE WATER HEATERS,6-66-DHPHT 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.42,4.5,61,23,265.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,6-80-DHPHT 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,84,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+RELIANCE WATER HEATERS,9-40-YRPCS 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+RELIANCE WATER HEATERS,9-50-YXPCS 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-50LBG 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-50S 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-50SG 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-50TG 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-66 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-66G 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-80 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+RELIANCE WATER HEATERS,RHPCO-45 1**+RXST-80G 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+RELIANCE WATER HEATERS,RTHR-160M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+RELIANCE WATER HEATERS,RTHR-160X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+RELIANCE WATER HEATERS,RTHR-180M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+RELIANCE WATER HEATERS,RTHR-180X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+RELIANCE WATER HEATERS,RTHR-199M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+RELIANCE WATER HEATERS,RTHR-199X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+RELIANCE WATER HEATERS,RTM-140M-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+RELIANCE WATER HEATERS,RTM-140X3-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+RELIANCE WATER HEATERS,RTM-160M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-160M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-160X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-160X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-180M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-180M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-180X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-180X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-199M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-199M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-199X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,RTM-199X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+RELIANCE WATER HEATERS,TS-240-GEH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-240-LEH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-240X3-GEH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-240X3-LEH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-340-GIH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-340-LIH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-340X3-GIH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-340X3-LIH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-540-GEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-540-LEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-540P-GEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-540P-LEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-540X3-GEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+RELIANCE WATER HEATERS,TS-540X3-LEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,CSHP-40 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+State,CSHP-50 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+State,CSHP-66 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+State,CSHP-80 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+State,GHX-34-100 N 2**,"Natural Gas, Propane",2017-10-25T00:00:00.000,High-Usage,33,170,0.90,,49,22,95.00,
+State,GP6-40-*RPCSL 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+State,GP6-50-*XPCSL 1**,Natural Gas,2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+State,GP8-40-YRPCSL 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,38,86,0.90,,44.7,22,91.00,
+State,GP8-50-YXPCSL 1**,"Natural Gas, Propane",2021-10-01T00:00:00.000,High-Usage,49,118,0.90,,54.5,22,92.00,
+State,GTS-240-NEH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-240-PEH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-240X3-NEH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-240X3-PEH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-340-NIH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-340-PIH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-340X3-NIH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-340X3-PIH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-540-NEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-540-PEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-540P-NEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-540P-PEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-540X3-NEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,GTS-540X3-PEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,HP6-50-DHPT 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.35,4.5,63,15,407.00,240 Volt Integrated HPWH
+State,HP6-66-DHPT 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.42,4.5,61,23,265.00,240 Volt Integrated HPWH
+State,HP6-80-DHPT 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,84,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+State,HPAX-40-DHPT 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,36,55,3.60,4.5,66,20,426.00,240 Volt Integrated HPWH
+State,HPAX-50-DHPT 2**,Electric,2024-03-01T00:00:00.000,Medium-Usage,46,65,3.68,4.5,63,15,416.00,240 Volt Integrated HPWH
+State,HPAX-66-DHPT 2**,Electric,2024-03-01T00:00:00.000,High-Usage,68,83,3.84,4.5,61,23,435.00,240 Volt Integrated HPWH
+State,HPAX-80-DHPT 2**,Electric,2024-03-01T00:00:00.000,High-Usage,81,95,3.88,4.5,69,27,428.00,240 Volt Integrated HPWH
+State,HPSX-50-DHPT 2**,Electric,2022-06-06T00:00:00.000,Medium-Usage,46,65,3.80,4.5,63,15,452.00,240 Volt Integrated HPWH
+State,HPSX-66-DHPT 2**,Electric,2022-06-06T00:00:00.000,High-Usage,67,82,3.70,4.5,61,23,425.00,240 Volt Integrated HPWH
+State,HPSX-80-DHPT 2**,Electric,2022-06-06T00:00:00.000,High-Usage,82,95,3.88,4.5,69,27,430.00,240 Volt Integrated HPWH
+State,HPVX-50-DHPT 2**,Electric,2023-07-10T00:00:00.000,Medium-Usage,46,52,3.00,0.9,63,15,457.00,120 Volt Integrated HPWH
+State,HPVX-66-DHPT 2**,Electric,2023-07-10T00:00:00.000,High-Usage,68,76,3.20,0.9,61,23,368.00,120 Volt Integrated HPWH
+State,HPVX-80-DHPT 2**,Electric,2023-07-10T00:00:00.000,High-Usage,82,93,3.00,0.9,92,27,373.00,120 Volt Integrated HPWH
+State,HPX-50-DHPTCTA 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+State,HPX-50-DHPTNE 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+State,HPX-66-DHPTCTA 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+State,HPX-66-DHPTDR 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+State,HPX-66-DHPTNE 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+State,HPX-80-DHPTCTA 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+State,HPX-80-DHPTDR 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+State,HPX-80-DHPTNE 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+State,SCT-199O-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,SCT-199O-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+State,"SCTH-199M-(N,P) 1**","Natural Gas, Propane",2026-06-16T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+State,SHPCO-45 1**+SXST-50LBG 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,48,72,3.55,4.5,33,22.5,428.00,Split System HPWH
+State,SHPCO-45 1**+SXST-50S 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+State,SHPCO-45 1**+SXST-50SG 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,46,70,3.52,4.5,46.6,18,429.00,Split System HPWH
+State,SHPCO-45 1**+SXST-50T 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+State,SHPCO-45 1**+SXST-50TG 1**,Electric,2026-02-13T00:00:00.000,Medium-Usage,45,67,3.52,4.5,57,16,413.00,Split System HPWH
+State,SHPCO-45 1**+SXST-66 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+State,SHPCO-45 1**+SXST-66G 1**,Electric,2026-02-13T00:00:00.000,High-Usage,60,82,3.70,4.5,59,18,435.00,Split System HPWH
+State,SHPCO-45 1**+SXST-80 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+State,SHPCO-45 1**+SXST-80G 1**,Electric,2026-02-13T00:00:00.000,High-Usage,73,95,3.80,4.5,58,20,423.00,Split System HPWH
+State,STHR-160M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+State,STHR-160X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+State,STHR-180M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+State,STHR-180X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+State,STHR-199M 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+State,STHR-199X3 1**,"Natural Gas, Propane",2024-02-01T00:00:00.000,High-Usage,1,,0.95,,1,1,98.00,
+State,STM-140M-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+State,STM-140X3-N 1**,Natural Gas,2026-08-28T00:00:00.000,High-Usage,1,,0.95,,1,1,97.00,
+State,STM-160M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-160M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-160X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-160X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-180M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-180M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-180X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-180X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-199M-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-199M-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-199X3-N 1**,Natural Gas,2025-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+State,STM-199X3-P 1*1,Propane,2026-05-15T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Takagi,TCT-199O-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,TCT-199O-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,T-H3J-OS-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,T-H3J-OS-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,T-H3-OS-N 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,T-H3-OS-P 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,T-H3S-DV-N 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,T-H3S-DV-P 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,TK-240X3-NEH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,TK-240X3-PEH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,TK-340X3-NIH 1**,Natural Gas,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,TK-340X3-PIH 1*1,Propane,2012-08-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,TK-540P-NEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,TK-540P-PEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,,,0.95,,,,,
+Takagi,TK-540X3-NEH 1**,Natural Gas,2018-10-29T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+Takagi,TK-540X3-PEH 1*1,Propane,2018-10-29T00:00:00.000,High-Usage,1,,0.95,,1,1,96.00,
+U.S. Craftmaster,HPHE2F50HD045VU 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.35,4.5,63,15,407.00,240 Volt Integrated HPWH
+U.S. Craftmaster,HPHE2F66HD045VU 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.42,4.5,61,23,265.00,240 Volt Integrated HPWH
+U.S. Craftmaster,HPHE2F80HD045VU 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,84,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+U.S. Craftmaster,HPHE2K50HD045VUN 1**,Electric,2019-04-05T00:00:00.000,Medium-Usage,46,66,3.45,4.5,63,15,407.00,240 Volt Integrated HPWH
+U.S. Craftmaster,HPHE2K66HD045VUN 1**,Electric,2019-04-05T00:00:00.000,High-Usage,67,79,3.45,4.5,61,23,265.00,240 Volt Integrated HPWH
+U.S. Craftmaster,HPHE2K80HD045VUN 1**,Electric,2019-04-05T00:00:00.000,High-Usage,82,86,3.45,4.5,69,27,233.00,240 Volt Integrated HPWH
+Arctic,Arctic-HP-Hot Water-KA06-50,Electric,2025-04-01T00:00:00.000,Medium-Usage,44.5,65,3.88,,46.8,22,4.12,240 Volt Integrated HPWH
+Arctic,Arctic-HP-Hot Water-KA06-80,Electric,2025-04-01T00:00:00.000,High-Usage,71,81,4.14,,57.5,25.1,4.58,240 Volt Integrated HPWH
+AMERICAN STANDARD WATER HEATERS,ASHPWH-40*****,Electric,2023-12-15T00:00:00.000,Medium-Usage,37,66,3.58,4.5,37.6,18.2,402.00,240 Volt Integrated HPWH
+AMERICAN STANDARD WATER HEATERS,ASHPWH-50*****,Electric,2023-01-01T00:00:00.000,Medium-Usage,45,68,3.75,4.5,45.8,18.2,430.00,240 Volt Integrated HPWH
+AMERICAN STANDARD WATER HEATERS,ASHPWH-65*****,Electric,2023-10-30T00:00:00.000,High-Usage,62,78,3.85,4.5,50,20.2,435.00,240 Volt Integrated HPWH
+AMERICAN STANDARD WATER HEATERS,ASHPWH-80*****,Electric,2023-01-01T00:00:00.000,High-Usage,73,87,4.01,4.5,59.1,20.2,443.00,240 Volt Integrated HPWH
+Ariston,ARIHPWH-40,Electric,2024-12-13T00:00:00.000,Medium-Usage,37,66,3.58,4.5,37.6,18.2,402.00,240 Volt Integrated HPWH
+Ariston,ARIHPWH-40-T,Electric,2025-09-01T00:00:00.000,Medium-Usage,37,65,3.55,4.5,37.8,18.2,407.00,240 Volt Integrated HPWH
+Ariston,ARIHPWH-50,Electric,2024-12-13T00:00:00.000,Medium-Usage,45,68,3.75,4.5,45.8,18.2,430.00,240 Volt Integrated HPWH
+Ariston,ARIHPWH-50-T,Electric,2025-06-01T00:00:00.000,Medium-Usage,45,69,3.83,4.5,45.8,18.2,437.00,240 Volt Integrated HPWH
+Ariston,ARIHPWH-65,Electric,2024-12-13T00:00:00.000,High-Usage,62,78,3.85,4.5,50,20.2,435.00,240 Volt Integrated HPWH
+Ariston,ARIHPWH-65-T,Electric,2025-06-01T00:00:00.000,High-Usage,61,77,4.05,4.5,50.5,20.2,446.00,240 Volt Integrated HPWH
+Ariston,ARIHPWH-80,Electric,2024-12-13T00:00:00.000,High-Usage,73,87,4.01,4.5,59.1,20.2,443.00,240 Volt Integrated HPWH
+Ariston,ARIHPWH-80-T,Electric,2025-06-01T00:00:00.000,High-Usage,74,88,4.10,4.5,59.8,20.2,474.00,240 Volt Integrated HPWH
+HTP,PH100-119****,"Natural Gas, Propane",2007-08-20T00:00:00.000,High-Usage,112,178,0.90,,74,27,96.00,
+HTP,PH100-55****,"Natural Gas, Propane",2007-08-20T00:00:00.000,High-Usage,53,187,0.89,,52,23,99.00,
+HTP,PH100-80****,"Natural Gas, Propane",2007-08-20T00:00:00.000,High-Usage,75,132,0.93,,72,23,99.00,
+HTP,PH76-50****,"Natural Gas, Propane",2013-06-01T00:00:00.000,High-Usage,48,154,0.90,,44.7,23,96.00,
+HTP,PH76-60****,"Natural Gas, Propane",2013-06-01T00:00:00.000,High-Usage,58,157,0.88,,56.6,23,97.00,
+HTP,PH76-80****,"Natural Gas, Propane",2013-06-01T00:00:00.000,High-Usage,77,206,0.87,,69,23,94.00,
+Lennox,WHHP040T45MD240S****,Electric,2025-12-01T00:00:00.000,Medium-Usage,37,65,3.55,4.5,37.8,18.2,407.00,240 Volt Integrated HPWH
+Lennox,WHHP050T45MD240S****,Electric,2025-12-01T00:00:00.000,Medium-Usage,45,69,3.83,4.5,45.8,18.2,437.00,240 Volt Integrated HPWH
+Lennox,WHHP065T45MD240S****,Electric,2025-12-01T00:00:00.000,High-Usage,61,77,4.05,4.5,50.5,20.2,446.00,240 Volt Integrated HPWH
+Lennox,WHHP080T45MD240S****,Electric,2025-12-01T00:00:00.000,High-Usage,74,88,4.10,4.5,59.8,20.2,474.00,240 Volt Integrated HPWH
+Kepler,AZMCHW-50VN3A,Electric,2024-05-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Kepler,AZMCHW-65VN3A,Electric,2024-10-09T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Kepler,AZMCHW-80VN3A,Electric,2024-05-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Kepler,JSG48-29PCH/180K,Natural Gas,2024-05-30T00:00:00.000,High-Usage,,,0.96,,,,0.99,
+Kepler,JSG52-32PCH/199KNP,Natural Gas,2024-05-30T00:00:00.000,High-Usage,,,0.96,,,,0.99,
+Kepler,JSG52-32PCH/199KWP,Natural Gas,2024-05-30T00:00:00.000,High-Usage,,,0.96,,,,0.99,
+Bosch,T9800 SE 160,"Natural Gas, Propane",2016-12-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bosch,T9800 SE 199,"Natural Gas, Propane",2016-12-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bosch,T9800 SEO 160,"Natural Gas, Propane",2016-12-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bosch,T9800 SEO 199,"Natural Gas, Propane",2016-12-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bosch,T9900 SE 160,"Natural Gas, Propane",2016-12-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bosch,T9900 SE 199,"Natural Gas, Propane",2016-12-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bosch,TR7000T - 50CA,Electric,2024-05-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Bosch,TR7000T - 50US,Electric,2024-05-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Bosch,TR7000T-65CA,Electric,2024-10-15T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Bosch,TR7000T-65US,Electric,2024-10-15T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Bosch,TR7000T - 80CA,Electric,2024-05-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Bosch,TR7000T - 80US,Electric,2024-05-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Bradford White,RTG-K-160N1,"Natural Gas, Propane",2018-07-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bradford White,RTG-K-160N2,"Natural Gas, Propane",2018-07-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bradford White,RTG-K-199N1,"Natural Gas, Propane",2018-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bradford White,RTG-K-199N2,"Natural Gas, Propane",2018-07-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bradford White,RTGL 199N1,"Natural Gas, Propane",2021-06-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Bradford White,RE2H50S*-*****,Electric,2022-12-01T00:00:00.000,Medium-Usage,45,65,3.44,4.5,45.3,18,406.00,240 Volt Integrated HPWH
+Bradford White,RE2H65T**-*****,Electric,2022-12-01T00:00:00.000,High-Usage,64,79,3.64,4.5,49.5,21,391.00,240 Volt Integrated HPWH
+Bradford White,RE2H80T*-*****,Electric,2022-12-01T00:00:00.000,High-Usage,75,88,3.59,4.5,56.8,21,392.00,240 Volt Integrated HPWH
+Bradford White,RE2HP50**-1NCTT,Electric,2025-07-16T00:00:00.000,Medium-Usage,45,65,3.89,4.6,46.1,18,445.00,240 Volt Integrated HPWH
+Bradford White,RE2HP65**-1NCTT,Electric,2025-07-16T00:00:00.000,High-Usage,65,82,4.20,4.6,44.6,22,462.00,240 Volt Integrated HPWH
+Bradford White,RE2HP80**-1NCTT,Electric,2025-07-16T00:00:00.000,High-Usage,75,88,4.00,4.6,51.1,22,448.00,240 Volt Integrated HPWH
+JETGLAS,RE2H50S*-*****,Electric,2022-12-01T00:00:00.000,Medium-Usage,45,65,3.44,4.5,45.3,18,406.00,240 Volt Integrated HPWH
+JETGLAS,RE2H65T**-*****,Electric,2022-12-01T00:00:00.000,High-Usage,64,79,3.64,4.5,49.5,21,391.00,240 Volt Integrated HPWH
+JETGLAS,RE2H80T*-*****,Electric,2022-12-01T00:00:00.000,High-Usage,75,88,3.59,4.5,56.8,21,392.00,240 Volt Integrated HPWH
+JETGLAS,RE2HP50*-1NCTT,Electric,2025-07-16T00:00:00.000,Medium-Usage,45,65,3.89,4.6,46.1,18,445.00,240 Volt Integrated HPWH
+JETGLAS,RE2HP65*-1NCTT,Electric,2025-07-16T00:00:00.000,High-Usage,65,82,4.20,4.6,44.6,22,462.00,240 Volt Integrated HPWH
+JETGLAS,RE2HP80*-1NCTT,Electric,2025-07-16T00:00:00.000,High-Usage,75,88,4.00,4.6,51.1,22,448.00,240 Volt Integrated HPWH
+"Cala Systems, Inc",RDH6524M1,Electric,2025-09-02T00:00:00.000,High-Usage,65,79,3.61,,,,4.20,240 Volt Integrated HPWH
+"Carnot Labs, Inc.",N51,Electric,2026-02-10T00:00:00.000,High-Usage,47,75,3.53,5.2,44.2,18.9,396.40,240 Volt Integrated HPWH
+Dimas,300-2,,2022-03-10T00:00:00.000,Very-Small-Usage,,,,,,,,
+Dimas,300-3 EL,,2021-10-19T00:00:00.000,Low-Usage,,,,,,,,
+Dimas,300-4 EL,,2021-10-19T00:00:00.000,Medium-Usage,,,,,,,,
+SANCO2,GS5-45HPC-D HP + ECO-119GLBK,Electric,2024-06-01T00:00:00.000,High-Usage,119,134,3.72,,,,,Split System HPWH
+SANCO2,GS5-45HPC-D HP + ECO-43SSAQB,Electric,2024-06-01T00:00:00.000,Medium-Usage,43,73,3.70,0.9,,,,Split System HPWH
+SANCO2,GS5-45HPC-D HP + ECO-83SSAQB,Electric,2024-06-01T00:00:00.000,High-Usage,83,121,3.80,,,,,Split System HPWH
+SANCO2,GS5-45HPC HP + ECO-119GLBK,Electric,2024-06-01T00:00:00.000,High-Usage,119,134,3.72,,,,,Split System HPWH
+SANCO2,GS5-45HPC HP + ECO-43SSAQB,Electric,2024-06-01T00:00:00.000,Medium-Usage,43,73,3.70,0.9,,,,Split System HPWH
+SANCO2,GS5-45HPC HP + ECO-83SSAQB,Electric,2024-06-01T00:00:00.000,High-Usage,83,121,3.80,,,,,Split System HPWH
+Eco-Logical,ECO-50HPM1A,Electric,2024-10-15T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Eco-Logical,ECO-65HPM1A,Electric,2024-10-15T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Eco-Logical,ECO-80HPM1A,Electric,2024-10-15T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Eco-Logical,OMNI-50HP1-1A,Electric,2025-07-02T00:00:00.000,Low-Usage,46,50,3.30,2.3,72.7,16.1,431.00,Split System HPWH
+Eco-Logical,OMNI-50HP2-1A,Electric,2025-07-02T00:00:00.000,Medium-Usage,46,57,4.23,4.3,72.7,16.1,484.00,Split System HPWH
+Eco-Logical,OMNI-80HP2-1A,Electric,2025-07-02T00:00:00.000,High-Usage,74,82,4.11,4.5,73.4,18.5,424.00,Split System HPWH
+Midea,CAN3-RSJ-15/190RDVN3-L3,Electric,2023-11-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Midea,CAN3-RSJ-15/190RDVN3-L4,Electric,2026-06-30T00:00:00.000,Medium-Usage,46,71,3.75,5.5,46.6,18.3,420.00,240 Volt Integrated HPWH
+Midea,CAN3-RSJ-15/250RDVN3-L3,Electric,2024-06-10T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,CAN3-RSJ-15/250RDVN3-L4,Electric,2026-06-30T00:00:00.000,High-Usage,61,80,4.00,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,CAN3-RSJ-15/300RDVN3-L3,Electric,2023-11-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Midea,CAN3-RSJ-15/300RDVN3-L4,Electric,2026-06-30T00:00:00.000,High-Usage,75,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Midea,MAHW-50VN3A,Electric,2023-11-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Midea,MAHW-50VN3B,Electric,2026-06-30T00:00:00.000,Medium-Usage,46,71,3.75,5.5,46.6,18.3,420.00,240 Volt Integrated HPWH
+Midea,MAHW-65VN3A,Electric,2024-06-10T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,MAHW-65VN3B,Electric,2026-06-30T00:00:00.000,High-Usage,61,80,4.00,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,MAHW-80VN3A,Electric,2023-11-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Midea,MAHW-80VN3B,Electric,2026-06-30T00:00:00.000,High-Usage,75,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Midea,MAWH50D2AKH,Electric,2023-11-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Midea,MAWH65D2AKH,Electric,2024-06-10T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,MAWH80D2AKH,Electric,2023-11-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Midea,MCHW-50VN3A,Electric,2023-11-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Midea,MCHW-50VN3B,Electric,2026-06-30T00:00:00.000,Medium-Usage,46,71,3.75,5.5,46.6,18.3,420.00,240 Volt Integrated HPWH
+Midea,MCHW-65VN3A,Electric,2024-06-10T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,MCHW-65VN3B,Electric,2026-06-30T00:00:00.000,High-Usage,61,80,4.00,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,MCHW-80VN3A,Electric,2023-11-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Midea,MCHW-80VN3B,Electric,2026-06-30T00:00:00.000,High-Usage,75,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Midea,US3-RSJ-15/190RDVN3-L3,Electric,2023-11-30T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Midea,US3-RSJ-15/190RDVN3-L4,Electric,2026-06-30T00:00:00.000,Medium-Usage,46,71,3.75,5.5,46.6,18.3,420.00,240 Volt Integrated HPWH
+Midea,US3-RSJ-15/250RDVN3-L3,Electric,2024-06-10T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,US3-RSJ-15/250RDVN3-L4,Electric,2026-06-30T00:00:00.000,High-Usage,61,80,4.00,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Midea,US3-RSJ-15/300RDVN3-L3,Electric,2023-11-30T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Midea,US3-RSJ-15/300RDVN3-L4,Electric,2026-06-30T00:00:00.000,High-Usage,75,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+GE Profile,PF40S10FPY01,Electric,2025-05-27T00:00:00.000,Low-Usage,40,46,3.10,0.9,39.4,18.5,397.00,120 Volt Integrated HPWH
+GE Profile,PF50S10FPY01,Electric,2025-05-27T00:00:00.000,Medium-Usage,50,59,3.20,0.9,48.1,18.5,377.00,120 Volt Integrated HPWH
+GE Profile,PF65S10FPY01,Electric,2025-07-23T00:00:00.000,High-Usage,65,77,3.40,0.9,47.5,21.5,388.00,120 Volt Integrated HPWH
+GE Profile,PF80S10FPY01,Electric,2025-07-23T00:00:00.000,High-Usage,80,94,3.50,0.9,57.2,21.5,402.00,120 Volt Integrated HPWH
+GE Profile,PH40S10BPY01,Electric,2025-05-27T00:00:00.000,Medium-Usage,40,64,4.20,5.5,39.4,18.5,499.00,240 Volt Integrated HPWH
+GE Profile,PH50S10BNY01,Electric,2025-05-27T00:00:00.000,High-Usage,50,75,4.50,5.5,48.1,18.5,491.00,240 Volt Integrated HPWH
+GE Profile,PH50S10BPY01,Electric,2025-05-27T00:00:00.000,High-Usage,50,77,4.30,5.5,48.1,18.5,472.00,240 Volt Integrated HPWH
+GE Profile,PH65S10BNY01,Electric,2025-07-23T00:00:00.000,High-Usage,65,86,4.30,5.5,47.5,21.5,471.00,240 Volt Integrated HPWH
+GE Profile,PH65S10BPY01,Electric,2025-07-23T00:00:00.000,High-Usage,65,87,4.30,5.5,47.5,21.5,464.00,240 Volt Integrated HPWH
+GE Profile,PH80S10BNY01,Electric,2025-07-23T00:00:00.000,High-Usage,80,101,4.50,5.5,57.2,21.5,494.00,240 Volt Integrated HPWH
+GE Profile,PH80S10BPY01,Electric,2025-07-23T00:00:00.000,High-Usage,80,101,4.40,5.5,57.2,21.5,487.00,240 Volt Integrated HPWH
+GE Profile,PJ40S10FPY01,Electric,2025-05-27T00:00:00.000,Low-Usage,40,46,3.10,0.9,39.4,18.5,397.00,120 Volt Integrated HPWH
+GE Profile,PJ50S10FPY01,Electric,2025-05-27T00:00:00.000,Medium-Usage,50,59,3.20,0.9,48.1,18.5,377.00,120 Volt Integrated HPWH
+GE Profile,PJ65S10FPY01,Electric,2025-07-23T00:00:00.000,High-Usage,65,77,3.40,0.9,47.5,21.5,388.00,120 Volt Integrated HPWH
+GE Profile,PJ80S10FPY01,Electric,2025-07-23T00:00:00.000,High-Usage,80,94,3.50,0.9,57.2,21.5,402.00,120 Volt Integrated HPWH
+GE Profile,PK50S10FNY01,Electric,2025-05-27T00:00:00.000,Medium-Usage,50,60,4.20,3.6,48.1,18.5,500.00,240 Volt Integrated HPWH
+GE Profile,PK65S10FNY01,Electric,2025-07-23T00:00:00.000,Medium-Usage,65,66,4.10,3.6,47.5,21.5,462.00,240 Volt Integrated HPWH
+GE Profile,PK80S10FNY01,Electric,2025-07-23T00:00:00.000,High-Usage,80,76,4.50,3.6,57.2,21.5,499.00,240 Volt Integrated HPWH
+Glow Brand,T180,"Natural Gas, Propane",2022-10-25T00:00:00.000,,,,0.95,,,,94.40,
+GREE,GRS-3.0Pd/TD50GANhA-D,Electric,2025-11-17T00:00:00.000,High-Usage,55,80,4.02,5.1,66.9,25.2,450.00,240 Volt Integrated HPWH
+GREE,GRS-3.0Pd/TD70GANhA-D,Electric,2025-11-17T00:00:00.000,High-Usage,68,100,4.03,5.1,76.1,25.2,469.00,240 Volt Integrated HPWH
+GREENoneTEC,Double E,,2022-03-20T00:00:00.000,Medium-Usage,,,,,,,,
+GREENoneTEC,Double GT,Natural Gas,2022-03-20T00:00:00.000,Medium-Usage,,,,,,,,
+GREENoneTEC,GT,Natural Gas,2022-03-20T00:00:00.000,Very-Small-Usage,,,,,,,,
+GREENoneTEC,HE,,2022-03-20T00:00:00.000,Very-Small-Usage,,,,,,,,
+GREENoneTEC,L-Extra,,2016-05-26T00:00:00.000,Low-Usage,,,,,,,,
+GREENoneTEC,L-GT,Natural Gas,2016-05-26T00:00:00.000,Low-Usage,,,,,,,,
+PHNIX,KA06-50,Electric,2024-10-01T00:00:00.000,Medium-Usage,44.5,65,3.88,,46.8,22,4.12,240 Volt Integrated HPWH
+PHNIX,KA06-80,Electric,2024-10-01T00:00:00.000,High-Usage,71,81,4.14,,57.5,25.1,4.58,240 Volt Integrated HPWH
+Heliodyne,HF 1 406 G 40 AC S E,,2016-05-26T00:00:00.000,Low-Usage,,,,,,,,
+Heliodyne,HF 1 408 G 60 AC S E,,2016-05-26T00:00:00.000,Low-Usage,,,,,,,,
+Heliodyne,HF 1 410 G 80 AC S E,,2016-05-26T00:00:00.000,Medium-Usage,,,,,,,,
+Heliodyne,HPAK 1 406 GT 65 ACD Z,Natural Gas,2023-12-01T00:00:00.000,Low-Usage,,,,,,,,
+Heliodyne,HPAK 1 408 GT 80 ACD Z,Natural Gas,2023-12-01T00:00:00.000,Low-Usage,,,,,,,,
+Heliodyne,HPAK 1 410 GT 120 ACD Z,Natural Gas,2023-12-01T00:00:00.000,Medium-Usage,,,,,,,,
+MRCOOL,MHWH199NCLU,Propane,2023-08-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+MRCOOL,MHWH199NCNU,Natural Gas,2023-08-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Bradford White,RTGR150N1,Natural Gas,2026-02-01T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Bradford White,RTGR150X1,Propane,2026-02-01T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Bradford White,RTGR199N1**,Natural Gas,2024-11-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Bradford White,RTGR199X1**,Propane,2024-11-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Bradford White,RTGS150N1,Natural Gas,2026-02-01T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Bradford White,RTGS150X1,Propane,2026-02-01T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Bradford White,RTGS199N1**,Natural Gas,2024-11-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Bradford White,RTGS199X1**,Propane,2024-11-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Kiturami,KGWH-150JFN,Natural Gas,2025-06-30T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Kiturami,KGWH-150JFP,Propane,2025-06-30T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Kiturami,KGWH-150JFRN,Natural Gas,2025-06-30T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Kiturami,KGWH-150JFRP,Propane,2025-06-30T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Kiturami,KGWH-190JFN,Natural Gas,2024-10-30T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Kiturami,KGWH-190JFP,Propane,2024-10-30T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Kiturami,KGWH-199JFRN,Natural Gas,2024-10-30T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Kiturami,KGWH-199JFRP,Propane,2024-10-30T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Laars,LT150NRX1,Natural Gas,2026-02-01T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Laars,LT150NXX1,Natural Gas,2026-02-01T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Laars,LT150PRX1,Propane,2026-02-01T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Laars,LT150PXX1,Propane,2026-02-01T00:00:00.000,High-Usage,0,,0.98,,0,0,98.00,
+Laars,LT199NRX1**,Natural Gas,2024-11-30T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Laars,LT199NXX1**,Natural Gas,2024-11-30T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Laars,LT199PRX1**,Propane,2024-11-30T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Laars,LT199PXX1**,Propane,2024-11-30T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Elios,EROD150N0000,Natural Gas,2026-01-28T00:00:00.000,High-Usage,,,0.95,,,,,
+Elios,EROD150P0000,Propane,2026-01-28T00:00:00.000,High-Usage,,,0.95,,,,,
+Elios,EROD180N0000,Natural Gas,2026-01-28T00:00:00.000,High-Usage,,,0.95,,,,,
+Elios,EROD180P0000,Propane,2026-01-28T00:00:00.000,High-Usage,,,0.95,,,,,
+Elios,EROD199N0000,Natural Gas,2026-01-28T00:00:00.000,High-Usage,,,0.95,,,,,
+Elios,EROD199N0100,Natural Gas,2026-01-28T00:00:00.000,High-Usage,,,0.95,,,,,
+Elios,EROD199P0000,Propane,2026-01-28T00:00:00.000,High-Usage,,,0.95,,,,,
+Elios,EROD199P0100,Propane,2026-01-28T00:00:00.000,High-Usage,,,0.95,,,,,
+LG,APHWC501D,Electric,2024-05-01T00:00:00.000,High-Usage,53,76,3.93,5.0,47.6,19.7,410.00,240 Volt Integrated HPWH
+LG,APHWC501L,Electric,2024-05-01T00:00:00.000,High-Usage,53,76,3.93,5.0,47.6,19.7,410.00,240 Volt Integrated HPWH
+LG,APHWC501M,Electric,2024-03-01T00:00:00.000,High-Usage,53,76,3.93,5.0,47.6,19.7,410.00,240 Volt Integrated HPWH
+LG,APHWC502D,Electric,2026-01-01T00:00:00.000,High-Usage,53,81,4.20,5.0,47.6,19.7,440.00,240 Volt Integrated HPWH
+LG,APHWC502L,Electric,2026-01-01T00:00:00.000,High-Usage,53,81,4.20,5.0,47.6,19.7,440.00,240 Volt Integrated HPWH
+LG,APHWC502M,Electric,2026-01-01T00:00:00.000,High-Usage,53,81,4.20,5.0,47.6,19.7,440.00,240 Volt Integrated HPWH
+LG,APHWC801D,Electric,2024-05-01T00:00:00.000,High-Usage,72,94,3.90,5.0,62.7,19.7,410.00,240 Volt Integrated HPWH
+LG,APHWC801L,Electric,2024-05-01T00:00:00.000,High-Usage,72,94,3.90,5.0,62.7,19.7,410.00,240 Volt Integrated HPWH
+LG,APHWC801M,Electric,2023-11-01T00:00:00.000,High-Usage,72,94,3.90,5.0,62.7,19.7,410.00,240 Volt Integrated HPWH
+LG,APHWC802D,Electric,2026-03-15T00:00:00.000,High-Usage,72,91,4.10,5.0,62.7,19.7,430.00,240 Volt Integrated HPWH
+LG,APHWC802L,Electric,2026-03-15T00:00:00.000,High-Usage,72,91,4.10,5.0,62.7,19.7,430.00,240 Volt Integrated HPWH
+LG,APHWC802M,Electric,2026-03-15T00:00:00.000,High-Usage,72,91,4.10,5.0,62.7,19.7,430.00,240 Volt Integrated HPWH
+American,VG6250T100*V 3**,"Natural Gas, Propane",2015-09-07T00:00:00.000,High-Usage,49,100,0.88,,55.7,18,95.00,
+American,VG6250T76NV 1**,Natural Gas,2017-03-12T00:00:00.000,High-Usage,48,119,0.88,,51.9,18,93.00,
+American,VG6275T100*V 3**,"Natural Gas, Propane",2015-09-10T00:00:00.000,High-Usage,74,130,0.86,,51.9,22.5,96.00,
+American,VG8250T100*V,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,49,118,0.88,,55.7,18,97.00,
+American,VG8275T100*V,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,74,150,0.86,,51.9,22.5,97.00,
+A. O. Smith,GDHE-50 3**,"Natural Gas, Propane",2015-09-07T00:00:00.000,High-Usage,49,100,0.88,,55.7,18,95.00,
+A. O. Smith,GDHE-75 3**,"Natural Gas, Propane",2015-09-10T00:00:00.000,High-Usage,74,130,0.86,,51.9,22.5,96.00,
+A. O. Smith,GPHE-50 1**,Natural Gas,2017-03-12T00:00:00.000,High-Usage,48,119,0.88,,51.9,18,93.00,
+A. O. Smith,HDHE-50 4**,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,49,118,0.88,,55.7,18,97.00,
+A. O. Smith,HDHE-75 4**,"Natural Gas, Propane",2025-08-14T00:00:00.000,High-Usage,74,150,0.86,,51.9,22.5,97.00,
+GSW WATER HEATERS,6G50100*PDVH 3**,"Natural Gas, Propane",2015-09-07T00:00:00.000,High-Usage,49,100,0.88,,55.7,18,95.00,
+GSW WATER HEATERS,6G5076NVC02 1**,Natural Gas,2017-03-12T00:00:00.000,High-Usage,48,119,0.88,,51.9,18,93.00,
+GSW WATER HEATERS,6G5076NVC 1**,Natural Gas,2017-03-12T00:00:00.000,High-Usage,48,119,0.88,,51.9,18,93.00,
+GSW WATER HEATERS,6G75100*PDVH0* 3**,"Natural Gas, Propane",2015-09-10T00:00:00.000,High-Usage,74,130,0.86,,51.9,22.5,96.00,
+GSW WATER HEATERS,8G-50100*PDV-H06* 4**,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,49,118,0.88,,55.7,18,97.00,
+GSW WATER HEATERS,8G-75100*PDV-H06* 4**,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,74,150,0.86,,51.9,22.5,97.00,
+RELIANCE WATER HEATERS,6-50-*TPDT 3**,"Natural Gas, Propane",2015-09-07T00:00:00.000,High-Usage,49,100,0.88,,55.7,18,95.00,
+RELIANCE WATER HEATERS,6-50-YTVIT 1**,Natural Gas,2017-03-12T00:00:00.000,High-Usage,48,119,0.88,,51.9,18,93.00,
+RELIANCE WATER HEATERS,6-75- *TPDT 3**,"Natural Gas, Propane",2015-09-10T00:00:00.000,High-Usage,74,130,0.86,,51.9,22.5,96.00,
+RELIANCE WATER HEATERS,8-50-*TPDT 4**,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,49,118,0.88,,55.7,18,97.00,
+RELIANCE WATER HEATERS,8-75-*TPDT 4**,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,74,150,0.86,,51.9,22.5,97.00,
+State,GP6-50-*TPDT 3**,"Natural Gas, Propane",2015-09-07T00:00:00.000,High-Usage,49,100,0.88,,55.7,18,95.00,
+State,GP6-50-YTVIT 1**,Natural Gas,2017-03-12T00:00:00.000,High-Usage,48,119,0.88,,51.9,18,93.00,
+State,GP6-75- *TPDT 3**,"Natural Gas, Propane",2015-09-10T00:00:00.000,High-Usage,74,130,0.86,,51.9,22.5,96.00,
+State,GP-8-50-*TPDT 4**,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,49,118,0.88,,55.7,18,97.00,
+State,GP-8-75-*TPDT 4**,"Natural Gas, Propane",2025-08-15T00:00:00.000,High-Usage,74,150,0.86,,51.9,22.5,97.00,
+MC Green,A80-20,,2021-09-19T00:00:00.000,Very-Small-Usage,,,,,,,,
+MC Green,B80-20,,2021-09-19T00:00:00.000,Low-Usage,,,,,,,,
+Midea,JSG40-24PCH-LP,Propane,2025-09-30T00:00:00.000,High-Usage,,,0.95,,,,0.96,
+Midea,JSG40-24PCH-NG,Natural Gas,2025-09-30T00:00:00.000,High-Usage,,,0.95,,,,0.96,
+Midea,JSG48-29PCH-LP,Propane,2024-05-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,JSG48-29PCH-NG,Natural Gas,2024-05-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,JSG48-29PCHP-LP,Propane,2024-05-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,JSG48-29PCHP-NG,Natural Gas,2024-05-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,JSG52-32PCH-LP,Propane,2024-08-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,JSG52-32PCH-NG,Natural Gas,2024-08-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,JSG52-32PCHP-LP,Propane,2024-08-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,JSG52-32PCHP-NG,Natural Gas,2024-08-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,MGWH150IXNN,Natural Gas,2025-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Midea,MGWH150IXNP,Natural Gas,2025-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Midea,MGWH150IXPN,Propane,2025-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Midea,MGWH150IXPP,Propane,2025-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Midea,MGWH180IXNN,Natural Gas,2025-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Midea,MGWH180IXNP,Natural Gas,2025-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Midea,MGWH180IXPN,Propane,2025-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Midea,MGWH180IXPP,Propane,2025-09-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Midea,MGWH199IXNN,Natural Gas,2024-12-16T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,MGWH199IXNP,Natural Gas,2024-12-16T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,MGWH199IXPN,Propane,2024-12-16T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Midea,MGWH199IXPP,Propane,2024-12-16T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+stream33,S33-95TWH199-LP/NG,Natural Gas,2024-10-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+stream33,S33-95TWH199P-LP/NG,Natural Gas,2024-10-30T00:00:00.000,High-Usage,,,0.95,,,,0.99,
+Mits Air,US3-RSJ-15/190RDVN3-L3,Electric,2026-01-20T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Navien,NPE-180A2,"Natural Gas, Propane",2021-01-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Navien,NPE-180S2,"Natural Gas, Propane",2021-01-01T00:00:00.000,High-Usage,,,0.96,,,,,
+Navien,NPE-210A2,"Natural Gas, Propane",2021-01-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Navien,NPE-210S2,"Natural Gas, Propane",2021-01-01T00:00:00.000,High-Usage,,,0.96,,,,,
+Navien,NPE-240A2,"Natural Gas, Propane",2021-01-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Navien,NPE-240S2,"Natural Gas, Propane",2021-01-01T00:00:00.000,High-Usage,,,0.96,,,,,
+Navien,NWP500S050AUMB,Electric,2025-04-30T00:00:00.000,Medium-Usage,44,65,3.85,5.0,63,21.8,461.00,240 Volt Integrated HPWH
+Navien,NWP500S065AUMB,Electric,2025-04-30T00:00:00.000,High-Usage,61,80,4.03,5.0,63,25,433.00,240 Volt Integrated HPWH
+Navien,NWP500S080AUMB,Electric,2025-04-30T00:00:00.000,High-Usage,74,85,4.05,5.0,71.6,25,453.00,240 Volt Integrated HPWH
+Navien,NXW700-050A3*G,Electric,2026-11-11T00:00:00.000,High-Usage,47,80,3.80,0.6,67.8,21.7,420.00,120 Volt Integrated HPWH
+Navien,NXW700-050A3*H,Electric,2026-11-11T00:00:00.000,High-Usage,47,103,3.80,0.6,67.8,21.7,420.00,120 Volt Integrated HPWH
+Navien,NXW700-050A*4G,"Natural Gas, Propane",2026-11-11T00:00:00.000,High-Usage,47,80,3.80,,67.8,21.7,420.00,
+Navien,NXW700-050A*6H,"Natural Gas, Propane",2026-11-11T00:00:00.000,High-Usage,47,103,3.80,,67.8,21.7,420.00,
+Noritz,EZ111DV (GQ-C3260WX-FF US),"Natural Gas, Propane",2020-01-01T00:00:00.000,High-Usage,,,0.96,,,,,
+Noritz,EZ111DV (GQ-C3261WX-FF-1 US),"Natural Gas, Propane",2025-12-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,98.00,
+Noritz,EZ111DV (GQ-C3261WX-FF US),"Natural Gas, Propane",2024-10-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,98.00,
+Noritz,EZ71DV (GQ-C2661WX-FF-1 US),"Natural Gas, Propane",2025-12-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,99.00,
+Noritz,EZ71DV (GQ-C2661WX-FF US),"Natural Gas, Propane",2024-10-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,99.00,
+Noritz,EZ98DV (GQ-C2860WX-FF US),"Natural Gas, Propane",2020-01-01T00:00:00.000,High-Usage,,,0.96,,,,,
+Noritz,EZ98DV (GQ-C2861WX-FF-1 US),"Natural Gas, Propane",2025-12-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,99.00,
+Noritz,EZ98DV (GQ-C2861WX-FF US),"Natural Gas, Propane",2024-10-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,99.00,
+Noritz,NCC199CDV (GQ-C3260WZ-FF US),"Natural Gas, Propane",2020-01-01T00:00:00.000,High-Usage,,,0.96,,,,,
+Noritz,NCC199CDV (GQ-C3261WZ-FF-1 US),"Natural Gas, Propane",2025-12-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,98.00,
+Noritz,NCC199CDV (GQ-C3261WZ-FF US),"Natural Gas, Propane",2024-10-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,98.00,
+Noritz,NHP-50-240,Electric,2026-10-26T00:00:00.000,Medium-Usage,45,68,3.85,6.0,61.4,22,438.00,240 Volt Integrated HPWH
+Noritz,NHP-80-240,Electric,2026-10-26T00:00:00.000,High-Usage,71,82,4.24,6.0,72,25.2,486.00,240 Volt Integrated HPWH
+Noritz,NRCR111DV (GQ-C3260WXQ-FF US),"Natural Gas, Propane",2020-01-01T00:00:00.000,High-Usage,,,0.96,,,,,
+Noritz,NRCR111DV(GQ-C3261WXQ-FF-1 US),"Natural Gas, Propane",2025-12-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,98.00,
+Noritz,NRCR111DV (GQ-C3261WXQ-FF US),"Natural Gas, Propane",2025-05-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,98.00,
+Noritz,NRCR92DV (GQ-C2660WXQ-FF US),"Natural Gas, Propane",2020-01-01T00:00:00.000,High-Usage,,,0.95,,,,,
+Noritz,NRCR92DV (GQ-C2661WXQ-FF-1 US),"Natural Gas, Propane",2025-12-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,99.00,
+Noritz,NRCR92DV (GQ-C2661WXQ-FF US),"Natural Gas, Propane",2025-05-01T00:00:00.000,High-Usage,1,,0.98,,26.1,18.1,99.00,
+NOVAIR,TCL-50GL-R134A,Electric,2025-05-01T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+NOVAIR,TCL-65GL-R134A,Electric,2025-05-01T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+NOVAIR,TCL-80GL-R134A,Electric,2025-05-01T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Gridless,AYHW50G,Electric,2024-12-18T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Gridless,AYHW80G,Electric,2024-12-18T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Perfect aire,1PAWH50G,Electric,2025-10-24T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Radiant,SFK 55,Natural Gas,2025-04-23T00:00:00.000,High-Usage,,,0.95,,,,98.00,
+Radiant,SFK 56,Natural Gas,2025-04-23T00:00:00.000,High-Usage,,,0.95,,,,98.00,
+Rheem,RS120-64BP-TG,Natural Gas,2011-11-12T00:00:00.000,High-Usage,,,,,,,,
+Rheem,RS80-40BP,,2011-11-12T00:00:00.000,Low-Usage,,,,,,,,
+Rheem,RS80-40BP-TG,Natural Gas,2011-11-12T00:00:00.000,Low-Usage,,,,,,,,
+Rheem,RS80-48BP,,2011-11-12T00:00:00.000,High-Usage,,,,,,,,
+Rheem,RS80-48BP-TG,Natural Gas,2011-11-12T00:00:00.000,High-Usage,,,,,,,,
+Friedrich,12PROG 40-50P FD HE EC3,Propane,2022-11-07T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Friedrich,12PROG 40-50U FD HE EC3,Natural Gas,2022-11-07T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Friedrich,12PROG 50-100P FD HE EC3,Propane,2022-11-07T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Friedrich,12PROG 50-100U FD HE EC3,Natural Gas,2022-11-07T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Friedrich,12PROG 50-50P FD HE EC3,Propane,2022-11-07T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Friedrich,12PROG 50-50U FD HE EC3,Natural Gas,2022-11-07T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Friedrich,12PROG 50-76P FD HE EC3,Propane,2022-11-07T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Friedrich,12PROG 50-76U FD HE EC3,Natural Gas,2022-11-07T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Friedrich,12PROG 75-100P FD HE EC3,Propane,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Friedrich,12PROG 75-100U FD HE EC3,Natural Gas,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Friedrich,8PROG 40-50P FD HE EC1,Propane,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Friedrich,8PROG 40-50U FD HE EC1,Natural Gas,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Friedrich,8PROG 50-50P FD HE EC1,Propane,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Friedrich,8PROG 50-50U FD HE EC1,Natural Gas,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Friedrich,FDTGH-S10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Friedrich,FDTGH-S11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Friedrich,FDTGH-S84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Friedrich,FDTGH-SR10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Friedrich,FDTGH-SR11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Friedrich,FDTGH-SR84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Friedrich,PROH40 T0 FD120-M,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,45.5,16,387.00,120 Volt Integrated HPWH
+Friedrich,PROH40 T0 FD120-MSO,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,45.5,16,387.00,120 Volt Integrated HPWH
+Friedrich,PROH40 T2 FD310BM,Electric,2021-01-31T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,430.00,240 Volt Integrated HPWH
+Friedrich,PROH40 T2 FD310UM,Electric,2021-01-31T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,430.00,240 Volt Integrated HPWH
+Friedrich,PROH40 T2 FD350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,423.00,240 Volt Integrated HPWH
+Friedrich,PROH40 T2 FD350UM,Electric,2025-02-01T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,423.00,240 Volt Integrated HPWH
+Friedrich,PROH40 T2 FD400-15,Electric,2024-06-24T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Friedrich,PROH40 T2 FD400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Friedrich,PROH40 T2 FD400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Friedrich,PROH40 T2 FD400-Z30,Electric,2026-10-01T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Friedrich,PROH50 T0 FD120,Electric,2022-07-15T00:00:00.000,Medium-Usage,46,51,3.00,1.3,45.3,18,350.00,120 Volt Integrated HPWH
+Friedrich,PROH50 T0 FD120-M,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,45.3,18,367.00,120 Volt Integrated HPWH
+Friedrich,PROH50 T0 FD120-MSO,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,45.3,18,367.00,120 Volt Integrated HPWH
+Friedrich,PROH50 T2 FD310BM,Electric,2020-11-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Friedrich,PROH50 T2 FD310UM,Electric,2020-11-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Friedrich,PROH50 T2 FD350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Friedrich,PROH50 T2 FD350UM,Electric,2025-02-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Friedrich,PROH50 T2 FD400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Friedrich,PROH50 T2 FD400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Friedrich,PROH50 T2 FD400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Friedrich,PROH50 T2 FD400-Z30,Electric,2026-10-01T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Friedrich,PROH65 T0 FD120-M,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,47.8,20,398.00,120 Volt Integrated HPWH
+Friedrich,PROH65 T0 FD120-MSO,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,47.8,20,398.00,120 Volt Integrated HPWH
+Friedrich,PROH65 T2 FD310BM,Electric,2021-01-31T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Friedrich,PROH65 T2 FD310UM,Electric,2021-01-31T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Friedrich,PROH65 T2 FD350BM,Electric,2025-02-01T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Friedrich,PROH65 T2 FD350UM,Electric,2025-02-01T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Friedrich,PROH65 T2 FD400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Friedrich,PROH65 T2 FD400-30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Friedrich,PROH65 T2 FD400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Friedrich,PROH65 T2 FD400-Z30,Electric,2026-10-01T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Friedrich,PROH80 T0 FD120-M,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,57.8,20,393.00,120 Volt Integrated HPWH
+Friedrich,PROH80 T0 FD120-MSO,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,57.8,20,393.00,120 Volt Integrated HPWH
+Friedrich,PROH80 T2 FD310BM,Electric,2021-01-31T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Friedrich,PROH80 T2 FD310UM,Electric,2021-01-31T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Friedrich,PROH80 T2 FD350BM,Electric,2025-02-01T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Friedrich,PROH80 T2 FD350UM,Electric,2025-02-01T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Friedrich,PROH80 T2 FD400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Friedrich,PROH80 T2 FD400-30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Friedrich,PROH80 T2 FD400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Friedrich,PROH80 T2 FD400-Z30,Electric,2026-10-01T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,CECOHS160IN,Natural Gas,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,CECOHS160IP,Propane,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,CECOHS180IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CECOHS180IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CECOHS200IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CECOHS200IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CECOHSR160IN,Natural Gas,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,CECOHSR160IP,Propane,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,CECOHSR180IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CECOHSR180IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CECOHSR200IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CECOHSR200IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CPRO H65 T2 RH310BM,Electric,2020-04-30T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Rheem,CPROPH40 T2 RH350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,430.00,240 Volt Integrated HPWH
+Rheem,CPROPH40 T2 RH400-15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Rheem,CPROPH40 T2 RH400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,CPROPH40 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,CPROPH50 T2 RH350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Rheem,CPROPH50 T2 RH375-SO,Electric,2022-12-05T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,CPROPH50 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Rheem,CPROPH50 T2 RH400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,CPROPH50 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,CPROPH65 T2 RH350BM,Electric,2025-02-01T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Rheem,CPROPH65 T2 RH375-15,Electric,2020-04-30T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Rheem,CPROPH65 T2 RH375-SO,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,CPROPH65 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Rheem,CPROPH65 T2 RH400-30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,CPROPH65 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,CPROPH80 T2 RH350BM,Electric,2025-02-01T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Rheem,CPROPH80 T2 RH375-15,Electric,2020-04-30T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Rheem,CPROPH80 T2 RH375-SO,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,CPROPH80 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Rheem,CPROPH80 T2 RH400-30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,CPROPH80 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,CRTGH-S10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CRTGH-S11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CRTGH-S84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,CRTGH-SR10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CRTGH-SR11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,CRTGH-SR84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,CXE40T10H45U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,CXE40T10HS45U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,CXE40T10HS45UO,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,CXE50T10H22U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Rheem,CXE50T10H45U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,CXE50T10HS45U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,CXE65T10H22U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Rheem,CXE65T10H45U1,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,CXE65T10HS45U1,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,CXE80T10H22U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Rheem,CXE80T10H45U1,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,CXE80T10HS45U1,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,CXE80T10HS45UO,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,ECE G40-50U CN HE*,Natural Gas,2022-11-14T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,ECE G50-100U CN HE EC3,Natural Gas,2022-11-14T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Rheem,ECE G50-50U CN HE*,Natural Gas,2022-11-14T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,ECE G50-76U CN HE,Natural Gas,2024-06-01T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Rheem,ECE G50-76U CN HE EC3,Natural Gas,2022-11-14T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Rheem,ECE H40 T2 RH310BM,Electric,2020-04-30T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,430.00,240 Volt Integrated HPWH
+Rheem,ECE H50 T2 RH310BM,Electric,2020-04-30T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Rheem,ECE H80 T2 RH310BM,Electric,2020-04-30T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Rheem,ECEPH40 T2 RH350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,430.00,240 Volt Integrated HPWH
+Rheem,ECEPH40 T2 RH400-15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Rheem,ECEPH40 T2 RH400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,ECEPH40 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,ECEPH50 T2 RH350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Rheem,ECEPH50 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Rheem,ECEPH50 T2 RH400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,ECEPH50 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,ECEPH65 T2 RH350BM,Electric,2025-02-01T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Rheem,ECEPH65 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Rheem,ECEPH65 T2 RH400-30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,ECEPH65 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,ECEPH80 T2 RH350BM,Electric,2025-02-01T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Rheem,ECEPH80 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Rheem,ECEPH80 T2 RH400-30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,ECEPH80 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,ECERTGH-S10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECERTGH-S11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECERTGH-S84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,ECERTGH-SR10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECERTGH-SR11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECERTGH-SR84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,ECOHS160IN,Natural Gas,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,ECOHS160IP,Propane,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,ECOHS180IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECOHS180IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECOHS200IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECOHS200IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECOHSR160IN,Natural Gas,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,ECOHSR160IP,Propane,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,ECOHSR180IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECOHSR180IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECOHSR200IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,ECOHSR200IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,PRO+G40-50P RH HE EC1,Propane,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,PRO+G40-50U RH HE EC1,Natural Gas,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,PRO+G50-50P RH HE EC1,Propane,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,PRO+G50-50U RH HE EC1,Natural Gas,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,PRO H40 T2 RH310BM,Electric,2020-04-30T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,430.00,240 Volt Integrated HPWH
+Rheem,PRO H40 T2 RH310UM,Electric,2021-01-31T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,430.00,240 Volt Integrated HPWH
+Rheem,PRO H50 T2 RH310BM,Electric,2020-04-30T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Rheem,PRO H50 T2 RH310UM,Electric,2020-11-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Rheem,PRO H65 T2 RH310BM,Electric,2020-04-30T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Rheem,PRO H65 T2 RH310UM,Electric,2021-01-31T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Rheem,PRO H80 T2 RH310BM,Electric,2020-04-30T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Rheem,PRO H80 T2 RH310UM,Electric,2021-01-31T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Rheem,PROP G40-50* CN HE**,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,PROP G40-50* RH HE EC3,"Natural Gas, Propane",2022-11-07T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,PROP G50-100* CN HE EC3,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Rheem,PROP G50-100* RH HE EC3,"Natural Gas, Propane",2022-11-07T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Rheem,PROP G50-50* CN HE**,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,PROP G50-50* RH HE EC3,"Natural Gas, Propane",2022-11-07T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,PROP G50-76* CN HE EC3,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Rheem,PROP G50-76P CN HE,Propane,2024-06-01T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Rheem,PROP G50-76* RH HE EC3,"Natural Gas, Propane",2022-11-07T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Rheem,PROP G50-76U CN HE,Natural Gas,2024-06-01T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Rheem,PROPG75-100P RH HE EC3,Propane,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Rheem,PROPG75-100U RH HE EC3,Natural Gas,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Rheem,PROPH40 T0 RH120-M,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,62.3,20.3,387.00,120 Volt Integrated HPWH
+Rheem,PROPH40 T0 RH120-MSO,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,62.3,20.3,387.00,120 Volt Integrated HPWH
+Rheem,PROPH40 T2 RH375-15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Rheem,PROPH40 T2 RH375-30,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,PROPH40 T2 RH375-SO,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,PROPH40 T2 RH400-15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Rheem,PROPH40 T2 RH400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,PROPH40 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,PROPH40 T2 RH400-Z30,Electric,2026-10-01T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,PROPH50 T0 RH120,Electric,2022-07-15T00:00:00.000,Medium-Usage,46,51,3.00,1.3,65,22.3,350.00,120 Volt Integrated HPWH
+Rheem,PROPH50 T0 RH120-M,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,61.8,22.3,367.00,120 Volt Integrated HPWH
+Rheem,PROPH50 T0 RH120-MSO,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,61.8,22.3,367.00,120 Volt Integrated HPWH
+Rheem,PROPH50 T2 RH375-15,Electric,2020-04-30T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Rheem,PROPH50 T2 RH375-30,Electric,2022-12-05T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,PROPH50 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Rheem,PROPH50 T2 RH400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,PROPH50 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,PROPH50 T2 RH400-Z30,Electric,2026-10-01T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,PROPH65 T0 RH120-M,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,64.2,24.3,398.00,120 Volt Integrated HPWH
+Rheem,PROPH65 T0 RH120-MSO,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,64.2,24.3,398.00,120 Volt Integrated HPWH
+Rheem,PROPH65 T2 RH375-15,Electric,2020-04-30T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Rheem,PROPH65 T2 RH375-30,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,PROPH65 T2 RH375-SO,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,PROPH65 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Rheem,PROPH65 T2 RH400-30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,PROPH65 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,PROPH65 T2 RH400-Z30,Electric,2026-10-01T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,PROPH80 T0 RH120-M,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,74.2,24.3,393.00,120 Volt Integrated HPWH
+Rheem,PROPH80 T0 RH120-MSO,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,74.2,24.3,393.00,120 Volt Integrated HPWH
+Rheem,PROPH80 T2 RH375-15,Electric,2020-04-30T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Rheem,PROPH80 T2 RH375-30,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,PROPH80 T2 RH400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Rheem,PROPH80 T2 RH400-30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,PROPH80 T2 RH400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,PROPH80 T2 RH400-Z30,Electric,2026-10-01T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,PROUH40 T2 RH350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,423.00,240 Volt Integrated HPWH
+Rheem,PROUH40 T2 RH350UM,Electric,2025-02-01T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,423.00,240 Volt Integrated HPWH
+Rheem,PROUH50 T2 RH350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Rheem,PROUH50 T2 RH350UM,Electric,2025-02-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Rheem,PROUH65 T2 RH350BM,Electric,2025-02-01T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Rheem,PROUH65 T2 RH350UM,Electric,2025-02-01T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Rheem,PROUH80 T2 RH350BM,Electric,2025-02-01T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Rheem,PROUH80 T2 RH350UM,Electric,2025-02-01T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Rheem,RECTGH-S10IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RECTGH-S10IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RECTGH-S11IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RECTGH-S11IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RECTGH-S84IN,Natural Gas,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,RECTGH-S84IP,Propane,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,RECTGH-SR10IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RECTGH-SR10IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RECTGH-SR11IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RECTGH-SR11IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RECTGH-SR84IN,Natural Gas,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,RECTGH-SR84IP,Propane,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,RTGH-CS11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RTGH-CSR11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RTGH-S10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RTGH-S11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RTGH-S84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,RTGH-SR10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RTGH-SR11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Rheem,RTGH-SR84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rheem,XE40T10H22U0,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Rheem,XE40T10H22U1,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Rheem,XE40T10H45U0,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,XE40T10H45U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,XE40T10HM00U0,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,62.3,20.3,387.00,120 Volt Integrated HPWH
+Rheem,XE40T10HMS00U0,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,62.3,20.3,387.00,120 Volt Integrated HPWH
+Rheem,XE40T10HS45U0,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,XE40T10HS45U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,XE40T10HZ45U1,Electric,2026-10-01T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Rheem,XE50T10H15U0,Electric,2022-07-15T00:00:00.000,Medium-Usage,46,51,3.00,1.3,65,22.3,350.00,120 Volt Integrated HPWH
+Rheem,XE50T10H22U0,Electric,2020-04-30T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Rheem,XE50T10H22U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Rheem,XE50T10H45U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,XE50T10HD00U0,Electric,2022-07-15T00:00:00.000,Medium-Usage,46,51,3.00,1.3,65,22.3,350.00,120 Volt Integrated HPWH
+Rheem,XE50T10HM00U0,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,61.8,22.3,367.00,120 Volt Integrated HPWH
+Rheem,XE50T10HMS00U0,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,61.8,22.3,367.00,120 Volt Integrated HPWH
+Rheem,XE50T10HS45U0,Electric,2022-12-05T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,XE50T10HS45U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,XE50T10HZ45U1,Electric,2026-10-01T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Rheem,XE65T10H22U0,Electric,2020-04-30T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Rheem,XE65T10H45U0,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,XE65T10H45U1,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,XE65T10HM00U0,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,64.2,24.3,398.00,120 Volt Integrated HPWH
+Rheem,XE65T10HMS00U0,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,64.2,24.3,398.00,120 Volt Integrated HPWH
+Rheem,XE65T10HS45U0,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,XE65T10HS45U1,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,XE65T10HZ45U1,Electric,2026-10-01T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Rheem,XE80T10H22U0,Electric,2020-04-30T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Rheem,XE80T10H22U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Rheem,XE80T10H45U1,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,XE80T10HM00U0,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,74.2,24.3,393.00,120 Volt Integrated HPWH
+Rheem,XE80T10HMS00U0,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,74.2,24.3,393.00,120 Volt Integrated HPWH
+Rheem,XE80T10HS45U0,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,XE80T10HS45U1,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,XE80T10HZ45U1,Electric,2026-10-01T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Rheem,XG40S12UHN50*,Natural Gas,2022-11-14T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,XG40T09UHN50U0,Natural Gas,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,XG50T09UHN50U0,Natural Gas,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,XG50T12UHN100*0,Natural Gas,2022-11-14T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Rheem,XG50T12UHN50*,Natural Gas,2022-11-14T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,XG50T12UHN76*0,Natural Gas,2022-11-14T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Rheem,XG75T12UHN100U0,Natural Gas,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Rheem,XP40S12UHC50*,Propane,2022-11-14T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,XP40T09UHC50U0,Propane,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Rheem,XP50T09UHN50U0,Propane,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,XP50T12UHC100U0,Propane,2022-11-14T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Rheem,XP50T12UHC50*,Propane,2022-11-14T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Rheem,XP50T12UHC76U0,Propane,2022-11-14T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Rheem,XP75T12UHC100U0,Propane,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Richmond,10CE40-HP5U15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Richmond,10CE40-HP5U30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Richmond,10CE40-HP5US30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Richmond,10CE50-HP5S30,Electric,2023-03-31T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Richmond,10CE50-HP5U15,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Richmond,10CE50-HP5U30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Richmond,10CE50-HP5US30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Richmond,10CE65-HP5S30,Electric,2023-03-31T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Richmond,10CE65-HP5U15,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Richmond,10CE65-HP5U30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Richmond,10CE65-HP5US30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Richmond,10CE80-HP5S30,Electric,2023-03-31T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Richmond,10CE80-HP5U15,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Richmond,10CE80-HP5U30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Richmond,10CE80-HP5US30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Richmond,10E40-HP120M,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,62.3,20.3,387.00,120 Volt Integrated HPWH
+Richmond,10E40-HP120MS,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,62.3,20.3,387.00,120 Volt Integrated HPWH
+Richmond,10E40-HP530,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Richmond,10E40-HP5S30,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Richmond,10E40-HP5U15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Richmond,10E40-HP5U30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Richmond,10E40-HP5US30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Richmond,10E40-HP5UZ30,Electric,2026-10-01T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Richmond,10E50-HP120,Electric,2022-07-15T00:00:00.000,Medium-Usage,46,51,3.00,1.3,65,22.3,350.00,120 Volt Integrated HPWH
+Richmond,10E50-HP120M,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,61.8,22.3,367.00,120 Volt Integrated HPWH
+Richmond,10E50-HP120MS,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,61.8,22.3,367.00,120 Volt Integrated HPWH
+Richmond,10E50-HP515,Electric,2020-04-30T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Richmond,10E50-HP530,Electric,2022-12-05T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Richmond,10E50-HP5U15,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Richmond,10E50-HP5U30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Richmond,10E50-HP5US30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Richmond,10E50-HP5UZ30,Electric,2026-10-01T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Richmond,10E65-HP120M,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,64.2,24.3,398.00,120 Volt Integrated HPWH
+Richmond,10E65-HP120MS,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,64.2,24.3,398.00,120 Volt Integrated HPWH
+Richmond,10E65-HP515,Electric,2020-04-30T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Richmond,10E65-HP530,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Richmond,10E65-HP5S30,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Richmond,10E65-HP5U15,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Richmond,10E65-HP5U30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Richmond,10E65-HP5US30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Richmond,10E65-HP5UZ30,Electric,2026-10-01T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Richmond,10E80-HP120M,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,74.2,24.3,393.00,120 Volt Integrated HPWH
+Richmond,10E80-HP120MS,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,74.2,24.3,393.00,120 Volt Integrated HPWH
+Richmond,10E80-HP515,Electric,2020-04-30T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Richmond,10E80-HP530,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Richmond,10E80-HP5U15,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Richmond,10E80-HP5U30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Richmond,10E80-HP5US30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Richmond,10E80-HP5UZ30,Electric,2026-10-01T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Richmond,12GUH40-50F*,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Richmond,12GUH50-100F*,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Richmond,12GUH50-50F*,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Richmond,12GUH50-76F*,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Richmond,12GUH75-100FN,Natural Gas,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Richmond,12GUH75-100FP,Propane,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Richmond,6CG50-76P CR HE,Propane,2024-06-01T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Richmond,6CG50-76U CR HE,Natural Gas,2024-06-01T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Richmond,9GUH40-50FN,Natural Gas,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Richmond,9GUH40-50FP,Propane,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Richmond,9GUH50-50FN,Natural Gas,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Richmond,9GUH50-50FP,Propane,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Richmond,CRMTGHS10I,"Natural Gas, Propane",2024-09-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,CRMTGHS11I,"Natural Gas, Propane",2024-09-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,CRMTGHS84I,"Natural Gas, Propane",2024-09-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Richmond,CRMTGHSR10I,"Natural Gas, Propane",2024-09-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,CRMTGHSR11I,"Natural Gas, Propane",2024-09-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,CRMTGHSR84I,"Natural Gas, Propane",2024-09-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Richmond,RMTGHS10IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,RMTGHS10IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,RMTGHS11IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,RMTGHS11IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,RMTGHS84IN,Natural Gas,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Richmond,RMTGHS84IP,Propane,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Richmond,RMTGHSR10IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,RMTGHSR10IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,RMTGHSR11IN,Natural Gas,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,RMTGHSR11IP,Propane,2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Richmond,RMTGHSR84IN,Natural Gas,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Richmond,RMTGHSR84IP,Propane,2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Richmond,XE65T10H22U1,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Ruud,CPROPH40 T2 CD375-30,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,CPROPH40 T2 CD375-SO,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,CPROPH50 T2 CD375-30,Electric,2022-12-05T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,CPROPH50 T2 CD375-SO,Electric,2022-12-05T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,CPROPH65 T2 CD375-30,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,74.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,CPROPH65 T2 CD375-SO,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,74.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,CPROPH80 T2 CD375-30,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,CPROPH80 T2 CD375-SO,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,CRUTGH-S11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Ruud,CRUTGH-SR11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Ruud,PRO+G40-50P RU HE EC1,Propane,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Ruud,PRO+G40-50U RU HE EC1,Natural Gas,2023-10-23T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Ruud,PRO+G50-50P RU HE EC1,Propane,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Ruud,PRO+G50-50U RU HE EC1,Natural Gas,2023-10-23T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Ruud,PRO H40 T2 RU310BM,Electric,2020-04-30T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,423.00,240 Volt Integrated HPWH
+Ruud,PRO H40 T2 RU310UM,Electric,2021-01-31T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,430.00,240 Volt Integrated HPWH
+Ruud,PRO H50 T2 RU310BM,Electric,2020-04-30T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Ruud,PRO H50 T2 RU310UM,Electric,2020-11-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Ruud,PRO H65 T2 RU310BM,Electric,2020-04-30T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Ruud,PRO H65 T2 RU310UM,Electric,2021-01-31T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Ruud,PRO H80 T2 RU310BM,Electric,2020-04-30T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Ruud,PRO H80 T2 RU310UM,Electric,2021-01-31T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Ruud,PROU G40-50* RU HE EC3,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,40,88,0.90,,54.5,21.8,97.00,
+Ruud,PROU G50-100* RU HE EC3,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,167,0.89,,65.5,21.8,96.00,
+Ruud,PROU G50-50* RU HE EC3,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,95,0.88,,65.5,21.8,94.00,
+Ruud,PROU G50-76P CD HE,Propane,2024-06-01T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Ruud,PROU G50-76* RU HE EC3,"Natural Gas, Propane",2022-11-14T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Ruud,PROU G50-76U CD HE,Natural Gas,2024-06-01T00:00:00.000,High-Usage,50,136,0.89,,65.5,21.8,95.00,
+Ruud,PROUG75-100P RU HE EC3,Propane,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Ruud,PROUG75-100U RU HE EC3,Natural Gas,2023-12-05T00:00:00.000,High-Usage,75,199,0.88,,64.5,26.3,95.00,
+Ruud,PROUH40 T0 RU120-M,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,62.3,20.3,387.00,120 Volt Integrated HPWH
+Ruud,PROUH40 T0 RU120-MSO,Electric,2022-04-21T00:00:00.000,Low-Usage,36,45,2.80,1.0,62.3,20.3,387.00,120 Volt Integrated HPWH
+Ruud,PROUH40 T2 CD400-15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 CD400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 CD400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,423.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU350UM,Electric,2025-02-01T00:00:00.000,Medium-Usage,36,60,3.50,4.5,62.3,20.3,423.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU375-15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU375-30,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU375-SO,Electric,2022-12-05T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU400-15,Electric,2020-04-30T00:00:00.000,Low-Usage,36,46,3.45,2.3,62.3,20.3,432.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,PROUH40 T2 RU400-Z30,Electric,2026-10-01T00:00:00.000,Medium-Usage,36,60,3.83,4.5,62.3,20.3,434.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T0 RU120,Electric,2022-07-15T00:00:00.000,Medium-Usage,46,51,3.00,1.3,65,22.3,350.00,120 Volt Integrated HPWH
+Ruud,PROUH50 T0 RU120-M,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,61.8,22.3,367.00,120 Volt Integrated HPWH
+Ruud,PROUH50 T0 RU120-MSO,Electric,2022-04-21T00:00:00.000,Medium-Usage,46,55,3.00,1.0,61.8,22.3,367.00,120 Volt Integrated HPWH
+Ruud,PROUH50 T2 CD400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 CD400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 CD400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU350BM,Electric,2025-02-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU350UM,Electric,2025-02-01T00:00:00.000,Medium-Usage,45,67,3.50,4.5,61.8,22.3,400.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU375-15,Electric,2020-04-30T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU375-30,Electric,2022-12-05T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU375-SO,Electric,2022-12-05T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,52,3.75,2.3,61.8,22.3,423.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU400-30,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU400-SO,Electric,2024-06-24T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,PROUH50 T2 RU400-Z30,Electric,2026-10-01T00:00:00.000,Medium-Usage,45,67,3.88,4.5,61.8,22.3,430.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T0 RU120-M,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,64.2,24.3,398.00,120 Volt Integrated HPWH
+Ruud,PROUH65 T0 RU120-MSO,Electric,2022-04-21T00:00:00.000,Medium-Usage,59,63,3.12,1.0,64.2,24.3,398.00,120 Volt Integrated HPWH
+Ruud,PROUH65 T2 CD400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 CD400-30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 CD400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU350BM,Electric,2025-02-01T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU350UM,Electric,2025-02-01T00:00:00.000,High-Usage,59,75,3.50,4.5,64.2,24.3,409.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU375-15,Electric,2020-04-30T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU375-30,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU375-SO,Electric,2022-12-05T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,59,54,3.55,2.3,64.2,24.3,407.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU400-30,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,PROUH65 T2 RU400-Z30,Electric,2026-10-01T00:00:00.000,High-Usage,59,75,4.05,4.5,64.2,24.3,457.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T0 RU120-M,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,74.2,24.3,393.00,120 Volt Integrated HPWH
+Ruud,PROUH80 T0 RU120-MSO,Electric,2024-03-01T00:00:00.000,High-Usage,72,84,3.46,1.0,74.2,24.3,393.00,120 Volt Integrated HPWH
+Ruud,PROUH80 T2 CD400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 CD400-30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 CD400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU350BM,Electric,2025-02-01T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU350UM,Electric,2025-02-01T00:00:00.000,High-Usage,72,87,3.50,4.5,74.2,24.3,398.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU375-15,Electric,2020-04-30T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU375-30,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU375-SO,Electric,2022-12-05T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU400-15,Electric,2024-06-24T00:00:00.000,Medium-Usage,72,67,3.70,2.3,74.2,24.3,445.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU400-30,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU400-SO,Electric,2024-06-24T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,PROUH80 T2 RU400-Z30,Electric,2026-10-01T00:00:00.000,High-Usage,72,87,4.07,4.5,74.2,24.3,447.00,240 Volt Integrated HPWH
+Ruud,RUTGH-CS11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Ruud,RUTGH-CSR11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Ruud,RUTGH-S10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Ruud,RUTGH-S11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Ruud,RUTGH-S84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Ruud,RUTGH-SR10I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Ruud,RUTGH-SR11I,"Natural Gas, Propane",2022-08-01T00:00:00.000,High-Usage,0,,0.96,,0,0,98.00,
+Ruud,RUTGH-SR84I,"Natural Gas, Propane",2023-01-01T00:00:00.000,High-Usage,0,,0.96,,0,0,97.00,
+Rinnai,(CX160I) REU-NB2530FFC-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,High-Usage,0,,0.97,,25.8,11.4,98.00,
+Rinnai,(CX199I) REU-NB3237FFC-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,High-Usage,0,,0.98,,25.8,11.4,99.00,
+Rinnai,(CXP160I) REU-NBP2530FFC-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,High-Usage,0,,0.97,,25.8,11.4,98.00,
+Rinnai,(CXP199I) REU-NBP3237FFC-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,High-Usage,0,,0.98,,25.8,11.4,99.00,
+Rinnai,REHP50,Electric,2024-08-20T00:00:00.000,Medium-Usage,46,73,3.75,4.9,66.4,21.7,465.00,240 Volt Integrated HPWH
+Rinnai,REHP50BM,Electric,2024-04-01T00:00:00.000,Medium-Usage,46,73,3.75,4.9,66.4,21.7,465.00,240 Volt Integrated HPWH
+Rinnai,REHP50C,Electric,2024-08-20T00:00:00.000,Medium-Usage,46,73,3.75,4.9,66.4,21.7,465.00,240 Volt Integrated HPWH
+Rinnai,REHP50CW,Electric,2026-05-30T00:00:00.000,Medium-Usage,46,71,3.75,5.5,46.6,18.3,420.00,240 Volt Integrated HPWH
+Rinnai,REHP50W,Electric,2026-05-30T00:00:00.000,Medium-Usage,46,71,3.75,5.5,46.6,18.3,420.00,240 Volt Integrated HPWH
+Rinnai,REHP65,Electric,2024-09-13T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Rinnai,REHP65BM,Electric,2024-09-13T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Rinnai,REHP65C,Electric,2024-09-13T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Rinnai,REHP65CW*,Electric,2026-06-30T00:00:00.000,High-Usage,61,80,4.00,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Rinnai,REHP65W*,Electric,2026-06-30T00:00:00.000,High-Usage,61,80,4.00,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Rinnai,REHP80,Electric,2024-08-20T00:00:00.000,High-Usage,75,91,4.00,4.9,74.2,25.7,454.00,240 Volt Integrated HPWH
+Rinnai,REHP80BM,Electric,2024-04-01T00:00:00.000,High-Usage,75,91,4.00,4.9,74.2,25.7,454.00,240 Volt Integrated HPWH
+Rinnai,REHP80C,Electric,2024-08-20T00:00:00.000,High-Usage,75,91,4.00,4.9,74.2,25.7,454.00,240 Volt Integrated HPWH
+Rinnai,REHP80CW,Electric,2026-06-30T00:00:00.000,High-Usage,75,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Rinnai,REHP80W,Electric,2026-06-30T00:00:00.000,High-Usage,75,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+Rinnai,(RX130I) REU-NB2024FF-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,Medium-Usage,0,,0.97,,25.8,11.4,98.00,
+Rinnai,(RX160I) REU-NB2530FF-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,High-Usage,0,,0.97,,25.8,11.4,98.00,
+Rinnai,(RX180I) REU-NB2934FF-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,High-Usage,0,,0.98,,25.8,11.4,98.00,
+Rinnai,(RX199I) REU-NB3237FF-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,High-Usage,0,,0.98,,25.8,11.4,99.00,
+Rinnai,(RXP160I) REU-NBP2530FF-US,"Natural Gas, Propane",2024-03-01T00:00:00.000,High-Usage,0,,0.97,,25.8,11.4,98.00,
+Rinnai,(RXP199I) REU-NBP3237FF-US,"Natural Gas, Propane",2024-01-18T00:00:00.000,High-Usage,0,,0.98,,25.8,11.4,99.00,
+Kings Peak,KNG199ICW,Natural Gas,2024-05-30T00:00:00.000,High-Usage,,,0.96,,,,0.99,
+SAMMLER,A168,Natural Gas,2020-01-15T00:00:00.000,Very-Small-Usage,,,,,,,,
+SAMMLER,A169,Natural Gas,2020-01-15T00:00:00.000,Low-Usage,,,,,,,,
+SAMMLER,A208,Natural Gas,2020-01-15T00:00:00.000,Very-Small-Usage,,,,,,,,
+SAMMLER,A228,Natural Gas,2020-01-15T00:00:00.000,Low-Usage,,,,,,,,
+SAMMLER,A230,Natural Gas,2020-01-15T00:00:00.000,Medium-Usage,,,,,,,,
+SAMMLER,A308,Natural Gas,2020-01-15T00:00:00.000,Medium-Usage,,,,,,,,
+SAMMLER,US200-25,Natural Gas,2022-02-03T00:00:00.000,Low-Usage,,,,,,,,
+SAMMLER,US200-42,Natural Gas,2022-02-03T00:00:00.000,Medium-Usage,,,,,,,,
+Senville,SENWH-HP50,Electric,2025-05-01T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Senville,SENWH-HP50US,Electric,2025-11-01T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Senville,SENWH-HP65,Electric,2025-05-01T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Senville,SENWH-HP65US,Electric,2025-11-01T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Smart Solar,SSG2-ES 120,Electric,2024-01-08T00:00:00.000,High-Usage,120,83,2.85,0.6,64,28,287.00,Split System HPWH
+Smart Solar,SSG2-ES 65,Electric,2024-01-08T00:00:00.000,Low-Usage,65,46,2.52,0.6,59,22,260.00,Split System HPWH
+Smart Solar,SSG2-ES 80,Electric,2024-01-08T00:00:00.000,Medium-Usage,80,55,2.71,0.6,64,24,277.00,Split System HPWH
+Solahart,181BTC,,2023-01-19T00:00:00.000,Very-Small-Usage,,,,,,,,
+Solahart,181BTC Free Heat,,2023-01-19T00:00:00.000,Very-Small-Usage,,,,,,,,
+Solahart,ASE 302J,,2013-04-03T00:00:00.000,Medium-Usage,,,,,,,,
+Solahart,ASE 302J Free Heat,,2013-04-03T00:00:00.000,Medium-Usage,,,,,,,,
+Solahart,ASTG 181J,Natural Gas,2023-09-06T00:00:00.000,Very-Small-Usage,,,,,,,,
+Solahart,ASTG 181J Free Heat,Natural Gas,2023-09-06T00:00:00.000,Very-Small-Usage,,,,,,,,
+Solahart,ASTG 302J,Natural Gas,2023-09-06T00:00:00.000,Medium-Usage,,,,,,,,
+Solahart,ASTG 302J Free Heat,Natural Gas,2023-09-06T00:00:00.000,Medium-Usage,,,,,,,,
+stream33,S33-HPWH50,Electric,2024-09-14T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+stream33,S33-HPWH80,Electric,2024-09-14T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+SunEarth,C2-20T-30-TLG,Natural Gas,2022-01-12T00:00:00.000,Very-Small-Usage,,,,,,,,
+SunEarth,C2-26T-40-TLG,Natural Gas,2022-01-12T00:00:00.000,Low-Usage,,,,,,,,
+SunEarth,C2-40T-50-TLG,Natural Gas,2022-01-12T00:00:00.000,Medium-Usage,,,,,,,,
+Custom Comfort,CCOHPWH50A,Electric,2025-01-01T00:00:00.000,Medium-Usage,47,69,3.75,5.5,47.9,18.3,430.00,240 Volt Integrated HPWH
+Custom Comfort,CCOHPWH65A,Electric,2025-01-01T00:00:00.000,High-Usage,60,80,3.90,5.5,45.5,21.8,450.00,240 Volt Integrated HPWH
+Custom Comfort,CCOHPWH80A,Electric,2025-01-01T00:00:00.000,High-Usage,74,91,4.00,5.5,41.7,21.8,450.00,240 Volt Integrated HPWH
+"JUNSKY, CAMPLUX, GASLAND, ThermoMate",RP*199iB,Natural Gas,2026-11-03T00:00:00.000,High-Usage,,,0.98,,,,1.00,
+"JUNSKY, CAMPLUX, GASLAND, ThermoMate",RP*199iP,Propane,2026-11-03T00:00:00.000,High-Usage,,,0.98,,,,1.00,
+"JUNSKY, CAMPLUX, GASLAND, ThermoMate",RT*199iB,Natural Gas,2026-11-03T00:00:00.000,High-Usage,,,0.98,,,,1.00,
+"JUNSKY, CAMPLUX, GASLAND, ThermoMate",RT*199iP,Propane,2026-11-03T00:00:00.000,High-Usage,,,0.98,,,,1.00,
+Tychon,FPS/HP 300,,2024-07-01T00:00:00.000,Medium-Usage,,,,,,,,
+Universal Solar Products,A80-18,,2011-06-01T00:00:00.000,Very-Small-Usage,,,,,,,,
+Universal Solar Products,B80-18,,2011-06-01T00:00:00.000,Low-Usage,,,,,,,,
+Universal Solar Products,C120-18-EB,,2011-06-01T00:00:00.000,Medium-Usage,,,,,,,,
+Universal Solar Products,C80-18,,2011-06-01T00:00:00.000,Medium-Usage,,,,,,,,
+Universal Solar Products,D120-18,,2011-06-01T00:00:00.000,High-Usage,,,,,,,,
+Hubbell,ME120HPT,Electric,2023-09-01T00:00:00.000,High-Usage,109,105,3.38,4.5,84.5,30,355.00,240 Volt Integrated HPWH
+Hubbell,ME50HPT,Electric,2023-09-01T00:00:00.000,Medium-Usage,47,58,3.46,4.5,58.3,28,373.00,240 Volt Integrated HPWH
+Hubbell,ME65HPT,Electric,2023-09-01T00:00:00.000,Medium-Usage,57,70,3.34,4.5,63.8,28,368.00,240 Volt Integrated HPWH
+Hubbell,ME80HPT,Electric,2023-09-01T00:00:00.000,High-Usage,74,86,3.48,4.5,74,28,365.00,240 Volt Integrated HPWH
+Noritz,NHP120,Electric,2024-07-01T00:00:00.000,High-Usage,109,105,3.38,4.5,84.5,30,355.00,240 Volt Integrated HPWH
+Noritz,NHP50,Electric,2024-07-01T00:00:00.000,Medium-Usage,47,58,3.46,4.5,58.3,28,373.00,240 Volt Integrated HPWH
+Noritz,NHP50,Electric,2024-07-01T00:00:00.000,Medium-Usage,47,58,3.46,4.5,58.3,28,373.00,240 Volt Integrated HPWH
+Noritz,NHP65,Electric,2024-07-01T00:00:00.000,Medium-Usage,57,70,3.34,4.5,63.8,28,368.00,240 Volt Integrated HPWH
+Noritz,NHP65,Electric,2024-07-01T00:00:00.000,Medium-Usage,57,70,3.34,4.5,63.8,28,368.00,240 Volt Integrated HPWH
+Noritz,NHP80,Electric,2024-07-01T00:00:00.000,High-Usage,74,86,3.48,4.5,74,28,365.00,240 Volt Integrated HPWH
+Noritz,NHP80,Electric,2024-07-01T00:00:00.000,High-Usage,74,86,3.48,4.5,74,28,365.00,240 Volt Integrated HPWH
+Reclaim Energy,MP120F-RC,Electric,2026-06-01T00:00:00.000,High-Usage,119,121,3.75,1.4,73,30,412.00,Split System HPWH
+Reclaim Energy,MP80F-RC,Electric,2026-06-01T00:00:00.000,High-Usage,80,98,3.80,1.4,53,30,435.00,Split System HPWH
+VAUGHN THERMAL,ME120HPT,Electric,2023-09-01T00:00:00.000,High-Usage,109,105,3.38,4.5,84.5,30,355.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,ME120HPT-CN,Electric,2024-05-01T00:00:00.000,High-Usage,109,105,3.38,4.5,84.5,30,355.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,ME50HPT,Electric,2023-09-01T00:00:00.000,Medium-Usage,47,58,3.46,4.5,58.3,28,373.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,ME50HPT-CN,Electric,2024-05-01T00:00:00.000,Medium-Usage,47,58,3.46,4.5,58.3,28,373.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,ME65HPT,Electric,2023-09-01T00:00:00.000,Medium-Usage,57,70,3.34,4.5,63.8,28,368.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,ME65HPT-CN,Electric,2024-05-01T00:00:00.000,Medium-Usage,57,70,3.34,4.5,63.8,28,368.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,ME80HPT,Electric,2023-09-01T00:00:00.000,High-Usage,74,86,3.48,4.5,74,28,365.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,ME80HPT-CN,Electric,2024-05-01T00:00:00.000,High-Usage,74,86,3.48,4.5,74,28,365.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,MP120FHPT,Electric,2025-06-01T00:00:00.000,High-Usage,119,115,3.50,4.5,86,30,361.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,MP120F-RC,Electric,2026-06-01T00:00:00.000,High-Usage,119,121,3.75,1.4,73,30,412.00,Split System HPWH
+VAUGHN THERMAL,MP55FHPT,Electric,2025-06-01T00:00:00.000,Medium-Usage,55,62,3.30,4.5,54.5,30,364.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,MP80FHPT,Electric,2025-06-01T00:00:00.000,High-Usage,80,86,3.50,4.5,66.5,30,376.00,240 Volt Integrated HPWH
+VAUGHN THERMAL,MP80F-RC,Electric,2026-06-01T00:00:00.000,High-Usage,80,98,3.80,1.4,53,30,435.00,Split System HPWH
+Vesta,VRP-150,"Natural Gas, Propane",2016-12-28T00:00:00.000,High-Usage,,,0.95,,,,,
+Vesta,VRP-PLUS-150,"Natural Gas, Propane",2023-10-16T00:00:00.000,High-Usage,1,,0.95,,27.6,18.1,99.00,
+Vesta,VRS PLUS-199,"Natural Gas, Propane",2023-10-16T00:00:00.000,High-Usage,1,,0.96,,27.6,18.1,99.00,
+Vesta,VTP-150,"Natural Gas, Propane",2023-10-16T00:00:00.000,High-Usage,1,,0.96,,27.6,18.1,99.00,
+Vesta,VTP-199,"Natural Gas, Propane",2023-10-16T00:00:00.000,High-Usage,1,,0.96,,27.6,18.1,98.00,
+Vesta,VTS-150,"Natural Gas, Propane",2023-10-16T00:00:00.000,High-Usage,1,,0.96,,27.6,18.1,99.00,
+Vesta,VTS-199,"Natural Gas, Propane",2023-10-16T00:00:00.000,High-Usage,1,,0.96,,27.6,18.1,99.00,
+Vesta,VX 9,"Natural Gas, Propane",2025-10-01T00:00:00.000,High-Usage,1,,0.96,,0,0,96.00,
+Vesta,VXP 9,"Natural Gas, Propane",2025-10-01T00:00:00.000,High-Usage,1,,0.96,,0,0,96.00,

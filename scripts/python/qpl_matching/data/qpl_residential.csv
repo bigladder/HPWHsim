@@ -1,0 +1,636 @@
+brand,model,volume,rest
+A. O. Smith,HP1050H45DV ***,50,3 2.9 Integrated 3/14/17 6.0
+A. O. Smith,HP1050H45DVCTA-130,50,3 2.9 Integrated SC 1/18/21 7.0
+A. O. Smith,HP1080H45DV ***,80,3 2.9 Integrated 3/14/17 6.0
+A. O. Smith,HP1080H45DVCTA-130,80,3 2.9 Integrated SC 1/18/21 7.0
+A. O. Smith,HPA10-40H45DV 2**,40,4 3.1 Integrated 3/8/24 8.0
+A. O. Smith,HPA10-50H45DV 2**,50,4 3.3 Integrated 3/8/24 8.0
+A. O. Smith,HPA10-66H45DV 2**,66,4 3.3 Integrated 3/8/24 8.0
+A. O. Smith,HPA10-80H45DV 2**,80,4 3.2 Integrated 3/8/24 8.0
+A. O. Smith,HPACO-45 1** & AXST-50LBTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45 1** & AXST-50S 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45 1** & AXST-50STTP 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45 1** & AXST-50T 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45 1** & AXST-50TTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45 1** & AXST-66 1**,66,3 2.9 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45 1** & AXST-66TTP 1**,66,3 2.9 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45 1** & AXST-80 1**,80,3 3.1 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45 1** & AXST-80TTP 1**,80,3 3.1 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-50LBTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-50SC 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-50SCTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-50TC 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-50TCTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-66C 1**,66,3 2.9 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-66CTTP 1**,66,3 2.9 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-80C 1**,80,3 3.1 Split System 2/10/26 8.1
+A. O. Smith,HPACO-45C 1** & AXST-80CTTP 1**,80,3 3.1 Split System 2/10/26 8.1
+A. O. Smith,HPS10-50H45DV 2**,50,4 3.4 Integrated 6/16/22 8.0
+A. O. Smith,HPS10-66H45DV 2**,66,4 3.2 Integrated 9/6/23 8.0
+A. O. Smith,HPS10-80H45DV 2**,80,4 3.4 Integrated 6/16/22 8.0
+A. O. Smith,HPSN10-50H45DV 2**,50,4 3.4 Integrated 4/28/25 8.0
+A. O. Smith,HPSN10-66H45DV 2**,66,4 3.2 Integrated 4/28/25 8.0
+A. O. Smith,HPSN10-80H45DV 2**,80,4 3.4 Integrated 4/28/25 8.0
+A. O. Smith,HPTA-40 2**,40,4 3.1 Integrated 3/8/24 8.0
+A. O. Smith,HPTA-50 2**,50,4 3.3 Integrated 3/8/24 8.0
+A. O. Smith,HPTA-66 2**,66,4 3.3 Integrated 3/8/24 8.0
+A. O. Smith,HPTA-80 2**,80,4 3.2 Integrated 3/8/24 8.0
+A. O. Smith,HPTS-50 2**,50,4 3.4 Integrated 6/16/22 8.0
+A. O. Smith,HPTS-66 2**,66,4 3.2 Integrated 9/6/23 8.0
+A. O. Smith,HPTS-80 2**,80,4 3.4 Integrated 6/16/22 8.0
+A. O. Smith,HPTU-50CTA 130,50,3 2.9 Integrated 1/18/21 7.0
+A. O. Smith,HPTU-50DR 130,50,3 2.9 Integrated SC 10/14/20 7.0
+A. O. Smith,HPTU-50N ***,50,3 2.9 Integrated 6/24/16 6.0
+A. O. Smith,HPTU-66CTA 130,66,3 3.1 Integrated 1/18/21 7.0
+A. O. Smith,HPTU-66DR 130,66,3 3.1 Integrated SC 10/14/20 7.0
+A. O. Smith,HPTU-66N ***,66,3 3.1 Integrated 6/24/16 6.0
+A. O. Smith,HPTU-80CTA 130,80,3 2.9 Integrated 1/18/21 7.0
+A. O. Smith,HPTU-80DR 130,80,3 2.9 Integrated SC 10/14/20 7.0
+A. O. Smith,HPTU-80N ***,80,3 2.9 Integrated 6/24/16 6.0
+A. O. Smith,HPTV-50 2**,50,3 2.6 Integrated 8/23/23 8.0
+A. O. Smith,HPTV-66 2**,66,3 2.7 Integrated 7/14/23 8.0
+A. O. Smith,HPTV-80 2**,80,3 2.6 Integrated 7/14/23 8.0
+A. O. Smith,HPV10-50H01DV 2**,50,3 2.6 Integrated 8/23/23 8.0
+A. O. Smith,HPV10-66H01DV 2**,66,3 2.7 Integrated 7/14/23 8.0
+A. O. Smith,HPV10-80H01DV 2**,80,3 2.6 Integrated 7/14/23 8.0
+Alsetria,HPWH-50G,50,4 3.1 Integrated 3/11/25 8.0
+Alsetria,HPWH-65G,65,4 3.5 Integrated 3/11/25 8.0
+Alsetria,HPWH-80G,80,4 3.3 Integrated 3/11/25 8.0
+American,HPA10240H045DV 2**,40,4 3.1 Integrated 3/8/24 8.0
+American,HPA10250H045DV 2**,50,4 3.3 Integrated 3/8/24 8.0
+American,HPA10266H045DV 2**,66,4 3.3 Integrated 3/8/24 8.0
+American,HPA10280H045DV 2**,80,4 3.2 Integrated 3/8/24 8.0
+American,HPHE10250H045DVCTA-130,50,3 2.9 Integrated 1/18/21 7.0
+American,HPHE10250H045DVDR 130,50,3 2.9 Integrated SC 10/14/20 7.0
+American,HPHE10250H045DVN ***,50,3 2.9 Integrated 6/24/16 6.0
+American,HPHE10266H045DVCTA-130,66,3 3.1 Integrated 1/18/21 7.0
+American,HPHE10266H045DVDR 130,66,3 3.1 Integrated SC 10/14/20 7.0
+American,HPHE10266H045DVN ***,66,3 3.1 Integrated 6/24/16 6.0
+American,HPHE10280H045DVCTA-130,80,3 2.9 Integrated 1/18/21 7.0
+American,HPHE10280H045DVDR 130,80,3 2.9 Integrated SC 10/14/20 7.0
+American,HPHE10280H045DVN ***,80,3 2.9 Integrated 6/24/16 6.0
+American,HPS10250H045DV 2**,50,4 3.4 Integrated 6/16/22 8.0
+American,HPS10266H045DV 2**,66,4 3.2 Integrated 9/6/23 8.0
+American,HPS10280H045DV 2**,80,4 3.4 Integrated 6/16/22 8.0
+American,HPV10250H009DV 2**,50,3 2.6 Integrated 8/23/23 8.0
+American,HPV10266H009DV 2**,66,3 2.7 Integrated 7/14/23 8.0
+American,HPV10280H009DV 2**,80,3 2.6 Integrated 7/14/23 8.0
+American,MHPCO-45 1** & MXST-50LBTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+American,MHPCO-45 1** & MXST-50S 1**,50,3 2.7 Split System 2/10/26 8.1
+American,MHPCO-45 1** & MXST-50STTP 1**,50,3 2.7 Split System 2/10/26 8.1
+American,MHPCO-45 1** & MXST-50T 1**,50,3 2.7 Split System 2/10/26 8.1
+American,MHPCO-45 1** & MXST-50TTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+American,MHPCO-45 1** & MXST-66 1**,66,3 2.9 Split System 2/10/26 8.1
+American,MHPCO-45 1** & MXST-66TTP 1**,66,3 2.9 Split System 2/10/26 8.1
+American,MHPCO-45 1** & MXST-80 1**,80,3 3.1 Split System 2/10/26 8.1
+American,MHPCO-45 1** & MXST-80TTP 1**,80,3 3.1 Split System 2/10/26 8.1
+American Standard,ASHPWH-40,40,4 3.2 Integrated 9/8/23 8.0
+American Standard,ASHPWH-40-B,40,3 2.9 Integrated SC 4/8/24 8.0
+American Standard,ASHPWH-40-JA13,40,4 3.2 Integrated SC 9/8/23 8.0
+American Standard,ASHPWH-40-T,40,4 3.1 Integrated 3/4/26 8.1
+American Standard,ASHPWH-50,50,4 3.2 Integrated 1/1/23 8.0
+American Standard,ASHPWH-50-B,50,3 2.9 Integrated SC 4/8/24 8.0
+American Standard,ASHPWH-50-JA13,50,4 3.2 Integrated 1/1/23 8.0
+American Standard,ASHPWH-50-T,50,4 3.3 Integrated 7/4/25 8.1
+American Standard,ASHPWH-65,65,4 3.0 Integrated 9/8/23 8.0
+American Standard,ASHPWH-65-B,65,3 2.9 Integrated 4/8/24 8.0
+American Standard,ASHPWH-65-JA13,65,4 3.0 Integrated 9/8/23 8.0
+American Standard,ASHPWH-65-T,65,4 3.0 Integrated 7/4/25 8.1
+American Standard,ASHPWH-80,80,4 3.1 Integrated 1/1/23 8.0
+American Standard,ASHPWH-80-B,80,3 2.9 Integrated 4/8/24 8.0
+American Standard,ASHPWH-80-JA13,80,4 3.1 Integrated 1/1/23 8.0
+American Standard,ASHPWH-80-T,80,4 3.2 Integrated 7/4/25 8.1
+Aqua ThermAire,CHT2021-36A,54,2 2.7 Split System 11/9/22 8.0
+Aqua ThermAire,CHT2021-36C,54,2 2.7 Split System 11/9/22 8.0
+Aqua ThermAire,CHT2021-48A,54,2 2.7 Split System 11/9/22 8.0
+Aqua ThermAire,CHT2021-48C,54,2 2.7 Split System 11/9/22 8.0
+Ariston,ARIHPWH-40,40,4 3.2 Integrated 4/10/25 8.0
+Ariston,ARIHPWH-40-B,40,3 2.9 Integrated SC 4/10/25 8.0
+Ariston,ARIHPWH-40-T,40,4 3.1 Integrated 3/4/26 8.1
+Ariston,ARIHPWH-50,50,4 3.2 Integrated 4/10/25 8.0
+Ariston,ARIHPWH-50-B,50,3 2.9 Integrated SC 4/10/25 8.0
+Ariston,ARIHPWH-50-T,50,4 3.3 Integrated 7/4/25 8.1
+Ariston,ARIHPWH-65,65,4 3.0 Integrated 4/10/25 8.0
+Ariston,ARIHPWH-65-B,65,3 2.9 Integrated SC 4/10/25 8.0
+Ariston,ARIHPWH-65-T,65,4 3.0 Integrated 7/4/25 8.1
+Ariston,ARIHPWH-80,80,4 3.1 Integrated 4/10/25 8.0
+Ariston,ARIHPWH-80-B,80,3 2.9 Integrated SC 4/10/25 8.0
+Ariston,ARIHPWH-80-T,80,4 3.2 Integrated 7/4/25 8.1
+Bosch,TR7000T-50CA,50,4 3.3 Integrated SC 6/25/24 8.0
+Bosch,TR7000T-50US,50,4 3.3 Integrated SC 6/25/24 8.0
+Bosch,TR7000T-65CA,65,4 3.5 Integrated 11/15/24 8.0
+Bosch,TR7000T-65US,65,4 3.5 Integrated 11/15/24 8.0
+Bosch,TR7000T-80CA,80,4 3.6 Integrated SC 6/25/24 8.0
+Bosch,TR7000T-80US,80,4 3.6 Integrated SC 6/25/24 8.0
+Bradford White,RE2H50S10-1NCTT-CON,50,4 3.0 Integrated SC 1/13/23 8.0
+Bradford White,RE2H65T10-1NCTT-CON,65,4 3.2 Integrated SC 1/13/23 8.0
+Bradford White,RE2H80T10-1NCTT-CON,80,4 3.2 Integrated SC 1/13/23 8.0
+Bradford White,RE2HP5010-1NCTT,50,4 3.4 Integrated 7/7/25 8.1
+Bradford White,RE2HP6510-1NCTT,65,4 3.6 Integrated 7/7/25 8.1
+Bradford White,RE2HP8010-1NCTT,80,4 3.4 Integrated 7/7/25 8.1
+Custom Comfort,CCOHPWH50A,50,4 3.1 Integrated 12/8/25 8.0
+Custom Comfort,CCOHPWH65A,65,4 3.5 Integrated 12/8/25 8.0
+Custom Comfort,CCOHPWH80A,80,4 3.3 Integrated 12/8/25 8.0
+ECO-AIR,HPWH-50G,50,4 3.1 Integrated 3/11/25 8.0
+ECO-AIR,HPWH-65G,65,4 3.5 Integrated 3/11/25 8.0
+ECO-AIR,HPWH-80G,80,4 3.3 Integrated 3/11/25 8.0
+Eco-Logical,ECO-50HPM1A,50,4 3.1 Integrated 1/7/25 8.0
+Eco-Logical,ECO-65HPM1A,65,4 3.5 Integrated 2/7/25 8.0
+Eco-Logical,ECO-80HPM1A,80,4 3.3 Integrated 1/7/25 8.0
+Eco-Logical,OMNI-50HP1,50,3 2.9 Split System 7/25/25 8.1
+Eco-Logical,OMNI-50HP2,50,4 3.7 Split System 7/25/25 8.1
+Eco-Logical,OMNI-80HP2,80,4 3.7 Split System 7/25/25 8.1
+Friedrich,PRO H40 T2 FD310UM,40,4 3.1 Integrated 10/31/24 8.1
+Friedrich,PRO H50 T2 FD310UM,50,4 3.1 Integrated 10/31/24 8.1
+Friedrich,PRO H65 T2 FD310UM,65,4 3.3 Integrated 10/31/24 8.1
+Friedrich,PRO H80 T2 FD310UM,80,4 3.2 Integrated 10/31/24 8.1
+Friedrich,PROH40 T2 FD350BM,40,2 3.1 Integrated 5/7/25 8.1
+Friedrich,PROH40 T2 FD350UM,40,4 3.1 Integrated 5/7/25 8.1
+Friedrich,PROH40 T2 FD400-30,40,4 3.1 Integrated 7/12/24 8.0
+Friedrich,PROH40 T2 FD400-SO,40,4 3.1 Integrated 7/12/24 8.0
+Friedrich,PROH50 T2 FD350UM,50,4 3.1 Integrated 5/7/25 8.1
+Friedrich,PROH50 T2 FD400-15,50,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROH50 T2 FD400-30,50,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROH50 T2 FD400-SO,50,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROH65 T2 FD350UM,65,4 3.3 Integrated 5/7/25 8.1
+Friedrich,PROH65 T2 FD400-15,65,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROH65 T2 FD400-30,65,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROH65 T2 FD400-SO,65,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROH80 T2 FD350UM,80,4 3.2 Integrated 5/7/25 8.1
+Friedrich,PROH80 T2 FD400-15,80,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROH80 T2 FD400-30,80,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROH80 T2 FD400-SO,80,4 3.2 Integrated 7/12/24 8.0
+Friedrich,PROPH40 T2 FD400-15,40,4 3.1 Integrated 7/12/24 8.0
+GE,PF40S10FPY01,40,3 2.6 Integrated 7/1/25 8.1
+GE,PF50S10FPY01,50,3 2.7 Integrated 7/1/25 8.1
+GE,PF65S10FPY01,65,3 2.9 Integrated 8/4/25 8.1
+GE,PF80S10FPY01,80,3 3.0 Integrated 8/4/25 8.1
+GE,PH40S10BPY01,40,4 3.7 Integrated 7/1/25 8.1
+GE,PH50S10BNY01,50,4 3.8 Integrated 7/1/25 8.1
+GE,PH50S10BPY01,50,4 3.6 Integrated 7/1/25 8.1
+GE,PH65S10BNY01,65,4 3.6 Integrated 8/4/25 8.1
+GE,PH65S10BPY01,65,4 3.6 Integrated 8/4/25 8.1
+GE,PH80S10BNY01,80,4 3.8 Integrated 8/4/25 8.1
+GE,PH80S10BPY01,80,4 3.7 Integrated 8/4/25 8.1
+GE,PJ40S10FPY01,40,3 2.6 Integrated 7/1/25 8.1
+GE,PJ50S10FPY01,50,3 2.7 Integrated 7/1/25 8.1
+GE,PJ65S10FPY01,65,3 2.9 Integrated 8/4/25 8.1
+GE,PJ80S10FPY01,80,3 3.0 Integrated 8/4/25 8.1
+GE,PK50S10FNY01,50,4 3.6 Integrated 7/1/25 8.1
+GE,PK65S10FNY01,65,4 3.5 Integrated 8/4/25 8.1
+GE,PK80S10FNY01,80,4 3.8 Integrated 8/4/25 8.1
+Gridless,AYHW50G,50,4 3.1 Integrated 3/11/25 8.0
+Gridless,AYHW80G,80,4 3.3 Integrated 3/11/25 8.0
+Harvest Thermal,PD2A-10-119,119,3 2.9 Split System 12/22/21 7.0
+Harvest Thermal,PD2A-10-43,43,3 2.9 Split System 12/22/21 7.0
+Harvest Thermal,PD2A-10-83,83,3 2.9 Split System 12/22/21 7.0
+Harvest Thermal,PD2A-SB-10-119,119,3 2.9 Split System SC 10/6/23 8.0
+Harvest Thermal,PD2A-SB-10-43,43,3 2.9 Split System SC 10/6/23 8.0
+Harvest Thermal,PD2A-SB-10-83,83,3 2.9 Split System SC 10/6/23 8.0
+Harvest Thermal,PD2B-10-119,119,3 2.9 Split System 11/16/23 8.0
+Harvest Thermal,PD2B-10-43,43,3 2.9 Split System 11/16/23 8.0
+Harvest Thermal,PD2B-10-83,83,3 2.9 Split System 11/16/23 8.0
+Harvest Thermal,PD2B-i-119,119,3 2.9 Split System 5/9/24 8.0
+Harvest Thermal,PD2B-i-43,43,3 2.9 Split System 5/9/24 8.0
+Harvest Thermal,PD2B-i-83,83,3 2.9 Split System 5/9/24 8.0
+Lennox,WHHP040T45MD240S****,40,4 3.1 Integrated 3/4/26 8.1
+Lennox,WHHP050T45MD240S****,50,4 3.3 Integrated 3/4/26 8.1
+Lennox,WHHP065T45MD240S****,65,4 3.0 Integrated 3/4/26 8.1
+Lennox,WHHP080T45MD240S****,80,4 3.2 Integrated 3/4/26 8.1
+LG,APHWC501D,58,4 3.3 Integrated 5/21/24 8.0
+LG,APHWC501L,58,4 3.3 Integrated 5/21/24 8.0
+LG,APHWC502D,58,4 3.5 Integrated 4/22/26 8.1
+LG,APHWC502L,58,4 3.5 Integrated 4/22/26 8.1
+LG,APHWC801D,80,4 3.3 Integrated 5/21/24 8.0
+LG,APHWC801L,80,4 3.3 Integrated 5/21/24 8.0
+LG,APHWC802D,80,4 3.5 Integrated 4/22/26 8.1
+LG,APHWC802L,80,4 3.5 Integrated 4/22/26 8.1
+Lochinvar,HPA052KD ***,50,3 2.9 Integrated 6/24/16 6.0
+Lochinvar,HPA068KD ***,66,3 3.1 Integrated 6/24/16 6.0
+Lochinvar,HPA082KD ***,80,3 2.9 Integrated 6/24/16 6.0
+Lochinvar,HPPA040KD 2**,40,4 3.1 Integrated 3/8/24 8.0
+Lochinvar,HPPA050KD 2**,50,4 3.3 Integrated 3/8/24 8.0
+Lochinvar,HPPA065KD 2**,66,4 3.3 Integrated 3/8/24 8.0
+Lochinvar,HPPA080KD 2**,80,4 3.2 Integrated 3/8/24 8.0
+Lochinvar,HPSA050KD 2**,50,4 3.4 Integrated 6/16/22 8.0
+Lochinvar,HPSA065KD 2**,66,4 3.2 Integrated 9/6/23 8.0
+Lochinvar,HPSA080KD 2**,80,4 3.4 Integrated 6/16/22 8.0
+Lochinvar,HPV050KD 2**,50,3 2.6 Integrated 8/23/23 8.0
+Lochinvar,HPV065KD 2**,66,3 2.7 Integrated 7/14/23 8.0
+Lochinvar,HPV080KD 2**,80,3 2.6 Integrated 7/14/23 8.0
+Lochinvar,LHPCO-45 1** & LXST-50LBTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+Lochinvar,LHPCO-45 1** & LXST-50S 1**,50,3 2.7 Split System 2/10/26 8.1
+Lochinvar,LHPCO-45 1** & LXST-50STTP 1**,50,3 2.7 Split System 2/10/26 8.1
+Lochinvar,LHPCO-45 1** & LXST-50T 1**,50,3 2.7 Split System 2/10/26 8.1
+Lochinvar,LHPCO-45 1** & LXST-50TTTP 1**,50,3 2.7 Split System 2/10/26 8.1
+Lochinvar,LHPCO-45 1** & LXST-66 1**,66,3 2.9 Split System 2/10/26 8.1
+Lochinvar,LHPCO-45 1** & LXST-66TTP 1**,66,3 2.9 Split System 2/10/26 8.1
+Lochinvar,LHPCO-45 1** & LXST-80 1**,80,3 3.1 Split System 2/10/26 8.1
+Lochinvar,LHPCO-45 1** & LXST-80TTP 1**,80,3 3.1 Split System 2/10/26 8.1
+Midea,CAN3-RSJ-15/190RDVN3-L4,50,4 3.1 Integrated 7/16/26 8.1
+Midea,CAN3-RSJ-15/250RDVN3-L3,65,4 3.5 Integrated 11/15/24 8.0
+Midea,CAN3-RSJ-15/250RDVN3-L4,65,4 3.4 Integrated 8/5/26 8.1
+Midea,CAN3-RSJ-15/300RDVN3-L4,80,4 3.4 Integrated 8/5/26 8.1
+Midea,MAHW-50VN3A,50,4 3.1 Integrated 6/17/24 8.0
+Midea,MAHW-50VN3B,50,4 3.1 Integrated 8/5/26 8.1
+Midea,MAHW-65VN3A,65,4 3.5 Integrated 11/15/24 8.0
+Midea,MAHW-65VN3B,65,4 3.4 Integrated 8/5/26 8.1
+Midea,MAHW-80VN3A,80,4 3.3 Integrated 6/17/24 8.0
+Midea,MAHW-80VN3B,80,4 3.4 Integrated 8/5/26 8.1
+Midea,MAWH50D2AKH,50,4 3.1 Integrated 3/11/25 8.0
+Midea,MAWH80D2AKH,80,4 3.3 Integrated 3/11/25 8.0
+Midea,MCHW-50VN3A,50,4 3.1 Integrated 3/11/25 8.0
+Midea,MCHW-50VN3B,50,4 3.1 Integrated 8/5/26 8.1
+Midea,MCHW-65VN3A,65,4 3.5 Integrated 11/15/24 8.0
+Midea,MCHW-65VN3B,65,4 3.4 Integrated 8/5/26 8.1
+Midea,MCHW-80VN3A,80,4 3.3 Integrated 3/11/25 8.0
+Midea,MCHW-80VN3B,80,4 3.4 Integrated 8/5/26 8.1
+Midea,US3-RSJ-15/190RDVN3-L3,50,4 3.1 Integrated 6/17/24 8.0
+Midea,US3-RSJ-15/190RDVN3-L4,50,4 3.1 Integrated 7/16/26 8.1
+Midea,US3-RSJ-15/250RDVN3-L3,65,4 3.5 Integrated 3/11/25 8.0
+Midea,US3-RSJ-15/250RDVN3-L4,65,4 3.4 Integrated 8/5/26 8.1
+Midea,US3-RSJ-15/300RDVN3-L3,80,4 3.3 Integrated 6/17/24 8.0
+Navien,NWP500S050AUMB,50,4 3.2 Integrated 8/7/25 8.1
+Navien,NWP500S065AUMB,65,4 3.3 Integrated 8/7/25 8.1
+Navien,NWP500S080AUMB,80,4 3.3 Integrated 8/7/25 8.1
+Novair,TCL-50GL-R134A,50,4 3.1 Integrated 12/18/25 8.0
+Novair,TCL-65GL-R134A,65,4 3.5 Integrated 12/18/25 8.0
+Novair,TCL-80GL-R134A,80,4 3.3 Integrated 12/18/25 8.0
+Perfect Aire,1PAWH50G,50,4 3.1 Integrated 12/18/25 8.0
+Reliance,10-40-DHPTA 2**,40,4 3.1 Integrated 3/8/24 8.0
+Reliance,10-50-DHPHTCTA 130,50,3 2.9 Integrated SC 1/18/21 7.0
+Reliance,10-50-DHPHTNE ***,50,3 2.9 Integrated 6/24/16 6.0
+Reliance,10-50-DHPTA 2**,50,4 3.3 Integrated 3/8/24 8.0
+Reliance,10-50-DHPTS 2**,50,4 3.4 Integrated 6/16/22 8.0
+Reliance,10-50-DHPTV 2**,50,3 2.6 Integrated 8/23/23 8.0
+Reliance,10-66-DHPHTCTA 130,66,3 3.1 Integrated SC 1/18/21 7.0
+Reliance,10-66-DHPHTNE ***,66,3 3.1 Integrated 6/24/16 6.0
+Reliance,10-66-DHPTA 2**,66,4 3.3 Integrated 3/8/24 8.0
+Reliance,10-66-DHPTS 2**,66,4 3.6 Integrated 6/16/22 8.0
+Reliance,10-66-DHPTV 2**,66,3 2.7 Integrated 12/18/23 8.0
+Reliance,10-80-DHPHTCTA 130,80,3 2.9 Integrated SC 1/18/21 7.0
+Reliance,10-80-DHPHTNE ***,80,3 2.9 Integrated 6/24/16 6.0
+Reliance,10-80-DHPTA 2**,80,4 3.2 Integrated 3/8/24 8.0
+Reliance,10-80-DHPTS 2**,80,4 3.4 Integrated 6/16/22 8.0
+Reliance,10-80-DHPTV 2**,80,3 2.6 Integrated 7/14/23 8.0
+Reliance,RHPCO-45 1** & RXST-50LBG 1**,50,3 2.7 Split System 2/10/26 8.1
+Reliance,RHPCO-45 1** & RXST-50S 1**,50,3 2.7 Split System 2/10/26 8.1
+Reliance,RHPCO-45 1** & RXST-50SG 1**,50,3 2.7 Split System 2/10/26 8.1
+Reliance,RHPCO-45 1** & RXST-50T 1**,50,3 2.7 Split System 2/10/26 8.1
+Reliance,RHPCO-45 1** & RXST-50TG 1**,50,3 2.7 Split System 2/10/26 8.1
+Reliance,RHPCO-45 1** & RXST-66 1**,66,3 2.9 Split System 2/10/26 8.1
+Reliance,RHPCO-45 1** & RXST-66G 1**,66,3 2.9 Split System 2/10/26 8.1
+Reliance,RHPCO-45 1** & RXST-80 1**,80,3 3.1 Split System 2/10/26 8.1
+Reliance,RHPCO-45 1** & RXST-80G 1**,80,3 3.1 Split System 2/10/26 8.1
+Rheem,CPRO H40 T2 RH310BM,40,3 2.9 Integrated 10/23/20 7.0
+Rheem,CPRO H50 T2 RH310BM,50,3 2.9 Integrated 10/23/20 7.0
+Rheem,CPRO H65 T2 RH310BM,65,3 2.9 Integrated 10/23/20 7.0
+Rheem,CPRO H80 T2 RH310BM,80,3 2.9 Integrated 10/23/20 7.0
+Rheem,CPROPH40 T2 RH350BM,40,2 3.1 Integrated 5/7/25 8.1
+Rheem,CPROPH40 T2 RH375-15,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,CPROPH40 T2 RH375-30,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,CPROPH40 T2 RH375-SO,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,CPROPH40 T2 RH400-15,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,CPROPH40 T2 RH400-30,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,CPROPH40 T2 RH400-SO,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,CPROPH50 T2 RH375-15,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH50 T2 RH375-30,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH50 T2 RH375-SO,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH50 T2 RH400-15,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,CPROPH50 T2 RH400-30,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,CPROPH50 T2 RH400-SO,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,CPROPH65 T2 RH375-15,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH65 T2 RH375-30,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH65 T2 RH375-SO,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH65 T2 RH400-15,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,CPROPH65 T2 RH400-30,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,CPROPH65 T2 RH400-SO,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,CPROPH80 T2 RH375-15,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH80 T2 RH375-30,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH80 T2 RH375-SO,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,CPROPH80 T2 RH400-15,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,CPROPH80 T2 RH400-30,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,CPROPH80 T2 RH400-SO,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE40T10H22U1,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,CXE40T10H22UO,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,CXE40T10H45U1,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,CXE40T10H45UO,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,CXE40T10HS45U1,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,CXE40T10HS45UO,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,CXE50T10H22U1,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE50T10H22UO,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,CXE50T10H45U1,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE50T10H45UO,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,CXE50T10HS45U1,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE50T10HS45UO,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,CXE65T10H22U1,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE65T10H22UO,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,CXE65T10H45U1,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE65T10H45UO,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,CXE65T10HS45U1,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE65T10HS45UO,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,CXE80T10H22U1,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE80T10H22UO,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,CXE80T10H45U1,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE80T10H45UO,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,CXE80T10HS45U1,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,CXE80T10HS45UO,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECE H40 T2 RH310BM,40,3 2.9 Integrated 10/23/20 7.0
+Rheem,ECE H50 T2 RH310BM,50,3 2.9 Integrated 10/23/20 7.0
+Rheem,ECE H65 T2 RH310BM,65,3 2.9 Integrated 10/23/20 7.0
+Rheem,ECE H80 T2 RH310BM,80,3 2.9 Integrated 10/23/20 7.0
+Rheem,ECEPH40 T2 RH350BM,40,2 3.1 Integrated 5/7/25 8.1
+Rheem,ECEPH40 T2 RH375-15,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,ECEPH40 T2 RH375-30,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,ECEPH40 T2 RH375-SO,40,4 3.1 Integrated 10/23/20 7.0
+Rheem,ECEPH40 T2 RH400-15,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,ECEPH40 T2 RH400-30,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,ECEPH40 T2 RH400-SO,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,ECEPH50 T2 RH375-15,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH50 T2 RH375-30,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH50 T2 RH375-SO,50,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH50 T2 RH400-15,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,ECEPH50 T2 RH400-30,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,ECEPH50 T2 RH400-SO,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,ECEPH65 T2 RH375-15,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH65 T2 RH375-30,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH65 T2 RH375-SO,65,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH65 T2 RH400-15,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,ECEPH65 T2 RH400-30,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,ECEPH65 T2 RH400-SO,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,ECEPH80 T2 RH375-15,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH80 T2 RH375-30,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH80 T2 RH375-SO,80,4 3.2 Integrated 10/23/20 7.0
+Rheem,ECEPH80 T2 RH400-15,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,ECEPH80 T2 RH400-30,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,ECEPH80 T2 RH400-SO,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,PRO H40 T2 RH310BM,40,3 2.9 Integrated 5/17/23 8.0
+Rheem,PRO H40 T2 RH310UM,40,4 3.1 Integrated 10/31/24 8.1
+Rheem,PRO H50 T2 RH310BM,50,3 2.9 Integrated SC 5/17/23 8.0
+Rheem,PRO H50 T2 RH310UM,50,4 3.1 Integrated 10/31/24 8.1
+Rheem,PRO H65 T2 RH310BM,65,3 2.9 Integrated SC 5/17/23 8.0
+Rheem,PRO H65 T2 RH310UM,65,4 3.3 Integrated 10/31/24 8.1
+Rheem,PRO H80 T2 RH310BM,80,3 2.9 Integrated SC 5/17/23 8.0
+Rheem,PRO H80 T2 RH310UM,80,4 3.2 Integrated 10/31/24 8.1
+Rheem,PROPH40 T0 RH120-M,40,3 2.6 Integrated 7/18/22 8.0
+Rheem,PROPH40 T0 RH120-MSO,40,3 2.6 Integrated 7/18/22 8.0
+Rheem,PROPH40 T2 RH375-15,40,4 3.1 Integrated 5/17/23 8.0
+Rheem,PROPH40 T2 RH375-30,40,4 3.1 Integrated 5/17/23 8.0
+Rheem,PROPH40 T2 RH375-SO,40,4 3.1 Integrated 5/17/23 8.0
+Rheem,PROPH40 T2 RH400-15,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,PROPH40 T2 RH400-30,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,PROPH40 T2 RH400-SO,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,PROPH50 T0 RH120,50,3 2.7 Integrated 7/18/22 8.0
+Rheem,PROPH50 T0 RH120-M,50,3 2.9 Integrated 7/18/22 8.0
+Rheem,PROPH50 T0 RH120-MSO,50,3 2.9 Integrated 7/18/22 8.0
+Rheem,PROPH50 T2 RH375-15,50,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH50 T2 RH375-30,50,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH50 T2 RH375-SO,50,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH50 T2 RH400-15,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROPH50 T2 RH400-30,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROPH50 T2 RH400-SO,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROPH65 T0 RH120-M,65,3 2.9 Integrated 7/18/22 8.0
+Rheem,PROPH65 T0 RH120-MSO,65,3 2.9 Integrated 7/18/22 8.0
+Rheem,PROPH65 T2 RH375-15,65,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH65 T2 RH375-30,65,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH65 T2 RH375-SO,65,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH65 T2 RH400-15,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROPH65 T2 RH400-30,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROPH65 T2 RH400-SO,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROPH80 T0 RH120-M,80,3 3.0 Integrated 7/18/22 8.0
+Rheem,PROPH80 T0 RH120-MSO,80,3 3.0 Integrated 7/18/22 8.0
+Rheem,PROPH80 T2 RH375-15,80,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH80 T2 RH375-30,80,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH80 T2 RH375-SO,80,4 3.2 Integrated 5/17/23 8.0
+Rheem,PROPH80 T2 RH400-15,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROPH80 T2 RH400-30,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROPH80 T2 RH400-SO,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,PROUH40 T2 RH350BM,40,2 3.1 Integrated 5/7/25 8.1
+Rheem,PROUH40 T2 RH350UM,40,4 3.1 Integrated 5/7/25 8.1
+Rheem,PROUH50 T2 RH350UM,50,4 3.1 Integrated 5/7/25 8.1
+Rheem,PROUH65 T2 RH350UM,65,4 3.3 Integrated 5/7/25 8.1
+Rheem,PROUH80 T2 RH350UM,80,4 3.2 Integrated 5/7/25 8.1
+Rheem,XE40T10H22U0,40,4 3.1 Integrated 5/17/23 8.0
+Rheem,XE40T10H22U1,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,XE40T10H45U0,40,4 3.1 Integrated SC 5/17/23 8.0
+Rheem,XE40T10H45U1,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,XE40T10HM00U0,40,3 2.6 Integrated 7/18/22 8.0
+Rheem,XE40T10HMS00U0,40,3 2.6 Integrated 7/18/22 8.0
+Rheem,XE40T10HS45U0,40,4 3.1 Integrated 5/17/23 8.0
+Rheem,XE40T10HS45U1,40,4 3.1 Integrated 7/12/24 8.0
+Rheem,XE50T10H15U0,50,3 2.7 Integrated 7/18/22 8.0
+Rheem,XE50T10H22U0,50,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE50T10H22U1,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,XE50T10H45U0,50,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE50T10H45U1,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,XE50T10HD00U0,50,3 2.7 Integrated 5/29/25 8.0
+Rheem,XE50T10HM00U0,50,3 2.9 Integrated 7/18/22 8.0
+Rheem,XE50T10HMS00U0,50,3 2.9 Integrated 7/18/22 8.0
+Rheem,XE50T10HS45U0,50,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE50T10HS45U1,50,4 3.2 Integrated 7/12/24 8.0
+Rheem,XE65T10H22U0,65,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE65T10H22U1,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,XE65T10H45U0,65,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE65T10H45U1,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,XE65T10HM00U0,65,3 2.9 Integrated 7/18/22 8.0
+Rheem,XE65T10HMS00U0,65,3 2.9 Integrated 7/18/22 8.0
+Rheem,XE65T10HS45U0,65,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE65T10HS45U1,65,4 3.2 Integrated 7/12/24 8.0
+Rheem,XE80T10H22U0,80,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE80T10H22U1,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,XE80T10H45U0,80,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE80T10H45U1,80,4 3.2 Integrated 7/12/24 8.0
+Rheem,XE80T10HM00U0,80,3 3.0 Integrated 7/18/22 8.0
+Rheem,XE80T10HMS00U0,80,3 3.0 Integrated 7/18/22 8.0
+Rheem,XE80T10HS45U0,80,4 3.2 Integrated 5/17/23 8.0
+Rheem,XE80T10HS45U1,80,4 3.2 Integrated 7/12/24 8.0
+Richmond,10CE40-HP5U15,40,4 3.1 Integrated 2/27/26 8.0
+Richmond,10CE40-HP5U30,40,4 3.1 Integrated 2/27/26 8.0
+Richmond,10CE40-HP5US30,40,4 3.1 Integrated 2/27/26 8.0
+Richmond,10CE50-HP5U15,50,4 3.2 Integrated 2/27/26 8.0
+Richmond,10CE50-HP5U30,50,4 3.2 Integrated 2/27/26 8.0
+Richmond,10CE50-HP5US30,50,4 3.2 Integrated 2/27/26 8.0
+Richmond,10CE65-HP5U15,65,4 3.2 Integrated 2/27/26 8.0
+Richmond,10CE65-HP5U30,65,4 3.2 Integrated 2/27/26 8.0
+Richmond,10CE65-HP5US30,65,4 3.2 Integrated 2/27/26 8.0
+Richmond,10CE80-HP5U15,80,4 3.2 Integrated 2/27/26 8.0
+Richmond,10CE80-HP5U30,80,4 3.2 Integrated 2/27/26 8.0
+Richmond,10CE80-HP5US30,80,4 3.2 Integrated 2/27/26 8.0
+Richmond,10E40-HP120M,40,3 2.6 Integrated 7/18/22 8.0
+Richmond,10E40-HP120MS,40,3 2.6 Integrated 7/18/22 8.0
+Richmond,10E40-HP515,40,4 3.1 Integrated 5/17/23 8.0
+Richmond,10E40-HP530,40,4 3.1 Integrated 5/17/23 8.0
+Richmond,10E40-HP5S30,40,4 3.1 Integrated 5/17/23 8.0
+Richmond,10E40-HP5U15,40,4 3.1 Integrated 7/12/24 8.0
+Richmond,10E40-HP5U30,40,4 3.1 Integrated 7/12/24 8.0
+Richmond,10E40-HP5US30,40,4 3.1 Integrated 7/12/24 8.0
+Richmond,10E50-HP120,50,3 2.7 Integrated 7/18/22 8.0
+Richmond,10E50-HP120M,50,3 2.9 Integrated 7/18/22 8.0
+Richmond,10E50-HP120MS,50,3 2.9 Integrated 7/18/22 8.0
+Richmond,10E50-HP515,50,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E50-HP530,50,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E50-HP5S30,50,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E50-HP5U15,50,4 3.2 Integrated 7/12/24 8.0
+Richmond,10E50-HP5U30,50,4 3.2 Integrated 7/12/24 8.0
+Richmond,10E50-HP5US30,50,4 3.2 Integrated 7/12/24 8.0
+Richmond,10E65-HP120M,65,3 2.9 Integrated 7/18/22 8.0
+Richmond,10E65-HP120MS,65,3 2.9 Integrated 7/18/22 8.0
+Richmond,10E65-HP515,65,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E65-HP530,65,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E65-HP5S30,65,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E65-HP5U15,65,4 3.2 Integrated 7/12/24 8.0
+Richmond,10E65-HP5U30,65,4 3.2 Integrated 7/12/24 8.0
+Richmond,10E65-HP5US30,65,4 3.2 Integrated 7/12/24 8.0
+Richmond,10E80-HP120M,80,3 3.0 Integrated 7/18/22 8.0
+Richmond,10E80-HP120MS,80,3 3.0 Integrated 7/18/22 8.0
+Richmond,10E80-HP515,80,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E80-HP530,80,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E80-HP5S30,80,4 3.2 Integrated 5/17/23 8.0
+Richmond,10E80-HP5U15,80,4 3.2 Integrated 7/12/24 8.0
+Richmond,10E80-HP5U30,80,4 3.2 Integrated 7/12/24 8.0
+Richmond,10E80-HP5US30,80,4 3.2 Integrated 7/12/24 8.0
+Rinnai,REHP50,50,4 3.3 Integrated 11/15/24 8.1
+Rinnai,REHP50BM,50,4 3.3 Integrated 11/15/24 8.1
+Rinnai,REHP50C,50,4 3.3 Integrated 11/15/24 8.1
+Rinnai,REHP50CW,50,4 3.1 Integrated 7/16/26 8.1
+Rinnai,REHP50W,50,4 3.1 Integrated 7/16/26 8.1
+Rinnai,REHP65,65,4 3.5 Integrated 11/15/24 8.1
+Rinnai,REHP65BM,65,4 3.5 Integrated 11/15/24 8.1
+Rinnai,REHP65C,65,4 3.5 Integrated 11/15/24 8.1
+Rinnai,REHP65CW,65,4 3.5 Integrated 12/18/25 8.0
+Rinnai,REHP65CW*,65,4 3.4 Integrated 8/5/26 8.1
+Rinnai,REHP65W,65,4 3.5 Integrated 12/18/25 8.0
+Rinnai,REHP65W*,65,4 3.4 Integrated 8/5/26 8.1
+Rinnai,REHP80,80,4 3.6 Integrated 11/15/24 8.1
+Rinnai,REHP80BM,80,4 3.6 Integrated 11/15/24 8.1
+Rinnai,REHP80C,80,4 3.6 Integrated 11/15/24 8.1
+Rinnai,REHP80CW,80,4 3.4 Integrated 8/5/26 8.1
+Rinnai,REHP80W,80,4 3.4 Integrated 8/5/26 8.1
+Ruud,CPROPH40 T2 CD375-30,40,4 3.1 Integrated 1/12/26 8.0
+Ruud,CPROPH40 T2 CD375-SO,40,4 3.1 Integrated 1/12/26 8.0
+Ruud,CPROPH50 T2 CD375-30,50,4 3.2 Integrated 1/12/26 8.0
+Ruud,CPROPH50 T2 CD375-SO,50,4 3.2 Integrated 1/12/26 8.0
+Ruud,CPROPH65 T2 CD375-30,65,4 3.2 Integrated 1/12/26 8.0
+Ruud,CPROPH65 T2 CD375-SO,65,4 3.2 Integrated 1/12/26 8.0
+Ruud,CPROPH80 T2 CD375-30,80,4 3.2 Integrated 1/12/26 8.0
+Ruud,CPROPH80 T2 CD375-SO,80,4 3.2 Integrated 1/12/26 8.0
+Ruud,PRO H40 T2 RU310BM,40,3 2.9 Integrated SC 5/17/23 8.0
+Ruud,PRO H40 T2 RU310UM,40,4 3.1 Integrated 10/31/24 8.1
+Ruud,PRO H50 T2 RU310BM,50,3 2.9 Integrated SC 5/17/23 8.0
+Ruud,PRO H50 T2 RU310UM,50,4 3.1 Integrated 10/31/24 8.1
+Ruud,PRO H65 T2 RU310BM,65,3 2.9 Integrated SC 5/17/23 8.0
+Ruud,PRO H65 T2 RU310UM,65,4 3.3 Integrated 10/31/24 8.1
+Ruud,PRO H80 T2 RU310BM,80,3 2.9 Integrated SC 5/17/23 8.0
+Ruud,PRO H80 T2 RU310UM,80,4 3.2 Integrated 10/31/24 8.1
+Ruud,PROUH40 T0 RU120-M,40,3 2.6 Integrated 7/18/22 8.0
+Ruud,PROUH40 T0 RU120-MSO,40,3 2.6 Integrated 7/18/22 8.0
+Ruud,PROUH40 T2 CD400-15,40,4 3.1 Integrated 2/27/26 8.0
+Ruud,PROUH40 T2 CD400-30,40,4 3.1 Integrated 2/27/26 8.0
+Ruud,PROUH40 T2 CD400-SO,40,4 3.1 Integrated 2/27/26 8.0
+Ruud,PROUH40 T2 RU350BM,40,2 3.1 Integrated 5/7/25 8.1
+Ruud,PROUH40 T2 RU350UM,40,4 3.1 Integrated 5/7/25 8.1
+Ruud,PROUH40 T2 RU375-15,40,4 3.1 Integrated 5/17/23 8.0
+Ruud,PROUH40 T2 RU375-30,40,4 3.1 Integrated 5/17/23 8.0
+Ruud,PROUH40 T2 RU375-SO,40,4 3.1 Integrated 5/17/23 8.0
+Ruud,PROUH40 T2 RU400-15,40,4 3.1 Integrated 7/12/24 8.0
+Ruud,PROUH40 T2 RU400-30,40,4 3.1 Integrated 7/12/24 8.0
+Ruud,PROUH40 T2 RU400-SO,40,4 3.1 Integrated 7/12/24 8.0
+Ruud,PROUH50 T0 RU120,50,3 2.7 Integrated 7/18/22 8.0
+Ruud,PROUH50 T0 RU120-M,50,3 2.9 Integrated 7/18/22 8.0
+Ruud,PROUH50 T0 RU120-MSO,50,3 2.9 Integrated 7/18/22 8.0
+Ruud,PROUH50 T2 CD400-15,50,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH50 T2 CD400-30,50,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH50 T2 CD400-SO,50,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH50 T2 RU350UM,50,4 3.1 Integrated 5/7/25 8.1
+Ruud,PROUH50 T2 RU375-15,50,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH50 T2 RU375-30,50,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH50 T2 RU375-SO,50,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH50 T2 RU400-15,50,4 3.2 Integrated 7/12/24 8.0
+Ruud,PROUH50 T2 RU400-30,50,4 3.2 Integrated 7/12/24 8.0
+Ruud,PROUH50 T2 RU400-SO,50,4 3.2 Integrated 7/12/24 8.0
+Ruud,PROUH65 T0 RU120-M,65,3 2.9 Integrated 7/18/22 8.0
+Ruud,PROUH65 T0 RU120-MSO,65,3 2.9 Integrated 7/18/22 8.0
+Ruud,PROUH65 T2 CD400-15,65,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH65 T2 CD400-30,65,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH65 T2 CD400-SO,65,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH65 T2 RU350UM,65,4 3.3 Integrated 5/7/25 8.1
+Ruud,PROUH65 T2 RU375-15,65,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH65 T2 RU375-30,65,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH65 T2 RU375-SO,65,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH65 T2 RU400-15,65,4 3.2 Integrated 7/12/24 8.0
+Ruud,PROUH65 T2 RU400-30,65,4 3.2 Integrated 7/12/24 8.0
+Ruud,PROUH65 T2 RU400-SO,65,4 3.2 Integrated 7/12/24 8.0
+Ruud,PROUH80 T0 RU120-M,80,3 3.0 Integrated 7/18/22 8.0
+Ruud,PROUH80 T0 RU120-MSO,80,3 3.0 Integrated 7/18/22 8.0
+Ruud,PROUH80 T2 CD400-15,80,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH80 T2 CD400-30,80,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH80 T2 CD400-SO,80,4 3.2 Integrated 2/27/26 8.0
+Ruud,PROUH80 T2 RU350UM,80,4 3.2 Integrated 5/7/25 8.1
+Ruud,PROUH80 T2 RU375-15,80,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH80 T2 RU375-30,80,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH80 T2 RU375-SO,80,4 3.2 Integrated 5/17/23 8.0
+Ruud,PROUH80 T2 RU400-15,80,4 3.2 Integrated 7/12/24 8.0
+Ruud,PROUH80 T2 RU400-30,80,4 3.2 Integrated 7/12/24 8.0
+Ruud,PROUH80 T2 RU400-SO,80,4 3.2 Integrated 7/12/24 8.0
+Senville,SENWH-HP50,50,4 3.1 Integrated 12/18/25 8.0
+Senville,SENWH-HP50US,50,4 3.1 Integrated 12/18/25 8.0
+Senville,SENWH-HP65,65,4 3.5 Integrated 12/18/25 8.0
+Senville,SENWH-HP65US,65,4 3.5 Integrated 12/18/25 8.0
+State,HPAX-40-DHPT 2**,40,4 3.1 Integrated 3/8/24 8.0
+State,HPAX-50-DHPT 2**,50,4 3.3 Integrated 3/8/24 8.0
+State,HPAX-66-DHPT 2**,66,4 3.3 Integrated 3/8/24 8.0
+State,HPAX-80-DHPT 2**,80,4 3.2 Integrated 3/8/24 8.0
+State,HPSX-50 DHPT 2**,50,4 3.4 Integrated 6/16/22 8.0
+State,HPSX-66-DHPT 2**,66,4 3.2 Integrated 9/6/23 8.0
+State,HPSX-80-DHPT 2**,80,4 3.4 Integrated 6/16/22 8.0
+State,HPVX-50-DHPT 2**,50,3 2.6 Integrated 8/23/23 8.0
+State,HPVX-66-DHPT 2**,66,3 2.7 Integrated 7/14/23 8.0
+State,HPVX-80-DHPT 2**,80,3 2.6 Integrated 7/14/23 8.0
+State,HPX-50-DHPTCTA 130,50,3 2.9 Integrated 1/18/21 7.0
+State,HPX-50-DHPTNE ***,50,3 2.9 Integrated 6/24/16 6.0
+State,HPX-66-DHPTCTA 130,66,3 3.1 Integrated 1/18/21 7.0
+State,HPX-66-DHPTDR 130,66,3 3.1 Integrated SC 10/14/20 7.0
+State,HPX-66-DHPTNE ***,66,3 3.1 Integrated 6/24/16 6.0
+State,HPX-80-DHPTCTA 130,80,3 2.9 Integrated 1/18/21 7.0
+State,HPX-80-DHPTDR 130,80,3 2.9 Integrated SC 10/14/20 7.0
+State,HPX-80-DHPTNE ***,80,3 2.9 Integrated 6/24/16 6.0
+State,SHPCO-45 1** & SXST-50LBG 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-50S 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-50SG 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-50T 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-50TG 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-66 1**,66,3 2.9 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-66G 1**,66,3 2.9 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-80 1**,80,3 3.1 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-80G 1**,80,3 3.1 Split System 2/10/26 8.1
+Vaughn Thermal Corp.,ME120HPT-CN,120,3 3.1 Integrated SC 4/16/24 8.0
+Vaughn Thermal Corp.,ME50HPT-CN,50,3 2.8 Integrated SC 4/16/24 8.0
+Vaughn Thermal Corp.,ME65HPT-CN,65,3 3.1 Integrated SC 4/16/24 8.0
+Vaughn Thermal Corp.,ME80HPT-CN,80,3 3.1 Integrated SC 4/16/24 8.0
+State,HPSX-50 DHPT 2**,50,4 3.4 Integrated 6/16/22 8.0
+State,HPSX-66-DHPT 2**,66,4 3.2 Integrated 9/6/23 8.0
+State,HPSX-80-DHPT 2**,80,4 3.4 Integrated 6/16/22 8.0
+State,HPVX-50-DHPT 2**,50,3 2.6 Integrated 8/23/23 8.0
+State,HPVX-66-DHPT 2**,66,3 2.7 Integrated 7/14/23 8.0
+State,HPVX-80-DHPT 2**,80,3 2.6 Integrated 7/14/23 8.0
+State,HPX-50-DHPTCTA 130,50,3 2.9 Integrated 1/18/21 7.0
+State,HPX-50-DHPTNE ***,50,3 2.9 Integrated 6/24/16 6.0
+State,HPX-66-DHPTCTA 130,66,3 3.1 Integrated 1/18/21 7.0
+State,HPX-66-DHPTDR 130,66,3 3.1 Integrated SC 10/14/20 7.0
+State,HPX-66-DHPTNE ***,66,3 3.1 Integrated 6/24/16 6.0
+State,HPX-80-DHPTCTA 130,80,3 2.9 Integrated 1/18/21 7.0
+State,HPX-80-DHPTDR 130,80,3 2.9 Integrated SC 10/14/20 7.0
+State,HPX-80-DHPTNE ***,80,3 2.9 Integrated 6/24/16 6.0
+State,SHPCO-45 1** & SXST-50LBG 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-50S 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-50SG 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-50T 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-50TG 1**,50,3 2.7 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-66 1**,66,3 2.9 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-66G 1**,66,3 2.9 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-80 1**,80,3 3.1 Split System 2/10/26 8.1
+State,SHPCO-45 1** & SXST-80G 1**,80,3 3.1 Split System 2/10/26 8.1
+Vaughn Thermal Corp.,ME120HPT-CN,120,3 3.1 Integrated SC 4/16/24 8.0
+Vaughn Thermal Corp.,ME50HPT-CN,50,3 2.8 Integrated SC 4/16/24 8.0
+Vaughn Thermal Corp.,ME65HPT-CN,65,3 3.1 Integrated SC 4/16/24 8.0
+Vaughn Thermal Corp.,ME80HPT-CN,80,3 3.1 Integrated SC 4/16/24 8.0
